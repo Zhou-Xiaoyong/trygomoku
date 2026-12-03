@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="prefetch" href="/zh-CN/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="prefetch" href="/ja-JP/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="prefetch" href="/ru-RU/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>크리스마스 오목, 접바둑과 시간 제한은 25일 전에 정하세요 | 오목 블로그</title>
+  <meta name="description" content="크리스마스 한 판은 당일에 무너지지 않고 첫 돌 전 10분에 무너집니다. 3주가 남은 지금 판 크기와 한 수의 초, 바깥줄 돌 개수를 정하고 컴퓨터로 한 번 확인해 두세요.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-handicap-and-clock">
+  <meta property="og:title" content="크리스마스 오목, 접바둑은 당일이 아니라 지금">
+  <meta property="og:description" content="판 크기, 한 수의 초, 바깥줄 돌 개수. 식탁이 차기 전에 정할 세 가지 숫자입니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/christmas-gomoku-handicap-and-clock">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="크리스마스까지 3주, 오목 접바둑을 미리 정하기">
+  <meta name="twitter:description" content="9줄인지 15줄인지, 15초인지 30초인지, 바깥돌 두 개인지. 오후 네 시가 아니라 지금 정하세요.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">가족과 생활</span>
+          <h1 itemprop="headline">크리스마스까지 3주: 접바둑과 시간 제한을 미리 정하기</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-03">2026-12-03</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>크리스마스까지 3주. 단체 채팅방은 장보기 분담으로 시끄러워요. 칠면조는 누가 맡았고, 접이식 탁자도 누가 맡았습니다. 게임만 아직 주인이 없어요.</p>
+
+<p>크리스마스 한 판은 당일에 무너지는 경우가 드물어요. 무너지는 건 첫 돌을 놓기 전 10분입니다. 네 명이 앉고, 규칙은 세 가지로 갈리고, 한 수에 몇 초를 쓸지는 아무도 안 정했죠. 3주가 있으면 판 크기와 한 수의 초, 접바둑을 미리 정해 둘 수 있어요. 25일에 남는 건 두는 일뿐입니다.</p>
+
+<h2>판보다 규칙을 먼저 정하세요</h2>
+
+<p>규칙은 둘, 정할 것은 하나예요. 자유 규칙은 흑백 어느 쪽이든 다섯 개 이상 이으면 이깁니다. 렌주는 흑이 정확히 다섯을 만들어야 하고, 흑의 삼삼과 사사, 장련은 그 자리에서 거부돼요.</p>
+
+<p>거부된다는 건 돌이 튕겨 나오고, 2초 반쯤 짧은 안내가 뜨고, 차례는 여전히 흑이라는 뜻입니다. 렌주가 섞인 판에 어울리는 이유이자, 손님에게 처음 쥐여 줄 규칙으로는 나쁜 이유죠. 한 수로 열린 삼을 두 개 만드는, 어른이 아이를 이기는 가장 싼 수가 막힙니다. 대신 판에 앉은 누군가는 삼삼을 눈으로 알아볼 수 있어야 해요. 그건 규칙이 아니라 실력입니다.</p>
+
+<p>둘 다 렌주를 둬 본 적이 없다면 자유 규칙으로 가세요. 한 사람만 둬 봤다면, 다른 사람은 배우지도 않은 규칙에 저녁 내내 지게 됩니다. 그건 두 번째 판을 하고 싶은 게임이 아니에요.</p>
+
+<h2>초를 정해서 말해 두세요</h2>
+
+<p>이 판에는 시계가 없어요. 타이머도, 수마다 걸리는 제한도, 소리도 없습니다. 크리스마스 식탁의 시간 제한은 전부 집안 규칙이라, 한 번 소리 내어 말하고 지키거나, 세 번째 판에서 말다툼이 되거나 둘 중 하나예요.</p>
+
+<p>9줄 판은 한 수에 15초. 15줄은 30초이고, 둘 다 열린 삼이 뭔지 아는 경우에만 씁니다. 10초는 넉넉해 보이지만 읽어야 하는 양을 세면 부족해요. 9줄에서는 삼삼이 12수쯤 만들어지고, 막으려면 두 수 앞을 봐야 합니다. 10초 규칙은 판이 재미있어지는 지점에서 정확히 실수를 강요하죠.</p>
+
+<p>이 판에 대해 미리 알아 둘 게 둘 있어요. 점수판은 색으로 세고 판 사이에 초기화되지 않습니다. 오후에 7 대 5가 찍혀 있어도 고장이 아니에요. 그리고 설정을 하나라도 바꾸면 판이 초기화돼요. 판이 망했을 때는 편하고, 마흔 수째에는 성가신 기능입니다. <a href="/ko-KR/blog/gomoku-timed-mode-how-to-play-fast">빠르게 두는 쪽 이야기</a>는 템포가 바뀌면 무엇을 봐야 하는지 다룹니다.</p>
+
+<h2>접바둑은 어디서 나오나</h2>
+
+<p>접바둑 버튼도, 덤도, 패스도 없어요. 조절할 수 있는 건 셋입니다. 누가 흑을 잡는지, 어떤 규칙을 켜는지, 강한 쪽이 바깥줄에 돌을 몇 개 놓는지.</p>
+
+<p>바깥줄에 놓는 돌이 이 판에서 진짜 접바둑에 가장 가까운 장치예요. 9줄은 두 개, 15줄과 19줄은 세 개를 첫 수 전에 맨 바깥줄에 놓고, 서로 붙지 않게 합니다. 붙은 돌은 그냥 돌 하나라서, 간격이 이 장치의 전부예요. 그 돌들은 자리를 차지하고 다섯을 만드는 데 끼지 못합니다. 귀퉁이 공간을 내주면서, 아무도 외울 필요 없는 접바둑이 되는 거죠.</p>
+
+<p>그다음 흑을 약한 쪽에 주세요. 9줄 판에서는 선수가 값어치가 크고, 그 크기에서는 중앙이 논의의 전부입니다. 9점짜리 줄에서 다섯을 시작할 자리는 다섯 곳뿐이고, 그 다섯 곳이 모두 중앙을 지나요. 15점짜리 줄은 시작 자리가 열한 곳이고 중앙을 지나는 곳은 한 곳뿐입니다. 9줄에서 초반이 전부이고 15줄에서는 일부인 이유가 여기 있어요.</p>
+
+<h2>25일 전에 정해 둘 표</h2>
+
+<table class="compare-table">
+<thead>
+<tr class="tr-dark">
+<th>상황</th>
+<th>판</th>
+<th>한 수</th>
+<th>접바둑</th>
+<th>규칙</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tr-light"><td>조부모와 일곱 살</td><td>9&times;9</td><td>20초</td><td>아이가 흑, 어른이 바깥줄에 돌 2개</td><td>자유</td></tr>
+<tr class="tr-dark"><td>어른 둘, 한 명은 매주 체스</td><td>9&times;9</td><td>15초</td><td>체스 하는 사람이 흑, 바깥돌 없음</td><td>자유</td></tr>
+<tr class="tr-light"><td>둘 다 오목을 두는 경우</td><td>15&times;15</td><td>30초</td><td>대등, 판마다 색 교대</td><td>렌주, 둘 다 원할 때만</td></tr>
+<tr class="tr-dark"><td>네 명이 번갈아</td><td>9&times;9</td><td>15초</td><td>방금 앉은 사람이 흑</td><td>자유</td></tr>
+<tr class="tr-light"><td>밤 11시, 둘만 남음</td><td>19&times;19</td><td>40초</td><td>대등</td><td>렌주</td></tr>
+</tbody>
+</table>
+
+<p>마지막 열부터 보세요. 렌주에 시계까지, 거기에 초보가 붙으면 집안의 한 판이 회의가 됩니다.</p>
+
+<h2>식탁에 가져가지 말아야 할 세 가지</h2>
+
+<p>토너먼트 표. 9줄로 네 라운드는 한 판도 즐기기 전에 40분짜리 계산이고, 결승 전에 꼭 누가 나가요. 승부를 내야 한다면 두 판 먼저 이기는 쪽으로 끝내세요.</p>
+
+<p>초보에게 19줄 판. 225개 교점과 81개 교점의 차이는 난이도 설정이 아니라 다른 게임이에요. 초보가 배워야 할 모양은 9줄에서 더 빨리 나오고, 10분이면 끝난 한 판을 봅니다. 30분 걸리지 않아요.</p>
+
+<p>렌주와 시계와 초보를 한꺼번에. 하나씩은 괜찮아요. 셋이 모이면 규칙을 고치는 데 저녁이 다 가고 오목은 한 판도 못 둡니다. <a href="/ko-KR/blog/gomoku-rules-for-kids-explained">아이에게 설명하는 규칙</a>은 소리 내어 읽도록 썼고, 그 형식이 시끄러운 방에서도 버팁니다.</p>
+
+<h2>혼자 15분만 미리 돌려 보세요</h2>
+
+<p>3주의 값은 이 부분에서 나옵니다. 9줄로 맞추고, 당일에 쓸 규칙과 접바둑을 그대로 넣고, 컴퓨터와 한 판 두세요. 오목 연습이 아니에요. 그 접바둑 숫자가 일방적인 학살이 아니라 한 판을 만드는지 확인하는 겁니다.</p>
+
+<p>확인은 중급으로 하세요. 상급은 한 수에 최대 12초를 쓰기 때문에 15분 확인이 30분이 되고, 초급은 너무 이른 단계에서 돌을 내줘서 시험하려던 접바둑이 쓰이지 않아요.</p>
+
+<p>그다음 당일에 필요한 시연 하나를 연습하세요. 렌주라면 삼삼이 되는 자리에 돌을 놓고 튕겨 나오는 걸 보여 주면 됩니다. 20초면 되고, 설명 한 단락보다 잘 전달돼요. 자유 규칙으로 간다면 대신 이걸 연습하세요. 열린 삼을 가리키며 지금 막아야 한다고 말하는 동작이요.</p>
+
+<p>숫자 하나 더. 점수판은 이름이 아니라 색으로 승수를 세고, 판이 바뀌어도 남습니다. 이 숫자가 식탁에서 문제가 된다면 종이에 적으세요. 이름이 숫자 옆에 앉을 수 있으니까요. <a href="/ko-KR/blog/gomoku-family-game-night">가족 게임 나이트 방식</a>도 같은 두 색으로 돌아갑니다.</p>
+
+<h2>25일에 쓸 시간</h2>
+
+<p>준비는 10초예요. 9줄, 자유 규칙, 아이가 흑, 바깥줄에 돌 2개, 한 수 15초를 한 번 말하기. 그다음 <a href="/ko-KR/#game">판을 열고</a> 가장 가까이 있는 사람에게 태블릿을 넘기면 됩니다.</p>
+
+<p>3주면 그 정도는 정할 수 있어요. 오후 네 시, 접시가 아직 나와 있는 상태에서는 못 정합니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">설정했으면 태블릿만 넘기세요</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">9줄, 자유 규칙, 바깥줄 돌 2개. 브라우저에서 바로 열리고 설치할 게 없어요.</p>
+            <a href="/ko-KR/#game" class="cta-btn">지금 오목 두기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "크리스마스까지 3주: 접바둑과 시간 제한을 미리 정하기",
+    "description": "크리스마스 한 판은 당일에 무너지지 않고 첫 돌 전 10분에 무너집니다. 3주가 남은 지금 판 크기와 한 수의 초, 바깥줄 돌 개수를 정하고 컴퓨터로 한 번 확인해 두세요.",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/christmas-gomoku-handicap-and-clock"}
+  }
+  </script>
+</body>
+</html>

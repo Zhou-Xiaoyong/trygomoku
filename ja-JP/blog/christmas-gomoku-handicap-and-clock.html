@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="prefetch" href="/zh-CN/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="prefetch" href="/ko-KR/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="prefetch" href="/ru-RU/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クリスマスの五目並べ、ハンデと持ち時間は25日より前に決める | 五目並べブログ</title>
+  <meta name="description" content="クリスマスの一局は当日には崩れず、最初の石を置く前の10分で崩れます。3週間あるうちに盤の大きさ、一手の秒数、外側に置く石の数を決め、一度コンピュータで確かめておきます。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/christmas-gomoku-handicap-and-clock">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-handicap-and-clock">
+  <meta property="og:title" content="クリスマスの五目並べ、ハンデは当日ではなく今決める">
+  <meta property="og:description" content="盤の大きさ、一手の秒数、外側に置く石の数。卓が埋まる前に決める三つの数字です。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/christmas-gomoku-handicap-and-clock">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="クリスマスまで3週間、五目並べのハンデを決めておく">
+  <meta name="twitter:description" content="9路か15路か、15秒か30秒か、外側の石を2つ置くか。午後4時ではなく、今決めます。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">家族と暮らし</span>
+          <h1 itemprop="headline">クリスマスまで3週間：ハンデと持ち時間を先に決める</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-03">2026-12-03</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>クリスマスまで3週間。グループチャットは買い出しの分担で埋まっています。七面鳥は誰かが引き受け、折りたたみテーブルも誰かが引き受けました。ゲームだけが、まだ誰の担当でもありません。</p>
+
+<p>クリスマスの一局は、当日に崩れることはあまりありません。崩れるのは最初の石を置く前の10分です。4人が座り、ルールについては3通りの理解があり、一手に何秒かけるかは誰も決めていない。3週間あれば、盤の大きさ、一手の秒数、ハンデを先に決めておけます。25日に残るのは、打つことだけになります。</p>
+
+<h2>盤より先にルールを決める</h2>
+
+<p>ルールは二つ、決めることは一つです。自由ルールは、黒白どちらでも五連以上で勝ち。連珠は、黒がちょうど五連を作らなければならず、黒の三三・四四・長連はその場で拒否されます。</p>
+
+<p>拒否というのは、石が弾き返され、2秒半ほど短い表示が出て、手番はまだ黒のまま、という意味です。これが、連珠を混ざった卓に向く理由であり、客に最初に渡すルールとしては向かない理由でもあります。一手で活三を二つ作る、大人が子どもに勝つときの一番安い手が使えなくなります。代わりに、卓の誰かが三三を一目で見分けられなければなりません。それはルールではなく技術です。</p>
+
+<p>二人とも連珠を打ったことがある場合を除いて、自由ルールにしてください。片方だけなら、もう片方は覚えていないルールに一晩負け続けることになります。それはもう二局目をやりたいゲームではありません。</p>
+
+<h2>秒数を先に決めて書いておく</h2>
+
+<p>この盤に時計はありません。タイマーも、一手ごとの制限も、音も出ません。クリスマスの卓の制限時間はすべて家のルールなので、一度口に出して守るか、3局目に言い争いになるかのどちらかです。</p>
+
+<p>9路盤なら一手15秒。15路盤なら30秒で、しかも活三が何かを二人とも分かっている場合だけです。10秒は余裕があるように聞こえますが、読みの量を数えると足りません。9路盤では三三が12手あたりで形になり、受けるには二手先まで見る必要があります。10秒のルールは、勝負が面白くなるところでちょうど打ち間違いを強制します。</p>
+
+<p>この盤について先に知っておくことが二つあります。スコアボードは色で数え、局と局の間で消えません。午後に7対5と表示されていても壊れていません。それから、設定を変えると盤がリセットされます。失敗した局を消すときは便利で、40手目では煩わしい仕様です。<a href="/ja-JP/blog/gomoku-timed-mode-how-to-play-fast">速く打つときの考え方</a>は、テンポが変わると何を見るかが変わる話です。</p>
+
+<h2>ハンデはどこから作るか</h2>
+
+<p>ハンデのボタンも、コミも、パスもありません。調整できるのは三つです。どちらが黒を持つか、どのルールにするか、強い側が外側の線に石をいくつ置くか。</p>
+
+<p>外側に置く石が、この盤でいちばん本物のハンデに近いものです。9路なら2つ、15路と19路なら3つ、初手の前に一番外側の線へ置き、互いに接触させません。つながった石はただの石なので、間隔が仕組みの全部です。その石は交点をふさぎ、五連には加われません。角の空間を削るだけで、誰も覚える必要のないハンデになります。</p>
+
+<p>そして黒は弱い側へ。9路盤では先手の価値が大きく、その大きさでは中央が議論の全部です。9点の線で五連を始められる位置は5か所しかなく、その5か所はすべて中央を通ります。15点の線なら開始位置は11か所あり、中央を通るのは1か所だけです。9路で序盤がすべてで、15路では序盤は一部でしかない理由がここにあります。</p>
+
+<h2>25日までに決めておく一覧</h2>
+
+<table class="compare-table">
+<thead>
+<tr class="tr-dark">
+<th>場面</th>
+<th>盤</th>
+<th>一手</th>
+<th>ハンデ</th>
+<th>ルール</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tr-light"><td>祖父母と7歳</td><td>9&times;9</td><td>20秒</td><td>子どもが黒、大人が外側に石2つ</td><td>自由ルール</td></tr>
+<tr class="tr-dark"><td>大人二人、片方は毎週チェスを打つ</td><td>9&times;9</td><td>15秒</td><td>チェスの人が黒、外側の石なし</td><td>自由ルール</td></tr>
+<tr class="tr-light"><td>二人とも五目並べを打つ</td><td>15&times;15</td><td>30秒</td><td>互角、1局ごとに色を交換</td><td>連珠（二人が希望した場合のみ）</td></tr>
+<tr class="tr-dark"><td>4人で交代</td><td>9&times;9</td><td>15秒</td><td>座ったばかりの人が黒</td><td>自由ルール</td></tr>
+<tr class="tr-light"><td>夜11時、残り二人</td><td>19&times;19</td><td>40秒</td><td>互角</td><td>連珠</td></tr>
+</tbody>
+</table>
+
+<p>最後の列から読んでください。連珠と時計と初心者が揃うと、家庭の一局が会議になります。</p>
+
+<h2>卓に持ち込まないほうがいい三つ</h2>
+
+<p>トーナメント表。9路盤で4回戦は、誰も一局を楽しむ前に40分の計算になります。しかも決勝の前に必ず誰かが抜けます。勝ちを決めたいなら、2本先取で終えてください。</p>
+
+<p>初心者に19路盤。225交点と81交点の違いは難易度の設定ではなく、別のゲームです。初心者が覚えるべき形は9路のほうが早く現れ、10分で終わった一局を見られます。30分はかかりません。</p>
+
+<p>連珠と時計と初心者を同時に。一つずつなら問題ありません。三つ揃うと、ルールの訂正だけで一晩が終わり、五目並べは一局も打てません。<a href="/ja-JP/blog/gomoku-rules-for-kids-explained">子ども向けのルール</a>は声に出して読む前提で書いてあり、その形は賑やかな部屋でも持ちます。</p>
+
+<h2>一人で15分だけ、一度通しておく</h2>
+
+<p>3週間の元が取れるのはこの部分です。9路にして、本番で使うルールとハンデをそのまま入れて、コンピュータと一局打ちます。五目並べの練習ではありません。そのハンデの数字が、一方的な展開ではなく一局になるかを確かめる作業です。</p>
+
+<p>確認は中級で。上級は一手に最大12秒かけるので、15分の確認が30分になります。初級は早すぎる段階で石をくれるので、試したいハンデが使われません。</p>
+
+<p>そのあと、本番で必要な実演を一つだけ練習します。連珠なら三三になる位置に石を置いて、弾き返されるのを見せる。20秒で、説明より伝わります。自由ルールで行くなら、代わりにこちらを。活三を指して、これは今受けなければならない、と言う動きです。</p>
+
+<p>数字をもう一つ。スコアボードは名前ではなく色で勝ち星を数え、局をまたいで残ります。この数字が卓で問題になるなら、紙に書いてください。名前が数字の横に座れます。<a href="/ja-JP/blog/gomoku-family-game-night">家族で遊ぶ夜の形</a>も、同じ二色で回っています。</p>
+
+<h2>25日に使う時間</h2>
+
+<p>準備は10秒です。9路、自由ルール、子どもが黒、外側に石を2つ、一手15秒を一度口に出す。あとは<a href="/ja-JP/#game">盤を開いて</a>、いちばん近くにいる人にタブレットを渡すだけです。</p>
+
+<p>3週間あれば、そこまでは決められます。午後4時、皿がまだ出ている状態では決められません。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">設定したらタブレットを渡すだけ</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">9路盤、自由ルール、外側に石2つ。ブラウザで開くだけで、インストールは要りません。</p>
+            <a href="/ja-JP/#game" class="cta-btn">今すぐ五目並べを打つ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "クリスマスまで3週間：ハンデと持ち時間を先に決める",
+    "description": "クリスマスの一局は当日には崩れず、最初の石を置く前の10分で崩れます。3週間あるうちに盤の大きさ、一手の秒数、外側に置く石の数を決め、一度コンピュータで確かめておきます。",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/christmas-gomoku-handicap-and-clock"}
+  }
+  </script>
+</body>
+</html>
