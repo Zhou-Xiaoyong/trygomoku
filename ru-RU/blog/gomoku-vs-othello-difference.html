@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-othello-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гомоку и Отелло: ваши камни меняют цвет | Блог Гомоку</title>
+  <meta name="description" content="В «Отелло» диски переворачиваются каждый ход, в гомоку камень остаётся там, куда его поставили. Что это меняет в размере доски, темпе, пропусках хода и дебютах.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-othello-difference">
+  <meta property="og:title" content="Гомоку и Отелло: разница в том, что ваши камни меняют цвет">
+  <meta property="og:description" content="Одно правило держит всю разницу: в «Отелло» диски перебегают, в гомоку камни не двигаются. Отсюда размер доски, пропуски и дебютная теория.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ru-RU/blog/gomoku-vs-othello-difference">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Гомоку и Отелло: камни меняют цвет">
+  <meta name="twitter:description" content="В «Отелло» диски перебегают, в гомоку ничего не двигается. Вся разница между играми держится на одном правиле.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Перейти к содержанию</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ru-RU/" class="nav-logo" aria-label="Гомоку Онлайн — главная">&#9678;&#9675; Гомоку Онлайн</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить навигационное меню" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ru-RU/#game">Играть</a></li>
+        <li><a href="/ru-RU/#rules">Правила</a></li>
+        <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+        <li><a href="/ru-RU/#history">История</a></li>
+        <li><a href="/ru-RU/blog/" class="active" aria-current="page">Блог</a></li>
+        <li><a href="/ru-RU/#faq">FAQ</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU" selected>Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Сравнение</span>
+          <h1 itemprop="headline">Гомоку и Отелло: разница в том, что ваши камни меняют цвет</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-04">2026-12-04</time>
+            <span class="blog-read-time">8 мин чтения</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>В коробке «Отелло» шестьдесят четыре диска. Доске гомоку нужно двести двадцать пять пунктов, чтобы дышать. Поставьте обе коробки на один стол, и разница окажется не в правилах, а в том, сколько пустого места каждая игра готова терпеть.</p>
+
+<p>Знакомятся с ними одинаково. Кто-то протягивает коробку и говорит, что цель в том, чтобы выстроить линию, и первые пять минут кажется, что вы уже умеете. Потом игрок в «Отелло» одним ходом переворачивает четыре ваших диска, а игрок в гомоку ставит камень в трёх перекрестьях от всего и называет это угрозой. Оба хода законны. Ни один не понятен другой стороне.</p>
+
+<h2>Всю разницу держит одно правило</h2>
+
+<p>Перед нами игра на взятие, переодетая в игру на выставление. Каждый ход обязан перевернуть хотя бы один непрерывный ряд дисков противника; нечего переворачивать, значит ходить нельзя. Диск двусторонний, поэтому камень, поставленный рядом с рядом, меняет его цвет, и ряд начинает работать на вас.</p>
+
+<p>Посчитайте диски в середине партии, и качели видны: двадцать на двенадцатом ходу, одиннадцать к двадцатому, и девять потерянных уже играют за белых. В гомоку нет ни взятия, ни переворота, ни снятия. Камень встал и стоит, пока доску не сбросят.</p>
+
+<p>Отсюда два разных вида тревоги. В «Отелло» вы управляете материалом, который постоянно перебегает. В гомоку вы управляете позицией, которая не меняется: камень, поставленный неверно на девятом ходу, всё ещё стоит на сороковом и всё ещё перекрывает линию, которая теперь нужна.</p>
+
+<p>Даже счёт означает противоположное. Если в «Отелло» на тридцатом ходу вы впереди по дискам, скорее всего вы проигрываете: у отстающего обычно остались лучшие ходы. В гомоку считать камни бессмысленно. <a href="/ru-RU/blog/gomoku-vs-connect-four">Та же путаница случается с «Четырьмя в ряд»</a>, где четыре подряд кажутся почти пятью, пока не сядешь за доску на пятнадцать линий.</p>
+
+<h2>Шестьдесят ходов против тридцати</h2>
+
+<p>«Отелло» начинается с четырёх дисков крестом в центре, чёрные ходят первыми, свободных полей шестьдесят. Большинство партий заполняют почти все. В рэндзю партия обычно решается к тридцатому ходу, часто раньше: двойная угроза либо складывается, либо нет.</p>
+
+<p>Разные часы, разные безопасные ходы. «Отелло» вознаграждает терпение: незаметный ход, уводящий ваши диски от края, часто правильный, потому что крайний диск защищён только с одной стороны, а углы не переворачиваются вообще. Все четыре угла постоянны, а поля по диагонали внутрь от угла служат классической ловушкой новичка: занял, и через два хода угол уходит противнику.</p>
+
+<p>У гомоку нет крепостей. Край только сокращает ваши возможности. На линии из пятнадцати пунктов начать пятёрку можно из одиннадцати, и ровно один из этих одиннадцати проходит через центр. Поэтому в гомоку партию выигрывают в середине доски, а в «Отелло» с середины её начинают.</p>
+
+<h2>В одной игре есть пропуск хода, в другой его нет</h2>
+
+<p>Если игроку в «Отелло» некуда ходить, он обязан пропустить ход, и противник ходит снова. Это не выбор, а принуждение, и оно решает партии: пропуск в неудачный момент отдаёт противнику два хода подряд при почти заполненной доске.</p>
+
+<p>В гомоку пропуска нет. Вы ставите камень каждый ход на доске с 225 пунктами, и передать инициативу стоит дорого. <a href="/ru-RU/">Здешняя доска</a> тоже без кнопки пропуска. Ближайший жест уступки: сыграть вдали от борьбы, и это не хитрость, а медленная потеря.</p>
+
+<h2>Обе игры решены, но ощущается это только в одной</h2>
+
+<p>«Отелло» слабо решено в 2000 году: при точной игре обеих сторон получается ничья. Свободное гомоку на пятнадцати линиях с 1993 года доказанно выигрывается первым игроком, а рэндзю, где чёрным запрещены двойная тройка, двойная четвёрка и длинный ряд, через несколько лет решили в пользу чёрных.</p>
+
+<p>За столом это не помогает. Зато объясняет, почему проигрыши ощущаются по-разному. Проигрыш в «Отелло» похож на арифметическую ошибку: в конце 33 против 31, и обычно можно показать ход, который стоил угла. Проигрыш в гомоку похож на засаду: двойная угроза не видна, пока не сработает.</p>
+
+<p>Запрещённые ходы в рэндзю показывают это лучше всего. Чёрные пробуют двойную тройку, камень отскакивает назад, на две с половиной секунды появляется короткое сообщение, и ход остаётся за чёрными. Потеряна только идея, а самый дешёвый способ сильного обыграть новичка исчез.</p>
+
+<h2>У обеих есть дебютные справочники, и они не похожи</h2>
+
+<p>Дебюты «Отелло» названы как зоопарк: «Тигр», «Буйвол», «Корова». Названия нужны потому, что первые четыре-шесть ходов заучивают, и на клубном уровне аккуратный дебют решает партию, когда доска заполнена на треть.</p>
+
+<p>Двадцать шесть стандартных дебютов рэндзю названы по лунам и звёздам: кагэцу, угэцу, рюсэй. Привычка пришла из японской школы, а теория под ней — о форме, а не о материале: на какую диагональ идёт второй камень и даёт ли позиция чёрным форсированный выигрыш.</p>
+
+<p>Для вечерней партии ни один справочник не нужен. Но знать, что оба существуют, стоит: именно на них смотрит опытный противник, пока вы считаете камни.</p>
+
+<h2>Что выбрать для своего стола</h2>
+
+<p>«Отелло» подходит для смешанной компании и двадцати свободных минут. Правила помещаются на крышке, каждый ход что-то делает, а ребёнок, сыгравший дважды, обыгрывает невнимательного взрослого. Учить десять минут, спорить о результате не о чем: диски считают.</p>
+
+<p>Гомоку подходит для двоих, кто хочет продолжения после того, как коробка закрыта. Девять линий, если кто-то учится, пятнадцать для настоящей партии, девятнадцать, если оба уже думают диагоналями. Девятнадцать линий это доска, взятая у го, и <a href="/ru-RU/blog/gomoku-vs-go-difference">сравнение с го</a> объясняет, почему та же сетка играется совсем иначе. <a href="/ru-RU/blog/gomoku-board-setup-and-basic-rules">Заметки о подготовке доски</a> объясняют, насколько эти три размера разные, и разница больше, чем слышится.</p>
+
+<ul>
+<li>«Отелло»: счёт открыт, углы постоянны, последний ход решает.</li>
+<li>Гомоку: счёт не значит ничего, камни не двигаются, один ход создаёт две проблемы.</li>
+<li>Общее: правило, ограничивающее первого игрока: пропуск или запрещённая форма.</li>
+</ul>
+
+<p>Выбирайте по терпению. «Отелло» вознаграждает того, кто считает. Гомоку вознаграждает того, кто строит две угрозы сразу и позволяет противнику выбрать, какую проиграть. Это конкретный навык, и поэтому хороший игрок в «Отелло» всё равно проигрывает на доске в пятнадцать линий.</p>
+
+<p>Начните с девяти линий, если привычка переворачивать ещё в руках. <a href="/ru-RU/">Доска открывается в браузере</a>, по умолчанию свободные правила, без регистрации и установки. Сыграйте одну партию и посчитайте, сколько раз искали, что бы взять, хотя брать нечего.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Сыграть в игру без переворотов</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Девять линий, свободные правила, без регистрации. Если рука всё ещё ищет, что бы взять, эта доска отучит.</p>
+            <a href="/ru-RU/#game" class="cta-btn">Играть в гомоку</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Гомоку Онлайн</p>
+          <p class="footer-tagline">Классическая игра «Пять в ряд» — бесплатно.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Быстрые ссылки</h4>
+          <ul>
+            <li><a href="/ru-RU/#game">Играть</a></li>
+            <li><a href="/ru-RU/#rules">Правила</a></li>
+            <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+            <li><a href="/ru-RU/#history">История</a></li>
+            <li><a href="/ru-RU/blog/">Блог</a></li>
+            <li><a href="/ru-RU/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>О сайте</h4>
+          <ul>
+            <li><a href="/ru-RU/about">О нас</a></li>
+            <li><a href="/privacy">Политика конфиденциальности</a></li>
+            <li><a href="/ru-RU/#game">Играть сейчас</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Гомоку Онлайн. Бесплатно — без регистрации.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Гомоку и Отелло: разница в том, что ваши камни меняют цвет",
+    "description": "В «Отелло» диски переворачиваются каждый ход, в гомоку камень остаётся там, куда его поставили. Что это меняет в размере доски, темпе, пропусках хода и дебютах.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {"@type": "Organization", "name": "Гомоку Онлайн"},
+    "publisher": {"@type": "Organization", "name": "Гомоку Онлайн", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ru-RU/blog/gomoku-vs-othello-difference"}
+  }
+  </script>
+</body>
+</html>

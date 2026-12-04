@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-othello-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오목과 오셀로의 차이: 내 돌이 상대 색으로 바뀝니다 | 오목 블로그</title>
+  <meta name="description" content="오셀로는 매 수 상대 돌을 뒤집고, 오목은 놓은 돌이 움직이지 않습니다. 그 규칙 하나가 판 크기, 패스, 템포, 정석을 어떻게 바꾸는지 정리했습니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-othello-difference">
+  <meta property="og:title" content="오목과 오셀로의 차이: 내 돌이 상대 색으로 바뀌는 게임">
+  <meta property="og:description" content="오셀로의 돌은 배신하고 오목의 돌은 움직이지 않습니다. 판 크기와 패스, 템포, 정석의 차이가 모두 여기서 나옵니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/gomoku-vs-othello-difference">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="오목과 오셀로의 차이: 내 돌이 바뀝니다">
+  <meta name="twitter:description" content="오셀로에서는 돌이 배신하고, 오목에서는 아무것도 움직이지 않습니다. 두 게임의 차이는 그 한 가지에 모입니다.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">비교</span>
+          <h1 itemprop="headline">오목과 오셀로의 차이: 내 돌이 상대 색으로 바뀌는 게임</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-04">2026-12-04</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>오셀로 상자에는 돌이 64개 들어 있습니다. 오목판은 225개의 교점이 있어야 제대로 놓입니다. 두 상자를 같은 탁자에 올리면 차이는 규칙집이 아니라, 각 게임이 얼마나 많은 빈칸을 견디는지에서 드러납니다.</p>
+
+<p>두 게임을 처음 만나는 방식은 비슷합니다. 누군가 상자를 건네며 "한 줄로 놓으면 이긴다"고 말하고, 오 분쯤은 이미 다 아는 기분이 듭니다. 그러다 오셀로를 아는 사람이 한 수로 내 돌 네 개를 뒤집고, 오목을 아는 사람은 어느 돌에서도 세 칸 떨어진 자리에 돌을 놓고 "이게 위협입니다"라고 합니다. 둘 다 규칙에 맞고, 둘 다 상대에게는 이해되지 않습니다.</p>
+
+<h2>차이의 대부분은 규칙 하나가 만듭니다</h2>
+
+<p>오셀로는 놓기 게임의 옷을 입은 뒤집기 게임입니다. 매 수마다 상대 돌이 끊기지 않고 이어진 줄을 최소 하나 뒤집어야 하고, 뒤집을 것이 없으면 놓을 수 없습니다. 돌은 앞뒤가 흑과 백이라, 줄 옆에 놓는 순간 그 줄이 내 색이 되어 내 편으로 일합니다.</p>
+
+<p>중반에 돌 개수를 세어 보면 그 왕복이 보입니다. 12수에 스무 개이던 돌이 20수에는 열한 개가 되고, 잃은 아홉 개는 상대 전력입니다. 오목에는 잡기, 뒤집기, 제거가 없습니다. 놓은 돌은 판을 초기화할 때까지 그 자리에 있습니다.</p>
+
+<p>그래서 긴장의 종류가 다릅니다. 오셀로에서는 계속 배신하는 전력을 관리하고, 오목에서는 절대 움직이지 않는 배치를 관리합니다. 9수에 잘못 놓은 돌은 40수에도 같은 자리에서, 지금 필요한 줄을 막고 있습니다.</p>
+
+<p>돌을 세는 의미도 정반대입니다. 오셀로에서 30수에 개수로 앞서 있으면 대개 지고 있습니다. 뒤진 쪽에 좋은 수가 남아 있기 때문입니다. 오목에서 돌 개수를 세는 것은 아무 정보도 주지 않습니다. <a href="/ko-KR/blog/gomoku-vs-connect-four">사목에서도 같은 혼동이 생깁니다</a>. 네 개가 이어지는 감각 그대로 15줄 판에 앉으면 비슷한 지점에서 막힙니다.</p>
+
+<h2>예순 수와 서른 수</h2>
+
+<p>오셀로는 중앙에 네 돌을 십자로 놓고 흑부터 시작하며 빈칸이 예순 개입니다. 대부분의 대국이 그 빈칸을 거의 다 씁니다. 렌주는 서른 수 안에 결판이 나는 경우가 많고, 쌍삼이나 쌍사 같은 이중 위협이 성립하는지로 끝납니다.</p>
+
+<p>시간이 다르면 안전한 수의 정의도 달라집니다. 오셀로는 인내에 값을 매깁니다. 돌을 변에서 떨어뜨려 두는 눈에 띄지 않는 수가 정답이 되기 쉽고, 변의 돌은 한쪽만 보호되며 귀는 한 번 차지하면 다시 뒤집히지 않습니다. 네 귀는 영구적이고, 귀의 대각선 안쪽 두 점은 초보자가 늘 걸리는 함정입니다. 거기에 놓으면 두 수 뒤에 귀를 넘겨줍니다.</p>
+
+<p>오목에는 요새가 없습니다. 변은 내 선택지를 줄일 뿐입니다. 15개 점으로 된 줄에서 다섯을 시작할 수 있는 자리는 열한 곳이고, 그중 중앙을 지나는 곳은 하나뿐입니다. 그래서 오목은 중앙에서 승부가 나고, 오셀로는 중앙에서 시작합니다.</p>
+
+<h2>패스가 있는 게임, 없는 게임</h2>
+
+<p>오셀로에서 둘 곳이 없으면 패스가 되고 상대가 이어서 둡니다. 선택이 아니라 강제이며 승부를 가릅니다. 판이 거의 찬 시점에 패스가 돌면 상대에게 두 수를 연달아 내주게 됩니다.</p>
+
+<p>오목에는 패스가 없습니다. 225개 교점 위에서 매 수 돌을 놓아야 하고, 선수를 넘기는 것은 실제 비용입니다. <a href="/ko-KR/">여기 판</a>에도 패스 키가 없습니다. 한 수를 양보하는 데 가장 가까운 행동은 싸움에서 먼 곳에 두는 것인데, 그건 영리한 수가 아니라 조용한 손실입니다.</p>
+
+<h2>둘 다 풀렸지만, 체감은 한쪽만 풀렸습니다</h2>
+
+<p>오셀로는 2000년에 약해결되어 양쪽 최선이면 무승부입니다. 15줄 자유 오목은 1993년에 선수 필승이 증명되었고, 흑의 삼삼·사사·장련이 금지되는 렌주도 몇 년 뒤 흑 필승으로 풀렸습니다.</p>
+
+<p>그 지식이 탁자에서 도움이 되지는 않습니다. 다만 질 때의 감각 차이는 설명됩니다. 오셀로의 패배는 계산 실수에 가깝습니다. 마지막에 33대 31이 남고, 귀를 넘긴 그 한 수를 대개 짚을 수 있습니다. 오목의 패배는 매복에 가깝습니다. 이중 위협은 결정되기 전까지 보이지 않습니다.</p>
+
+<p>렌주의 금수가 그 설계를 가장 잘 보여 줍니다. 흑이 삼삼을 시도하면 돌이 되돌아오고, 2.5초쯤 짧은 안내가 뜨며, 차례는 그대로 흑입니다. 잃는 것은 발상뿐이고, 강한 쪽이 약한 쪽을 가장 싸게 이기는 수단이 사라집니다.</p>
+
+<h2>양쪽에 정석이 있고, 생김새는 전혀 다릅니다</h2>
+
+<p>오셀로 정석은 동물 이름입니다. 타이거, 버팔로, 카우. 처음 네 수에서 여섯 수가 암기되기 때문에 이름이 붙었고, 클럽 수준에서는 초반의 정확도가 판이 삼분의 일도 차기 전에 승부를 정합니다.</p>
+
+<p>렌주의 26가지 기본 정석은 달과 별의 이름입니다. 화월, 포월, 유성. 일본 연구에서 온 명명 방식이고, 그 아래 이론은 돌 개수가 아니라 모양에 관한 것입니다. 두 번째 돌을 어느 대각선에 두는지, 그 모양이 흑에게 필승을 넘기는지.</p>
+
+<p>오늘 밤 한 판에는 정석이 필요 없습니다. 다만 양쪽에 정석이 있다는 사실은 알아 두십시오. 경험 있는 상대가 보고 있는 것이 그것이고, 이쪽은 아직 돌을 세고 있는 중입니다.</p>
+
+<h2>내 탁자에 맞는 쪽</h2>
+
+<p>여러 명이 둘러앉아 이십 분만 있다면 오셀로입니다. 규칙은 뚜껑 안쪽에 들어가고, 모든 수가 무언가를 하며, 두 번 해 본 아이가 부주의한 어른을 이길 수 있습니다. 가르치는 데 십 분, 결과로 다툴 일도 없습니다. 세면 됩니다.</p>
+
+<p>상자를 닫은 뒤에도 이어 가고 싶은 두 사람이라면 오목입니다. 배우는 사람이 있으면 9줄, 제대로 두려면 15줄, 둘 다 대각선으로 생각한다면 19줄. 19줄은 바둑판에서 빌려온 크기이고, <a href="/ko-KR/blog/gomoku-vs-go-difference">바둑과의 비교</a>에 같은 격자가 왜 전혀 다르게 굴러가는지 나옵니다. <a href="/ko-KR/blog/gomoku-board-setup-and-basic-rules">판 준비에 관한 글</a>에는 세 크기가 얼마나 다른지 정리되어 있습니다. 들리는 것보다 차이가 큽니다.</p>
+
+<ul>
+<li>오셀로: 돌 개수가 공개되고, 네 귀는 영구적이며, 마지막 수가 결과를 정합니다.</li>
+<li>오목: 돌 개수는 의미가 없고, 돌은 움직이지 않으며, 한 수로 두 개의 문제를 만들 수 있습니다.</li>
+<li>공통점: 선수를 제한하는 규칙이 있다는 것. 패스이거나 금지된 모양입니다.</li>
+</ul>
+
+<p>인내의 길이에 맞춰 고르십시오. 오셀로는 세는 사람에게 값을 매기고, 오목은 두 위협을 동시에 만들어 상대가 하나를 버리게 하는 사람에게 값을 매깁니다. 구체적인 기술이고, 오셀로를 잘하는 사람이 15줄 판에서 지는 이유입니다.</p>
+
+<p>뒤집는 손버릇이 남아 있다면 9줄부터 시작하십시오. <a href="/ko-KR/">판은 브라우저에서 열립니다</a>. 기본은 자유 규칙이고 가입도 설치도 없습니다. 한 판 두고, 없는 잡을 대상을 몇 번이나 찾았는지 세어 보십시오.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">뒤집지 않는 판에서 두어 보기</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">9줄, 자유 규칙, 가입 없음. 잡을 것을 자꾸 찾는 습관은 이 판에서 끊깁니다.</p>
+            <a href="/ko-KR/#game" class="cta-btn">오목 두러 가기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "오목과 오셀로의 차이: 내 돌이 상대 색으로 바뀌는 게임",
+    "description": "오셀로는 매 수 상대 돌을 뒤집고, 오목은 놓은 돌이 움직이지 않습니다. 그 규칙 하나가 판 크기, 패스, 템포, 정석을 어떻게 바꾸는지 정리했습니다.",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/gomoku-vs-othello-difference"}
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-othello-difference">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-othello-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋和黑白棋的区别：棋子会被对手翻走 | 五子棋博客</title>
+  <meta name="description" content="黑白棋每一手都要翻转对方的子，五子棋的子落下就不动。一条规则决定了盘面大小、节奏、弃手和开局谱的全部差别。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-othello-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-othello-difference">
+  <meta property="og:title" content="五子棋和黑白棋的区别：你的棋子会变成对手的颜色">
+  <meta property="og:description" content="黑白棋的子会叛变，五子棋的子永不移动。盘面大小、弃手规则、节奏与开局谱，全都从这一条规则长出来。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-vs-othello-difference">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五子棋和黑白棋的区别：棋子会被翻走">
+  <meta name="twitter:description" content="黑白棋里你的子会叛变，五子棋里什么都动不了。两盘棋的全部分歧就在这一条规则上。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">对比</span>
+          <h1 itemprop="headline">五子棋和黑白棋的区别：你的棋子会变成对手的颜色</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-04">2026-12-04</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>一盒黑白棋是 64 枚子。五子棋盘要 225 个点才铺得开。把两盒摆在同一张桌上，差别不在规则书里，在于这两种棋各自能容忍多少空地。</p>
+
+<p>人们认识这两样东西的方式几乎一样：有人递过盒子说「连成一条线就赢」，接下来五分钟你以为自己已经会了。然后下黑白棋的那位一手翻掉你四枚子，下五子棋的那位在离任何棋子三个点远的地方落一子，说这是威胁。两手都合规矩，两边都看不懂对方。</p>
+
+<h2>一条规则撑起全部分歧</h2>
+
+<p>黑白棋是穿着落子外衣的吃子棋。每一手都必须夹住并翻转对方至少一条不断的棋子，翻不动就不许落。棋子两面异色，所以贴着对方一条线落下去，那条线就改成你的颜色。</p>
+
+<p>中盘数一数子就能看见这种反复：第十二手你有二十枚，第二十手只剩十一枚，丢掉的九枚正在替对方干活。五子棋没有吃子、没有翻转、没有提子。子落下就在那儿，直到有人重开棋盘。</p>
+
+<p>于是两种紧张完全不同。黑白棋你在管一支会叛变的队伍；五子棋你在管一个永不变动的局面，第九手放错的那颗子，到第四十手还堵着你正要用的那条线。</p>
+
+<p>数子这件事在两边的含义甚至是反的。黑白棋第三十手领先，多半是在输，因为落后的一方往往还留着好手。五子棋数子毫无意义。<a href="/zh-CN/blog/gomoku-vs-connect-four">四子棋那边也是同一个误会</a>：四连听着跟五连差不多，直到你换到十五路盘上坐下。</p>
+
+<h2>六十手对三十手</h2>
+
+<p>黑白棋开局四子摆成十字，黑先，盘上还剩六十个空位，多数对局会把这些位置用光。连珠一般三十手内就分出结果，双威胁要么成立，要么不成立。</p>
+
+<p>节奏不同，安全手的定义也不同。黑白棋奖励耐心：一手不惹眼的棋，让自己的子避开边线，往往是对的，因为边上的子只有一面受保护，而四个角一旦占了就永远翻不回来。四个角是永久的，角斜内侧那两个点则是新手最常踩的坑，占了它，两手之后角就归对方。</p>
+
+<p>五子棋没有堡垒。边线只是削减你自己的选择：十五个点的一条线上，能起一个五的只有十一个位置，其中正好一个穿过天元。所以五子棋的胜负在中腹，黑白棋的故事从正中间那颗子开始。</p>
+
+<h2>一边发弃手，一边没有弃手</h2>
+
+<p>黑白棋轮到某人却无处可落，就必须弃手，对方接着走。这是强制的，不是选择，而且能定胜负：盘面快满的时候弃一次手，等于送对方连走两步。</p>
+
+<p>五子棋没有弃手，225 个点上每回合都必须落子，把先手交出去是要付代价的。<a href="/zh-CN/">本站棋盘</a>也没有 pass 键。最接近「让一手」的做法是往没人的地方下，那不算聪明，算慢性失血。</p>
+
+<h2>两盘棋都被算穿了，但只有一盘感觉被算穿</h2>
+
+<p>黑白棋在 2000 年被弱解：双方都走对就是和棋。十五路无禁手五子棋早在 1993 年就被证明先手必胜；连珠（黑方三三、四四、长连一律拒收）几年后也被证明黑必胜。</p>
+
+<p>这些结论在桌上帮不了你，但能解释两种输法为什么手感不同。输黑白棋像算错了账：最后数出来 33 比 31，你大多能指出是哪一手丢了角。输五子棋像被伏击：双威胁在落子之前是看不见的。</p>
+
+<p>连珠的拒收最能说明这套设计。黑方做出三三，棋子弹回原位，屏幕提示大约两秒半，仍然轮到黑方。除了那个念头，什么都没损失，而强者赢弱者最便宜的一手被拿掉了。</p>
+
+<h2>两边都有开局谱，模样完全不同</h2>
+
+<p>黑白棋开局用动物命名：虎、牛、猪。名字能留下来，是因为前四到六手是被背下来的，俱乐部层面上，开局稳不稳在盘面还没铺满三分之一时就决定了胜负。</p>
+
+<p>连珠的 26 种标准开局用月和星命名：花月、浦月、流星。这套命名来自日本的研究传统，底下的理论讲的是形状而不是子力：第二颗子走哪条斜线，以及那个局面是否给了黑方一条必胜路。</p>
+
+<p>今晚下棋不需要任何一套谱。但你该知道两套都存在，因为对面的老手正在看的就是这个，而你还在数子。</p>
+
+<h2>哪一盘适合你的桌子</h2>
+
+<p>黑白棋给混合棋力、只有二十分钟的场合。规则印在盒盖上，每一手都必须做事，下过两次的小孩能赢一个不走心的大人。教十分钟，结果也不用争：数子。</p>
+
+<p>五子棋给两个想把棋下到盒盖合上之后的人。有人初学用九路，正经下用十五路，两个人都已经在斜线上思考了再上十九路。十九路本身就是从围棋那边借来的棋盘，<a href="/zh-CN/blog/gomoku-vs-go-difference">和围棋那篇对比</a>讲的就是同一张格子为什么下起来完全两样。<a href="/zh-CN/blog/gomoku-board-setup-and-basic-rules">摆盘那篇</a>讲的是这三个尺寸差多少，比听起来差得多。</p>
+
+<ul>
+<li>黑白棋：子数公开，四角永久，最后一手定输赢。</li>
+<li>五子棋：子数不算数，棋子不动，一手能同时做出两个问题。</li>
+<li>共同点：都有一条限制先手的规则，要么是弃手，要么是禁形。</li>
+</ul>
+
+<p>按你的耐性挑。黑白棋奖励会数的人，五子棋奖励一次做出两个威胁、让对手自己挑一个去输的人。这是一门具体的手艺，也是为什么黑白棋下得好的人，换到十五路盘上照样会输。</p>
+
+<p>翻子的手感还没退，就先从九路开始。<a href="/zh-CN/">棋盘直接在浏览器里打开</a>，默认无禁手，不用注册也不用装东西。先下一盘，看看自己有多少次在找一个根本不存在的东西去吃。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">换一盘不用翻子的棋</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">九路盘，无禁手，不用注册。如果你总在找一个可以吃的东西，这盘棋会把这个习惯改掉。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五子棋和黑白棋的区别：你的棋子会变成对手的颜色",
+    "description": "黑白棋每一手都要翻转对方的子，五子棋的子落下就不动。一条规则决定了盘面大小、节奏、弃手和开局谱的全部差别。",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-vs-othello-difference"}
+  }
+  </script>
+</body>
+</html>
