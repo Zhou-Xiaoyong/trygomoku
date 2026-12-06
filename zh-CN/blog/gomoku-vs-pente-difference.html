@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋和 Pente 的区别：盘更大，子会被吃 | 五子棋博客</title>
+  <meta name="description" content="Pente 用十九路围棋盘，一次只吃两子，吃满十子直接赢。这跟五子棋的十五路、永不提子差在哪，以及为什么「对子」在两盘棋里价值相反。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference">
+  <meta property="og:title" content="五子棋和 Pente 的区别：盘更大，子会被吃">
+  <meta property="og:description" content="十九路对十五路，唯一能被吃的形状是「一对」。Pente 的吃子规则怎么把五子棋教你的东西全反过来。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五子棋和 Pente：盘更大，子会消失">
+  <meta name="twitter:description" content="同一个连五目标，多了十九路盘、成对吃子和吃满十子即胜。坐到桌前真正变的是什么。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">对比</span>
+          <h1 itemprop="headline">五子棋和 Pente 的区别：盘更大，棋子会被吃掉</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-06">2026-12-06</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Pente 一局下完，盘上可能一个五连都没有。吃掉十颗子就够了。规则书里这一行，足以让这盘棋跟五子棋完全不是一回事——两边的目标明明都是连五。</p>
+
+<p>1977 年，俄克拉何马州斯蒂尔沃特的 Hideaway 披萨店里，洗碗的 Gary Gabrel 看着客人拿格子桌布当棋盘，后来做出了 Pente。名字来自希腊语的「五」。规则底子是日本的二拔连珠，本来就是五子棋家族里带吃子的那一支，Gabrel 留下了吃子，又加了一条开局限制。</p>
+
+<h2>这是块围棋盘，多出来的线不是装饰</h2>
+
+<p>Pente 下在 19×19 的交叉点上，跟围棋同一块盘，361 个点，五子棋是 225 个。这个数字听着像脚注，直到你算一条威胁要走多远：最长的那条斜线，五子棋盘上十五个点，Pente 上十九个。两场互不相干的战斗可以同时在盘上跑。</p>
+
+<p>五子棋停在十五路，是因为再大就不成其为竞速了。Pente 留在十九路，是因为吃子让盘面填不满。子会被提走，中腹就开得久，一盘在十五路上三十手该分胜负的棋，到五十手还能悬着。</p>
+
+<h2>只有一种形状能被吃</h2>
+
+<p>这一条改写了全部。你落一子，让对方的<strong>恰好两枚</strong>相邻棋子被你两头夹住，这两枚就被提掉。不是一枚，不是三枚，恰好两枚。</p>
+
+<p>所以孤子不会被吃。三连不会被吃。四连也不会被吃。只有「一对」会死。你在一条空线上并排放两颗子，就造出了这盘棋里唯一能被对手删掉的东西。</p>
+
+<p>五子棋里，相邻的两颗子是所有攻势的起点：它长成三，三长成四，四赢棋。Pente 里同一对子是负债。<a href="/zh-CN/blog/what-is-gomoku-and-how-do-you-win">那套让五子棋变得可读的形状阶梯</a>（三、活三、四），在 Pente 底下多了一级，而那一级是陷阱。</p>
+
+<p>所以下 Pente 的人是隔着空位搭的。两头都被自己的子占住的「对」，X O O X，是永久的，对手没地方落那颗收口的子。只开一头的对，就是在倒计时。</p>
+
+<h2>自己送进夹口不算被吃</h2>
+
+<p>新手第一盘都栽在这条上，而它从规则条文里往往看不出来。吃子只发生在「落子完成夹击」的那一刻。盘面是 X O _ X，你把子填进空位变成 X O O X，什么都不会被吃。你这一对子夹在两颗敌子中间，安然无恙。</p>
+
+<p>这句要读两遍，因为它跟直觉相反。填空不是自杀，被两颗敌子夹住的对自己不会死。杀死一对子的，是对手一颗新子落在开口那一头。</p>
+
+<p>五子棋没有这层顾虑，所以下五子棋的人对「并排」很随便。<a href="/zh-CN/">这块盘上</a>并排两颗子只花掉你一手棋。Pente 盘上同样两颗子，是对手吃子目标的五分之一。</p>
+
+<h2>十颗子是第二种赢法</h2>
+
+<p>吃满五对，十颗子，棋就结束了，盘面长什么样都不算。这是真正的第二条胜利条件，不是加赛，它改变的是「好局面」的定义。</p>
+
+<p>五子棋里，盘面越挤越有利于握有先手的一方，因为防守方能用的空点变少了。Pente 里盘面挤是自助餐。你随手留下的每一对子，都在替对手推进另一条赢法。</p>
+
+<p>这也是 Pente 感觉比手数更短的原因。盘更大，但形状上落后的人可能正在吃子上领先，两条赛道不同时到终点。</p>
+
+<h2>同一个毛病，两种药</h2>
+
+<p>两盘棋都得回答同一个问题：先手赢太多。五子棋这边的答案在连珠里，禁掉黑方的双三、双四和长连。Pente 的答案记在 Tom Braunlich 名下，是一条落点限制：先手的第二颗子必须离棋盘中心至少三个交叉点。</p>
+
+<p>两种相反的思路。连珠限制一手棋「能是什么形状」，Pente 限制一手棋「能落在哪」，而且只管一手。<a href="/zh-CN/blog/gomoku-vs-renju">连珠那边的版本</a>让黑方每走一步都要拿三种禁形对一遍；Pente 把规则书压得很短，把平衡交给几何。</p>
+
+<p>两盘都还没被解。十五路自由五子棋从 1993 年起就被证明先手必胜，连珠正是为此而生。Pente 的吃子规则让它一直开着：1983 年世界冠军 Rollie Tesh 做的 Keryo-Pente 允许一次吃三子，把吃子目标提到十五颗，至今还有人争论哪一版更公平。</p>
+
+<h2>一条被堵住的线值多少</h2>
+
+<p>五子棋里堵住的线就是死的。对手那颗子占在你需要的点上，这个方向到此为止，你换一个方向。</p>
+
+<p>Pente 里堵路的子可以被吃掉，前提是它旁边站着一个同伴。于是「堵」变成了另一种决定：你不只是拦住一条线，你还在提供一个目标，而一对堵路的子就是礼物。</p>
+
+<p>实操版：用单子隔开去堵，绝不要两颗并排。一排「对子墙」是新手输给看不见的吃子的标准姿势。</p>
+
+<h2>今晚该下哪一盘</h2>
+
+<p>想要干净的那盘就下五子棋。规则一段话讲完，盘面小到能一眼看全，练的是读威胁。<a href="/zh-CN/blog/gomoku-vs-connect-four">跟四子棋那篇对比</a>是更快的入口，如果你小时候玩过四子棋，四连和五连的差别不是量的问题。</p>
+
+<p>想要带牙的那版就下 Pente。盘上每一对子都是一个决定，被吃掉的子数给你第二块记分牌。</p>
+
+<ul>
+<li>盘：五子棋十五路，Pente 十九路。</li>
+<li>提子：五子棋永不提，Pente 成对提。</li>
+<li>第二胜利条件：五子棋没有，Pente 吃满十子。</li>
+<li>先手修正：连珠用禁形，Pente 用落点。</li>
+</ul>
+
+<p>拿五子棋的习惯去打 Pente，先记住一件事。你的第一反应会是搭一对结实的子再往外长，因为十五路上这么下能赢。十九路上这么下会输。先数一数自己一盘里并排放了多少次，然后停下来。</p>
+
+<p>想先感受盘面大小、不碰吃子规则的话，<a href="/zh-CN/">把棋盘切到十九路</a>下自由规则。什么都不提，多出来的空间会显得空得离谱，这也是判断自己到底喜不喜欢大盘最老实的办法。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">换一盘不会少子的棋</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">十五路，自由规则，不用注册。并排两颗子就心里发紧的毛病，这块盘能治好。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五子棋和 Pente 的区别：盘更大，棋子会被吃掉",
+    "description": "Pente 用十九路围棋盘，一次只吃两子，吃满十子直接赢。这跟五子棋的十五路、永不提子差在哪，以及为什么「对子」在两盘棋里价值相反。",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference"}
+  }
+  </script>
+</body>
+</html>

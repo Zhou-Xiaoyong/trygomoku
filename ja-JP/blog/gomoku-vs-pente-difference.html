@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五目並べとペンテの違い：盤は広く、石は取られる | 五目並べブログ</title>
+  <meta name="description" content="ペンテは十九路の囲碁盤を使い、一度に二個だけ取り、十個取れば勝ちです。十五路で石が消えない五目並べと、何がどう変わるのかを整理します。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference">
+  <meta property="og:title" content="五目並べとペンテの違い：盤は広く、石は取られる">
+  <meta property="og:description" content="十九路と十五路、そして死ぬのは二個並びだけ。ペンテの取りが五目並べの常識をどう入れ替えるか。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五目並べとペンテ：盤が広く、石が消える">
+  <meta name="twitter:description" content="同じ五連が目標なのに、十九路盤、二個取り、十個取れば勝ちが加わる。卓につくと何が変わるか。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">比較</span>
+          <h1 itemprop="headline">五目並べとペンテの違い：盤が広く、石が消えるゲーム</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-06">2026-12-06</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>ペンテは、盤の上に五連が一本もないまま終わることがあります。石を十個取れば勝ちだからです。この一行があるだけで、同じ「五を並べる」ゲームなのに、打ち味はまったく別物になります。</p>
+
+<p>ペンテが生まれたのは1977年。オクラホマ州スティルウォーターのピザ店 Hideaway Pizza で皿洗いをしていたゲイリー・ガブレルが、市松模様のテーブルクロスの上で客が遊んでいるのを見て作りました。名前はギリシャ語の「五」。土台は日本の二抜連珠で、もともと五目並べの一族でも石を取る系統です。ガブレルは取りのルールを残し、そこに序盤の制限を一つ足しました。</p>
+
+<h2>盤は囲碁盤で、増えた線は飾りではない</h2>
+
+<p>ペンテは十九路の交点、囲碁と同じ盤を使います。三百六十一の点で、五目並べの二百二十五点より百三十六も多い。数字だけ聞くと脚注のようですが、脅威がどれだけ遠くまで届くかを数えると効いてきます。一番長い斜めの線は、十五路盤なら十五点、十九路盤なら十九点。無関係な戦いが二つ、同時に盤の上で進みます。</p>
+
+<p>五目並べが十五路で止まったのは、それ以上広いと競走にならないからです。ペンテが十九路に留まったのは、取りがあるので盤が埋まらないからです。石が消えるぶん中央が開いたままになり、十五路なら三十手で決まる形の勝負が、五十手でも決まらないことがあります。</p>
+
+<h2>取られる形は一つだけ</h2>
+
+<p>ここがすべてを入れ替えます。石を置いたとき、相手の石が<strong>ちょうど二個</strong>、一直線上で自分の石二個に挟まれると、その二個が盤から除かれます。一個でも三個でもいけません。ちょうど二個です。</p>
+
+<p>つまり単独の石は取られません。三連も取られません。四連も取られません。死ぬのは「二個並び」だけです。空いた線に自分の石を二個並べた瞬間、そのゲームで唯一消せるものを作ったことになります。</p>
+
+<p>五目並べでは、隣り合う二個はすべての攻めの種です。三になり、四になり、勝ちになります。ペンテでは同じ二個が負債です。<a href="/ja-JP/blog/what-is-gomoku-and-how-do-you-win">五目並べを読めるようにする形の階段</a>（三、活三、四）は、ペンテだと一番下にもう一段増えます。その一段が罠です。</p>
+
+<p>だからペンテを打つ人は隙間を空けて組みます。両端が自分の石で埋まった二個、X O O X は永久に安全です。相手が閉じる石を置く場所がないからです。片側だけ空いた二個は、カウントダウンです。</p>
+
+<h2>自分から挟まれに行っても取られない</h2>
+
+<p>初めての人が必ず引っかかるのがこれで、普通の書き方のルール文からは読み取りにくいところです。取りが成立するのは、取る側の石が置かれて挟み込みが完成した瞬間だけです。盤が X O _ X のとき、空きに自分の石を入れて X O O X にしても、何も取られません。自分の二個は敵の石二個に挟まれたまま、無事に残ります。</p>
+
+<p>二度読んでください。空きを埋めるのは自殺ではありませんし、敵二個に挟まれた二個並びも死んでいません。二個並びを殺すのは、空いた端に相手の新しい石が来ることだけです。</p>
+
+<p>五目並べにはこの心配がないので、五目並べを打つ人は二個並びに無頓着になります。<a href="/ja-JP/">この盤</a>では二個並べても手を一手使うだけです。ペンテの盤では、同じ二個が相手の勝ち条件の五分の一になります。</p>
+
+<h2>十個取るという第二の勝ち方</h2>
+
+<p>五回取って十個、それで終わりです。盤の形は関係ありません。これは引き分け処理ではなく本当の第二勝利条件で、「良い形」の意味を変えます。</p>
+
+<p>五目並べでは盤が混むほど先手に有利です。守る側が使える空きが減るからです。ペンテでは混んだ盤は食べ放題です。置きっぱなしにした二個並びの一つ一つが、相手の別ルートを進めます。</p>
+
+<p>ペンテが手数より短く感じるのはこのせいでもあります。盤は広いのに、形で負けている人が取りで勝っていることがあり、二つの競走は同時に終わりません。</p>
+
+<h2>同じ欠陥に、二つの処方</h2>
+
+<p>どちらのゲームも同じ問いに答えを出す必要がありました。先手が勝ちすぎる、という問いです。五目並べ側の答えは連珠で、黒の三三、四四、長連を禁じました。ペンテの答えはトム・ブラウンリッヒの名で残っていて、置き場所の制限です。先手の二個目の石は、盤の中心から三交点以上離さなければなりません。</p>
+
+<p>思想は正反対です。連珠は「その手がどんな形か」を制限し、ペンテは「その手をどこに置けるか」を一手だけ制限します。<a href="/ja-JP/blog/gomoku-vs-renju">連珠の側の話</a>では、黒は打つ前に三つの禁形を毎回照合します。ペンテはルールブックを短く保ち、均衡を幾何学に任せました。</p>
+
+<p>どちらも解かれていません。十五路の自由五目並べは1993年に先手必勝が証明されていて、連珠はそのために存在します。ペンテは取りのルールのおかげで開いたままです。1983年に世界チャンピオンのロリー・テッシュが作った Keryo-Pente は三個取りを許し、取りの目標を十五個に上げました。どちらが公平かは、今も議論があります。</p>
+
+<h2>塞がれた線の値打ち</h2>
+
+<p>五目並べでは、塞がれた線は死です。相手の石が自分に必要な点に座っているなら、その方向は終わりで、別の方向へ移ります。</p>
+
+<p>ペンテでは、塞いでいる石を取れます。ただしその石の隣に仲間がいる場合だけです。だから「塞ぐ」は別の判断になります。線を止めるだけでなく、標的を差し出すことになるからです。塞ぎ石が二個並んでいたら、それは贈り物です。</p>
+
+<p>実務的にはこうです。塞ぐときは一個ずつ離して置き、二個並べないこと。二個並びの壁は、見えなかった取りに初級者が負ける典型的な形です。</p>
+
+<h2>今夜どちらを打つか</h2>
+
+<p>きれいな方がいいなら五目並べです。ルールは一段落で説明でき、盤は一目で全体が見え、鍛えられるのは脅威を読む力です。<a href="/ja-JP/blog/gomoku-vs-connect-four">コネクトフォーとの比較</a>は入り口として速いです。四連と五連の差は、量の差ではありません。</p>
+
+<p>牙のある方がいいならペンテです。盤上の二個並びがすべて判断になり、取った石の数という二つ目のスコアボードが付いてきます。</p>
+
+<ul>
+<li>盤：五目並べは十五路、ペンテは十九路。</li>
+<li>石が消えるか：五目並べでは消えない、ペンテでは二個ずつ消える。</li>
+<li>第二の勝ち方：五目並べにはない、ペンテは十個取る。</li>
+<li>先手の補正：連珠は禁形、ペンテは置き場所。</li>
+</ul>
+
+<p>五目並べの癖のままペンテを打つ前に、一つだけ。最初の反応は、丈夫な二個並びを作って伸ばすことでしょう。十五路ではそれが勝ち筋です。十九路では負け筋です。まず、自分が一局で何回二個を並べたかを数えてから、やめることです。</p>
+
+<p>取りのルール抜きで盤の広さだけ味わいたいなら、<a href="/ja-JP/">盤を十九路に切り替えて</a>フリースタイルで打ってください。何も消えないぶん、増えた空間が不自然なほど空いて見えます。広い盤が好きかどうかを、一番正直に確かめる方法です。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">石が取られない方で打つ</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">十五路、フリースタイル、アカウント不要。自分の石を並べるたびに身構えてしまう癖は、この盤で抜けます。</p>
+            <a href="/ja-JP/#game" class="cta-btn">五目並べを遊ぶ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五目並べとペンテの違い：盤が広く、石が消えるゲーム",
+    "description": "ペンテは十九路の囲碁盤を使い、一度に二個だけ取り、十個取れば勝ちです。十五路で石が消えない五目並べと、何がどう変わるのかを整理します。",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference"}
+  }
+  </script>
+</body>
+</html>

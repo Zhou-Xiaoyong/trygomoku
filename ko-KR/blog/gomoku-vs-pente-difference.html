@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오목과 펜테의 차이: 판은 넓고 돌은 잡힙니다 | 오목 블로그</title>
+  <meta name="description" content="펜테는 19줄 바둑판을 쓰고 한 번에 두 개만 잡으며, 열 개를 잡으면 이깁니다. 돌이 사라지지 않는 15줄 오목과 무엇이 어떻게 달라지는지 정리합니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference">
+  <meta property="og:title" content="오목과 펜테의 차이: 판은 넓고 돌은 잡힙니다">
+  <meta property="og:description" content="19줄과 15줄, 그리고 죽는 것은 두 개 나란히뿐. 펜테의 잡기가 오목의 상식을 어떻게 뒤집는지.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="오목과 펜테: 판이 넓고 돌이 사라집니다">
+  <meta name="twitter:description" content="같은 다섯 잇기인데 19줄 판, 두 개 잡기, 열 개 잡으면 승리가 더해집니다. 판 앞에서 실제로 달라지는 것.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">비교</span>
+          <h1 itemprop="headline">오목과 펜테의 차이: 판이 넓고, 돌이 사라지는 게임</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-06">2026-12-06</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>펜테는 판 위에 오목이 하나도 없이 끝날 수 있습니다. 돌 열 개를 잡으면 그걸로 끝이기 때문입니다. 규칙서의 이 한 줄이, 같은 "다섯을 잇는" 게임인데도 두 게임을 완전히 다른 것으로 만듭니다.</p>
+
+<p>펜테는 1977년에 나왔습니다. 오클라호마주 스틸워터의 피자집 Hideaway Pizza에서 설거지를 하던 게리 가브렐이 체크무늬 테이블보 위에서 손님들이 두는 걸 보고 만들었습니다. 이름은 그리스어로 다섯. 바탕은 일본의 니누키렌주이고, 원래 오목 계열 중에서 돌을 잡는 갈래입니다. 가브렐은 잡기 규칙을 남기고 초반 제한을 하나 더했습니다.</p>
+
+<h2>판은 바둑판이고, 늘어난 선은 장식이 아닙니다</h2>
+
+<p>펜테는 19줄 교점, 바둑과 같은 판에서 둡니다. 361개 점이고 오목의 225개보다 136개 많습니다. 숫자만 들으면 각주 같지만, 위협이 얼마나 멀리까지 닿는지를 세면 달라집니다. 가장 긴 대각선은 15줄 판에서 15점, 19줄 판에서 19점입니다. 서로 상관없는 두 전투가 동시에 판 위에서 진행됩니다.</p>
+
+<p>오목이 15줄에 머문 것은 그보다 넓으면 경주가 되지 않기 때문입니다. 펜테가 19줄에 남은 것은 잡기가 있어서 판이 다 차지 않기 때문입니다. 돌이 빠지니 중앙이 오래 열려 있고, 15줄이라면 30수에 결판날 승부가 50수에도 안 끝날 수 있습니다.</p>
+
+<h2>잡히는 모양은 하나뿐입니다</h2>
+
+<p>여기서 모든 것이 뒤집힙니다. 돌을 놓았을 때 상대 돌이 <strong>정확히 두 개</strong>, 한 줄에서 내 돌 두 개에 끼면 그 두 개가 판에서 빠집니다. 한 개도 세 개도 아닙니다. 정확히 두 개입니다.</p>
+
+<p>그래서 외톨이 돌은 잡히지 않습니다. 세 개 연속도 잡히지 않습니다. 네 개 연속도 잡히지 않습니다. 죽는 것은 "두 개 나란히"뿐입니다. 빈 줄에 내 돌을 두 개 나란히 놓는 순간, 이 게임에서 유일하게 지울 수 있는 것을 만든 셈입니다.</p>
+
+<p>오목에서 나란한 두 개는 모든 공격의 씨앗입니다. 셋이 되고, 넷이 되고, 이깁니다. 펜테에서 같은 두 개는 부채입니다. <a href="/ko-KR/blog/what-is-gomoku-and-how-do-you-win">오목을 읽히게 만드는 모양의 사다리</a>(셋, 열린 셋, 넷)는 펜테에서 맨 아래에 한 칸이 더 붙습니다. 그 한 칸이 함정입니다.</p>
+
+<p>그래서 펜테를 두는 사람은 틈을 두고 쌓습니다. 양 끝이 이미 내 돌로 막힌 두 개, X O O X는 영구히 안전합니다. 상대가 닫는 돌을 놓을 자리가 없기 때문입니다. 한쪽만 열린 두 개는 카운트다운입니다.</p>
+
+<h2>스스로 끼이러 들어가도 잡히지 않습니다</h2>
+
+<p>처음 두는 사람이 반드시 여기서 걸립니다. 그리고 보통의 규칙 설명으로는 잘 드러나지 않습니다. 잡기는 잡는 돌이 놓여 끼우기가 완성되는 순간에만 일어납니다. 판이 X O _ X일 때 빈칸에 내 돌을 넣어 X O O X로 만들어도 아무것도 잡히지 않습니다. 내 두 개는 적 돌 두 개 사이에 끼인 채로 멀쩡합니다.</p>
+
+<p>두 번 읽으십시오. 빈칸을 메우는 것은 자살이 아니고, 적 돌 둘에 끼인 두 개도 죽지 않습니다. 두 개를 죽이는 것은 열린 끝에 상대의 새 돌이 오는 것입니다.</p>
+
+<p>오목에는 이 걱정이 없으니 오목을 두는 사람은 두 개 나란히에 무심합니다. <a href="/ko-KR/">이 판</a>에서는 두 개를 나란히 놓아도 한 수를 쓸 뿐입니다. 펜테 판에서는 같은 두 개가 상대 승리 조건의 5분의 1입니다.</p>
+
+<h2>열 개를 잡는 두 번째 승리</h2>
+
+<p>다섯 번 잡아 열 개면 끝입니다. 판의 모양은 상관없습니다. 무승부 처리용이 아니라 진짜 두 번째 승리 조건이고, "좋은 모양"의 정의를 바꿉니다.</p>
+
+<p>오목에서는 판이 빽빽할수록 주도권을 쥔 쪽에 유리합니다. 수비하는 쪽이 쓸 빈 점이 줄기 때문입니다. 펜테에서 빽빽한 판은 뷔페입니다. 그냥 두고 온 두 개 나란히 하나하나가 상대의 다른 승리 경로를 밀어 줍니다.</p>
+
+<p>펜테가 수에 비해 짧게 느껴지는 이유이기도 합니다. 판은 넓은데 모양에서 지고 있는 사람이 잡기에서 이기고 있을 수 있고, 두 경주는 같이 끝나지 않습니다.</p>
+
+<h2>같은 결함에 두 가지 처방</h2>
+
+<p>두 게임 모두 같은 질문에 답해야 했습니다. 선수가 너무 많이 이긴다는 질문입니다. 오목 쪽 답은 렌주이고, 흑의 삼삼, 사사, 장련을 금지했습니다. 펜테의 답은 톰 브라운리히의 이름으로 남아 있고, 놓는 자리 제한입니다. 선수의 두 번째 돌은 판 중심에서 세 교점 이상 떨어져야 합니다.</p>
+
+<p>철학은 정반대입니다. 렌주는 "그 수가 어떤 모양인가"를 제한하고, 펜테는 "그 수를 어디에 놓을 수 있는가"를 한 수만 제한합니다. <a href="/ko-KR/blog/gomoku-vs-renju">렌주 쪽 이야기</a>에서는 흑이 두기 전에 세 가지 금형을 매번 대조합니다. 펜테는 규칙서를 짧게 두고 균형을 기하학에 맡겼습니다.</p>
+
+<p>둘 다 풀리지 않았습니다. 15줄 자유 오목은 1993년에 선수 필승이 증명되었고, 렌주는 바로 그 때문에 존재합니다. 펜테는 잡기 규칙 덕분에 열려 있습니다. 1983년 세계 챔피언 롤리 테시가 만든 Keryo-Pente는 세 개 잡기를 허용하고 잡기 목표를 열다섯 개로 올렸습니다. 어느 쪽이 더 공정한지는 지금도 논쟁입니다.</p>
+
+<h2>막힌 줄의 값</h2>
+
+<p>오목에서 막힌 줄은 죽은 줄입니다. 상대 돌이 내가 필요한 점에 앉아 있으면 그 방향은 끝이고, 다른 방향으로 갑니다.</p>
+
+<p>펜테에서는 막는 돌을 잡을 수 있습니다. 단 그 돌 옆에 동료가 있을 때만입니다. 그래서 "막기"는 다른 종류의 판단이 됩니다. 줄을 세우는 것만이 아니라 표적을 내주는 일이기 때문입니다. 막는 돌이 두 개 나란히 있으면 그것은 선물입니다.</p>
+
+<p>실전 요령은 이렇습니다. 막을 때는 한 개씩 띄어 놓고, 두 개를 나란히 두지 마십시오. 두 개 나란히로 만든 벽은 초보가 보지 못한 잡기에 지는 전형적인 모양입니다.</p>
+
+<h2>오늘 밤 어느 쪽을 둘까</h2>
+
+<p>깔끔한 쪽이 좋으면 오목입니다. 규칙은 한 단락으로 설명되고, 판은 한눈에 다 들어오고, 기르는 것은 위협을 읽는 힘입니다. <a href="/ko-KR/blog/gomoku-vs-connect-four">커넥트 포와의 비교</a>가 더 빠른 입구입니다. 네 개와 다섯 개의 차이는 양의 차이가 아닙니다.</p>
+
+<p>이빨이 있는 쪽이 좋으면 펜테입니다. 판 위의 두 개 나란히가 전부 판단이 되고, 잡은 돌 개수라는 두 번째 점수판이 따라붙습니다.</p>
+
+<ul>
+<li>판: 오목은 15줄, 펜테는 19줄.</li>
+<li>돌이 사라지는가: 오목은 아니고, 펜테는 두 개씩.</li>
+<li>두 번째 승리: 오목에는 없고, 펜테는 열 개.</li>
+<li>선수 보정: 렌주는 금형, 펜테는 자리.</li>
+</ul>
+
+<p>오목 습관으로 펜테를 두기 전에 하나만. 첫 반응은 단단한 두 개를 만들고 늘리는 것일 겁니다. 15줄에서는 그게 이기는 길입니다. 19줄에서는 지는 길입니다. 먼저 한 판에 두 개를 몇 번이나 나란히 놓았는지 세어 보고, 그다음에 멈추십시오.</p>
+
+<p>잡기 규칙 없이 판 크기만 느껴 보고 싶다면 <a href="/ko-KR/">판을 19줄로 바꾸고</a> 프리스타일로 두십시오. 아무것도 빠지지 않으니 늘어난 공간이 어색할 만큼 비어 보입니다. 넓은 판을 좋아하는지 확인하는 가장 솔직한 방법입니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">돌이 잡히지 않는 쪽으로 두기</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">15줄, 프리스타일, 계정 없음. 내 돌을 나란히 놓을 때마다 움츠러드는 습관은 이 판에서 사라집니다.</p>
+            <a href="/ko-KR/#game" class="cta-btn">오목 두러 가기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "오목과 펜테의 차이: 판이 넓고, 돌이 사라지는 게임",
+    "description": "펜테는 19줄 바둑판을 쓰고 한 번에 두 개만 잡으며, 열 개를 잡으면 이깁니다. 돌이 사라지지 않는 15줄 오목과 무엇이 어떻게 달라지는지 정리합니다.",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference"}
+  }
+  </script>
+</body>
+</html>

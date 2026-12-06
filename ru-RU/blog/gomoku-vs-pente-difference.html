@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-pente-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гомоку и пенте: доска больше, а камни можно съесть | Блог Гомоку</title>
+  <meta name="description" content="Пенте играют на доске 19×19, снимают ровно два камня за раз и выигрывают десятью. Чем это отличается от гомоку на пятнадцати линиях, где камни не уходят.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-pente-difference">
+  <meta property="og:title" content="Гомоку и пенте: доска больше, а камни можно съесть">
+  <meta property="og:description" content="Девятнадцать линий вместо пятнадцати, и единственная фигура, которая умирает, — пара. Как взятие переворачивает привычки из гомоку.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Гомоку и пенте: доска шире, камни исчезают">
+  <meta name="twitter:description" content="Цель та же, но добавляются доска 19×19, взятие парами и победа десятью камнями. Что меняется за столом.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Перейти к содержанию</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ru-RU/" class="nav-logo" aria-label="Гомоку Онлайн — главная">&#9678;&#9675; Гомоку Онлайн</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить навигационное меню" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ru-RU/#game">Играть</a></li>
+        <li><a href="/ru-RU/#rules">Правила</a></li>
+        <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+        <li><a href="/ru-RU/#history">История</a></li>
+        <li><a href="/ru-RU/blog/" class="active" aria-current="page">Блог</a></li>
+        <li><a href="/ru-RU/#faq">FAQ</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU" selected>Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Сравнение</span>
+          <h1 itemprop="headline">Гомоку и пенте: доска шире, и камни исчезают с неё</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-06">2026-12-06</time>
+            <span class="blog-read-time">8 мин чтения</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Партия в пенте может закончиться, когда на доске нет ни одной пятёрки. Десяти съеденных камней достаточно. Одна эта строка в правилах делает игру совсем не похожей на гомоку, хотя обе про то, чтобы выстроить пять в ряд.</p>
+
+<p>Пенте появился в 1977 году. Его придумал Гэри Габрел, который мыл посуду в пиццерии Hideaway Pizza в Стиллуотере, штат Оклахома, и смотрел, как посетители играют на клетчатых скатертях. Название греческое, означает «пять». Основой стало японское ню:ни-рэндзю, вариант гомоку, где камни уже снимались с доски. Габрел оставил взятие и добавил одно ограничение на начало партии.</p>
+
+<h2>Это доска для го, и лишние линии не украшение</h2>
+
+<p>Пенте играют на пересечениях 19&times;19, на той же сетке, что и в го. Триста шестьдесят один пункт против двухсот двадцати пяти у гомоку. Число выглядит сноской, пока не посчитаешь, сколько нужно пройти: самая длинная диагональ занимает пятнадцать пунктов на доске гомоку и девятнадцать на доске пенте. Два несвязанных сражения успевают идти одновременно.</p>
+
+<p>Гомоку остановился на пятнадцати линиях, потому что дальше игра перестаёт быть гонкой. Пенте остался на девятнадцати, потому что взятие не даёт доске заполниться. Камни уходят, середина дольше остаётся открытой, и партия, которая на пятнадцати линиях решилась бы к тридцатому ходу, на пятидесятом может быть ещё не решена.</p>
+
+<h2>Съесть можно ровно одну фигуру</h2>
+
+<p>Вот правило, которое переворачивает всё. Если вы ставите камень так, что <strong>ровно два</strong> камня противника оказываются между ним и другим вашим камнем на одной прямой, эти два снимаются. Не один. Не три. Ровно два.</p>
+
+<p>Значит, одиночный камень неуязвим. Три подряд неуязвимы. Четыре подряд неуязвимы. Умирает только пара. Поставили два своих камня рядом на открытой линии — создали единственное, что противник в этой игре может удалить.</p>
+
+<p>В гомоку соседняя пара служит семенем любой атаки: она становится тройкой, тройка четвёркой, четвёрка выигрывает. В пенте та же пара становится обязательством. <a href="/ru-RU/blog/what-is-gomoku-and-how-do-you-win">Та лестница форм, которая делает гомоку читаемым</a> (тройка, открытая тройка, четвёрка), в пенте получает ещё одну ступень снизу, и эта ступень оказывается ловушкой.</p>
+
+<p>Поэтому в пенте строят с промежутками. Пара, у которой оба конца уже заняты своими камнями, X O O X, стоит навсегда: противнику некуда поставить замыкающий камень. Пара с одним открытым концом превращается в обратный отсчёт.</p>
+
+<h2>Самому влезть под взятие нельзя</h2>
+
+<p>Новички проигрывают на этом первую партию, и по обычной формулировке правил этого не видно. Взятие происходит только тогда, когда снимающий камень поставлен и зажим замкнулся. Если на доске X O _ X, а вы ставите свой камень в промежуток, получая X O O X, ничего не снимается. Ваша пара стоит между двумя чужими камнями и остаётся целой.</p>
+
+<p>Прочитайте ещё раз, потому что это против инстинкта. Заполнить промежуток не самоубийство, и пара, зажатая двумя камнями противника, не мертва. Пару убивает только новый камень противника на открытом конце.</p>
+
+<p>В гомоку такой заботы нет, поэтому игроки в гомоку небрежны с парами. На <a href="/ru-RU/">этой доске</a> два камня рядом стоят вам одного темпа. На доске пенте те же два камня дают противнику пятую часть условия победы.</p>
+
+<h2>Десять камней как второй способ выиграть</h2>
+
+<p>Пять взятий, десять камней, и партия закончена, какая бы форма ни стояла на доске. Это настоящее второе условие победы, а не размен, и оно меняет представление о хорошей позиции.</p>
+
+<p>В гомоку тесная доска выгодна тому, у кого инициатива: у защищающегося меньше свободных пунктов. В пенте тесная доска превращается в шведский стол. Каждая оставленная без присмотра пара работает на чужую победу по счёту.</p>
+
+<p>Отсюда и ощущение, что пенте короче, чем следует из числа ходов. Доска больше, но тот, кто проигрывает по форме, может выигрывать по взятиям, и эти две гонки финишируют в разное время.</p>
+
+<h2>Одна и та же болезнь, два лекарства</h2>
+
+<p>Обеим играм пришлось ответить на один вопрос: первый игрок выигрывает слишком часто. Ответ гомоку в рэндзю состоял в запрете чёрным двойной тройки, двойной четвёрки и длинного ряда. Ответ пенте записан на Тома Браунлиха и выглядит иначе: второй камень первого игрока обязан стоять не ближе трёх пересечений от центра.</p>
+
+<p>Философии противоположные. Рэндзю ограничивает, какой формы может быть ход. Пенте ограничивает, куда можно поставить камень, и только один раз. <a href="/ru-RU/blog/gomoku-vs-renju">В версии рэндзю</a> чёрные перед каждым ходом сверяются с тремя запрещёнными формами. Пенте оставил правила короткими и отдал баланс геометрии.</p>
+
+<p>Ни одна не решена до конца. Свободное гомоку на пятнадцати линиях с 1993 года доказанно выигрывается первым игроком, ради чего рэндзю и существует. Пенте держится открытым из-за взятия: вариант Keryo-Pente, придуманный в 1983 году чемпионом мира Ролли Тешем, разрешает брать три камня и поднимает цель до пятнадцати, и спор о том, какая версия честнее, не закончен.</p>
+
+<h2>Сколько стоит перекрытая линия</h2>
+
+<p>В гомоку перекрытая линия мертва. Камень противника стоит на нужном вам пункте, это направление закончилось, ищите другое.</p>
+
+<p>В пенте перекрывающий камень можно съесть, но только если рядом с ним стоит свой. Поэтому блокировка становится другим решением: вы не просто останавливаете линию, вы подставляете цель, а пара блокирующих камней становится подарком.</p>
+
+<p>Практически это так: перекрывайте одиночными камнями с промежутками, никогда двумя подряд. Стена из пар оказывается типичной формой, в которой новичок проигрывает взятию, которого не видел.</p>
+
+<h2>Что играть сегодня вечером</h2>
+
+<p>Гомоку, если хочется игры почище. Правила укладываются в абзац, доска видна целиком, и тренируется одно умение: читать угрозы. <a href="/ru-RU/blog/gomoku-vs-connect-four">Сравнение с «Четырьмя в ряд»</a> быстрее вводит в тему, если вы в неё играли: разница между четырьмя и пятью не количественная.</p>
+
+<p>Пенте, если хочется версию с зубами. Каждая пара на доске требует решения, а счёт съеденных камней даёт второе табло.</p>
+
+<ul>
+<li>Доска: пятнадцать линий в гомоку, девятнадцать в пенте.</li>
+<li>Камни уходят: в гомоку никогда, в пенте парами.</li>
+<li>Второе условие победы: в гомоку нет, в пенте десять камней.</li>
+<li>Поправка на первый ход: запрещённые формы в рэндзю, место в пенте.</li>
+</ul>
+
+<p>Одно предупреждение перед первой партией в пенте с привычкой из гомоку. Первое желание будет построить крепкую пару и тянуть её дальше, потому что на пятнадцати линиях это и есть выигрыш. На девятнадцати это проигрыш. Сначала посчитайте, сколько раз за партию вы поставили два камня рядом, и перестаньте это делать.</p>
+
+<p>Если хочется почувствовать размер доски без правила взятия, <a href="/ru-RU/">переключите доску на девятнадцать линий</a> и играйте свободно. С доски ничего не уходит, и лишнее пространство кажется нелепо пустым. Это самый честный способ понять, нравится ли вам большой квадрат.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Сыграть в версию, где ничего не съедают</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Пятнадцать линий, свободные правила, без аккаунта. Привычка вздрагивать над собственной парой камней снимется на этой доске.</p>
+            <a href="/ru-RU/#game" class="cta-btn">Играть в гомоку</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Гомоку Онлайн</p>
+          <p class="footer-tagline">Классическая игра «Пять в ряд» — бесплатно.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Быстрые ссылки</h4>
+          <ul>
+            <li><a href="/ru-RU/#game">Играть</a></li>
+            <li><a href="/ru-RU/#rules">Правила</a></li>
+            <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+            <li><a href="/ru-RU/#history">История</a></li>
+            <li><a href="/ru-RU/blog/">Блог</a></li>
+            <li><a href="/ru-RU/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>О сайте</h4>
+          <ul>
+            <li><a href="/ru-RU/about">О нас</a></li>
+            <li><a href="/privacy">Политика конфиденциальности</a></li>
+            <li><a href="/ru-RU/#game">Играть сейчас</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Гомоку Онлайн. Бесплатно — без регистрации.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Гомоку и пенте: доска шире, и камни исчезают с неё",
+    "description": "Пенте играют на доске 19×19, снимают ровно два камня за раз и выигрывают десятью. Чем это отличается от гомоку на пятнадцати линиях, где камни не уходят.",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {"@type": "Organization", "name": "Гомоку Онлайн"},
+    "publisher": {"@type": "Organization", "name": "Гомоку Онлайн", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ru-RU/blog/gomoku-vs-pente-difference"}
+  }
+  </script>
+</body>
+</html>

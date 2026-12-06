@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-pente-difference">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-pente-difference">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gomoku vs Pente: Bigger Board, Stones That Can Be Eaten | Gomoku Blog</title>
+  <meta name="description" content="Pente uses a 19x19 Go board, captures exactly two stones at a time and can be won by taking ten. What that changes about pairs, blocked lines and openings.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <meta property="og:title" content="Gomoku vs Pente: Bigger Board, Stones That Can Be Eaten">
+  <meta property="og:description" content="Nineteen lines instead of fifteen, and the only shape that can die is a pair. How Pente's capture rule rewires everything gomoku taught you.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/blog/gomoku-vs-pente-difference">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gomoku vs Pente: The Board Is Bigger and Stones Disappear">
+  <meta name="twitter:description" content="Pente keeps gomoku's goal but adds a 19x19 board, pair captures and a ten-stone win. Here is what actually changes at the table.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Skip to content</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../" class="nav-logo" aria-label="Gomoku Online Home">&#9678;&#9675; Gomoku</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../#game">Play</a></li>
+        <li><a href="../#rules">Rules</a></li>
+        <li><a href="../#strategy">Strategy</a></li>
+        <li><a href="../#history">History</a></li>
+        <li><a href="./" class="active" aria-current="page">Blog</a></li>
+        <li><a href="../#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Comparison</span>
+          <h1 itemprop="headline">Gomoku vs Pente: Bigger Board, and Stones That Can Disappear</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-06">2026-12-06</time>
+            <span class="blog-read-time">8 min read</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>A Pente game can end with no five in a row anywhere on the board. Ten captured stones is enough. That one line in the rulebook is the whole reason the game plays nothing like gomoku, even though both are about lining up five.</p>
+
+<p>Pente appeared in 1977, invented by Gary Gabrel, who was washing dishes at Hideaway Pizza in Stillwater, Oklahoma, and watching customers play on the checkered tablecloths. The name is Greek for five. The rules came out of ninuki-renju, a Japanese gomoku variant that already had captures, and Gabrel kept the capture and added an opening restriction.</p>
+
+<h2>It is a Go board, and the extra lines matter</h2>
+
+<p>Pente is played on 19&times;19 intersections, the same grid as Go. That is 361 points against gomoku's 225. The number sounds like a footnote until you count how far a threat has to reach: the longest diagonal runs fifteen points on a gomoku board and nineteen on Pente's. Two unrelated fights can run at the same time.</p>
+
+<p>Gomoku settled on fifteen because past that the game stops being a race. Pente stayed on nineteen because captures keep the board from filling up. Stones come off, the middle stays open longer, and a game that would be decided by move thirty on fifteen lines can still be unresolved at move fifty.</p>
+
+<h2>Exactly one shape can be eaten</h2>
+
+<p>Here is the rule that rewires everything. If you place a stone so that <strong>exactly two</strong> of your opponent's stones sit between it and another of your stones along a straight line, those two are removed. Not one. Not three. Exactly two.</p>
+
+<p>So a lone stone is immortal. A row of three is immortal. A row of four is immortal. Only a pair dies. Put two of your stones side by side on an open line and you have created the only thing in the game your opponent can delete.</p>
+
+<p>In gomoku, an adjacent pair is the seed of every attack: it becomes a three, the three becomes a four, the four wins. In Pente the same pair is a liability. <a href="what-is-gomoku-and-how-do-you-win">The shape ladder that makes gomoku readable</a> (three, open three, four) gets one extra rung at the bottom in Pente, and that rung is a trap.</p>
+
+<p>Pente players therefore build with gaps. A pair with both ends already occupied by your own stones, X O O X, is permanent: your opponent has nowhere to put the closing stone. A pair with one open end is a countdown.</p>
+
+<h2>You cannot walk into a capture</h2>
+
+<p>New players lose their first Pente game to this, and it is not obvious from the rule as usually written. Captures happen only when the capturing stone is placed and the sandwich closes. If the position is X O _ X and you drop your stone into the gap, making X O O X, nothing is captured. Your pair sits between two enemy stones and stays there.</p>
+
+<p>Read that twice, because it inverts the instinct. Filling a gap is not suicide, and a pair squeezed between two enemy stones is not dead. What kills a pair is an opponent's fresh stone arriving at an open end.</p>
+
+<p>Gomoku has no such worry, which is why gomoku players are careless with pairs. On <a href="../">this board</a> two stones in a row cost you a tempo and nothing else. On a Pente board the same two stones are a fifth of the opponent's win condition.</p>
+
+<h2>Ten stones is a second way to win</h2>
+
+<p>Five captures, ten stones, and the game is over regardless of the shape on the board. That is a real second win condition, not a tiebreak, and it changes what a good position looks like.</p>
+
+<p>In gomoku a crowded board favours whoever holds the initiative, because the defender has fewer empty points left to use. In Pente a crowded board is a buffet. Every pair you leave lying around is progress toward the opponent's other win.</p>
+
+<p>This is also why Pente games feel shorter than their move count suggests. The board is bigger, but a player who is losing on shape can still be winning on captures, and the two races finish at different times.</p>
+
+<h2>Two different fixes for the same problem</h2>
+
+<p>Both games had to answer one question: the first player wins too often. Gomoku's answer, in renju, was to forbid black's double-three, double-four and overline. Pente's answer, credited to Tom Braunlich, is a placement rule instead: the first player's second stone must land at least three intersections away from the centre.</p>
+
+<p>Those are opposite philosophies. Renju restricts what a move may be. Pente restricts where a move may go, once. <a href="gomoku-vs-renju">The renju version of this problem</a> produces a game where black checks every threat against three forbidden shapes before playing it. Pente keeps the rulebook short and pushes the balance into geometry.</p>
+
+<p>Neither game is solved. Freestyle gomoku on fifteen lines has been a proven first-player win since 1993, which is exactly why renju exists. Pente's capture rule keeps it open: the 1983 variant Keryo-Pente, from world champion Rollie Tesh, lets you eat three stones at a time and raises the capture target to fifteen, and people still argue about which version is fairer.</p>
+
+<h2>What a blocked line is worth</h2>
+
+<p>In gomoku a blocked line is dead. If the opponent's stone sits on the point you need, that direction is finished and you move to another one.</p>
+
+<p>In Pente the block can be eaten, but only if it is standing next to a friend. That makes blocking a different kind of decision: you are not just stopping a line, you are offering a target, and a pair of blockers is a gift.</p>
+
+<p>The practical version: block with single stones spaced apart, never two together. A wall of pairs is how beginners lose to a capture they never saw coming.</p>
+
+<h2>Which one to play tonight</h2>
+
+<p>Gomoku if you want the cleaner game. The rules fit in a paragraph, the board is small enough to see whole, and the skill you build is reading threats. <a href="gomoku-vs-connect-four">The Connect Four comparison</a> is the faster on-ramp if you have played that one, because four in a row against five is a difference in kind.</p>
+
+<p>Pente if you want the version with teeth. Every pair on the board is a decision, and the count of captured stones gives you a second scoreboard to watch.</p>
+
+<ul>
+<li>Board: fifteen lines for gomoku, nineteen for Pente.</li>
+<li>Stones removed: never in gomoku, in pairs in Pente.</li>
+<li>Second win condition: none in gomoku, ten captured stones in Pente.</li>
+<li>First-move fix: forbidden shapes in renju, a placement rule in Pente.</li>
+</ul>
+
+<p>One warning before you try Pente on a gomoku habit. Your first instinct will be to build a solid pair and extend it, because that wins on fifteen lines. It loses on nineteen. Start by counting how often you place two stones next to each other, then stop doing it.</p>
+
+<p>If you want the board size without the capture rule, <a href="../">switch to nineteen lines</a> and play freestyle. Nothing comes off, which makes the extra space feel absurdly empty, and that is the honest way to find out whether you actually like a bigger grid.</p>
+
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Play the version where nothing gets eaten</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Fifteen lines, freestyle, no account. If you keep flinching at your own pairs, this board will cure it.</p>
+            <a href="../#game" class="cta-btn">Play Gomoku Now</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Gomoku Online</p>
+          <p class="footer-tagline">The classic game of Five in a Row, free to play.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../#game">Play Game</a></li>
+            <li><a href="../#rules">Rules</a></li>
+            <li><a href="./">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+        <p>&copy; 2026 Gomoku Online. Free to play &mdash; no sign-up required.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gomoku vs Pente: Bigger Board, and Stones That Can Disappear",
+    "description": "Pente uses a 19x19 Go board, captures exactly two stones at a time and can be won by taking ten. What that changes about pairs, blocked lines and openings.",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {"@type": "Organization", "name": "Gomoku Online"},
+    "publisher": {"@type": "Organization", "name": "Gomoku Online", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/blog/gomoku-vs-pente-difference"}
+  }
+  </script>
+</body>
+</html>
