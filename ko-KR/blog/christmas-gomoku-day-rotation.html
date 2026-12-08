@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/christmas-gomoku-day-rotation">
+  <link rel="prefetch" href="/zh-CN/blog/christmas-gomoku-day-rotation">
+  <link rel="prefetch" href="/ja-JP/blog/christmas-gomoku-day-rotation">
+  <link rel="prefetch" href="/ru-RU/blog/christmas-gomoku-day-rotation">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>크리스마스 당일 오목 순번과 접기 규칙 | 오목 블로그</title>
+  <meta name="description" content="태블릿 하나에 다섯 명. 판이 멈추는 곳은 규칙도 시계도 아니라 다음에 누가 앉는가입니다. 이긴 사람이 자리를 지키고, 새로 앉은 사람이 흑을 잡고, 연승마다 죽은 돌을 하나 얹습니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-day-rotation">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/christmas-gomoku-day-rotation">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/christmas-gomoku-day-rotation">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/christmas-gomoku-day-rotation">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/christmas-gomoku-day-rotation">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/christmas-gomoku-day-rotation">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-day-rotation">
+  <meta property="og:title" content="크리스마스 순번 돌리기: 다음은 누구, 얼마나 접어 줄까">
+  <meta property="og:description" content="이긴 사람은 남고, 도전자는 흑, 연승 한 판에 죽은 돌 하나, 세 개가 상한입니다. 그 뒤에는 시계로 조절합니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/christmas-gomoku-day-rotation">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="다섯 명에 화면 하나면 대진표보다 줄 세우기">
+  <meta name="twitter:description" content="자리는 이긴 사람에게, 흑은 방금 앉은 사람에게. 접기는 계속 이기는 사람에게.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">가족과 생활</span>
+          <h1 itemprop="headline">크리스마스 당일 순번 돌리기: 다음에 누가 앉고, 얼마나 접어 주는가</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-08">2026-12-08</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>크리스마스 오후 네 시 십 분. 태블릿이 과일 바구니에 기대어 있고 두 사람이 허리를 굽힌 채 두고 있으며, 나머지 세 사람은 뒤에 서서 할 일이 없습니다. 판은 벌써 사십 분째 붙어 있습니다. 다음에 누가 앉을지는 아무도 말하지 않았습니다.</p>
+
+<p>명절 대국이 무너지는 지점이 여기입니다. 규칙도, 시계도 아닙니다. 넘겨주는 자리에서 막힙니다. 화면 하나, 사람 다섯, 합의된 순서가 없습니다. 해법은 순번 돌리기이고, 그 순번에는 돌을 놓기 전에 종이에 적어 둘 숫자 세 개가 필요합니다.</p>
+
+<h2>화면 하나에 다섯 명이라면 줄을 세웁니다</h2>
+
+<p>이긴 사람이 남습니다. 앉은 사람은 질 때까지 자리를 지키고, 줄의 맨 앞사람이 도전자 색을 받습니다. 대진표는 만들지 않습니다. 냉장고에 붙이는 표도, 저녁 뒤에 제대로 된 리그를 하자는 약속도 없습니다. 가족 식탁의 대진표는 전화를 받으러 일어난 첫 사람에서 무너지고, 기다리던 네 사람은 아무도 관심 없는 준결승을 보게 됩니다.</p>
+
+<p>이긴 사람이 남는 방식에도 분명한 결함이 있습니다. 가장 센 사람이 한 시간을 차지할 수 있습니다. 그 결함을 메우는 것이 아래의 단계별 접기입니다.</p>
+
+<h2>도전자는 언제나 흑을 잡습니다</h2>
+
+<p>9줄 판에서 중앙점은 다섯 줄을 만드는 스무 가지 방법에 모두 들어갑니다. 가로 다섯, 세로 다섯, 두 대각선에 각각 다섯입니다. 이 점을 넘겨주면 다음 열 수 남짓을 그 값을 갚는 데 씁니다.</p>
+
+<p>그래서 자리는 이미 앉아 있는 사람에게, 흑은 방금 앉은 사람에게 갑니다. 이 판에서 비용도 설명도 들지 않는 유일한 접기이고, 동시에 공정한 쪽입니다. 십 분을 지켜본 사람은 앉아 있는 사람이 즐겨 만드는 모양을 이미 다 봤습니다.</p>
+
+<p>렌주는 같은 문제를 규칙으로 정합니다. 흑의 첫 수는 중앙점에 고정되고, 흑의 삼삼과 사사, 장련은 그 자리에서 거부됩니다. 돌이 튕겨 돌아오고 안내가 2.5초쯤 뜨며, 그래도 흑 차례는 그대로입니다. 이 거부는 규칙을 아는 두 사람에게는 괜찮고, 육 분마다 손이 바뀌는 줄에는 독입니다. <a href="/ko-KR/blog/gomoku-rules-for-kids-explained">아이에게 읽어 주려고 쓴 규칙</a>이 이 자리에 맞습니다. 시끄러운 방을 견디도록 만들어져 있습니다.</p>
+
+<h2>연승 한 판에 죽은 돌 하나</h2>
+
+<p>여기에는 접기 버튼도, 집도, 패스도 없습니다. 움직일 수 있는 것은 셋뿐이고, 저녁 중간에 돌릴 수 있는 것은 하나뿐입니다. 색과 규칙, 그리고 바깥 줄에 두는 죽은 돌입니다.</p>
+
+<p>죽은 돌은 이렇게 씁니다. 연승한 사람은 진짜 첫 수를 두기 전에 연승 횟수만큼 바깥 줄에 돌을 놓습니다. 최대 세 개이고, 그 돌은 버린 돌입니다. 버린 돌이란 가장자리 교차점을 차지하면서 다섯 줄에 끼지 못하는 돌입니다. 단, 두 개가 맞닿아서는 안 됩니다. 붙은 죽은 돌은 살아 있는 연결이 되어 반대 방향의 접기가 됩니다.</p>
+
+<p>상한은 세 개입니다. 9줄 판에서 네 번째를 놓으면 변의 줄이 완전히 사라지고 판이 판 구실을 못 합니다. 그 다음부터는 시계로 갑니다. 연승한 사람은 한 수 10초, 도전자는 20초를 그대로 씁니다. 10초는 이미 정한 수를 놓기에는 충분하고 삼삼을 읽기에는 부족합니다. <a href="/ko-KR/blog/gomoku-timed-mode-how-to-play-fast">짧은 제한 시간에서의 두는 법</a>은 어떤 위협이 눈에 들어오는지를 바꿉니다.</p>
+
+<h2>순번 카드</h2>
+
+<table class="compare-table">
+<thead>
+<tr class="tr-dark"><th>시간대</th><th>판</th><th>한 수 초</th><th>접기</th><th>흑</th></tr>
+</thead>
+<tbody>
+<tr class="tr-light"><td>식사 전, 네 명이 기다림</td><td>9&times;9</td><td>20</td><td>없음(첫 판만)</td><td>식탁에서 가장 어린 사람</td></tr>
+<tr class="tr-dark"><td>줄이 돌기 시작할 때</td><td>9&times;9</td><td>20</td><td>연승마다 죽은 돌 하나, 세 개 상한</td><td>도전자</td></tr>
+<tr class="tr-light"><td>제대로 두는 두 사람</td><td>15&times;15</td><td>30</td><td>맞대국, 판마다 색 교대</td><td>직전 판 진 사람</td></tr>
+<tr class="tr-dark"><td>어른 하나와 아이 하나만 남음</td><td>9&times;9</td><td>30</td><td>어른이 바깥 줄에 죽은 돌 세 개</td><td>아이</td></tr>
+<tr class="tr-light"><td>밤 열한 시, 둘만 남음</td><td>19&times;19</td><td>40</td><td>맞대국</td><td>번갈아</td></tr>
+</tbody>
+</table>
+
+<p>접기 칸은 취향이 아니라 단계로 읽으십시오. 모든 줄이 계속 이기는 사람에게 부담을 더합니다. 실력이 섞인 식탁을 두 번째 판 뒤까지 앉혀 두는 방법은 그것뿐입니다.</p>
+
+<h2>전적은 종이에 적습니다</h2>
+
+<p>이 판의 점수판은 색으로 셉니다. 흑, 백, 무승부. 판이 바뀌어도 지워지지 않습니다. 육 분마다 색이 바뀌는 순번에서 7 대 5는 사람 수가 아니라 자리 수이고, 오목과 무관한 말다툼 하나를 부릅니다.</p>
+
+<p>봉투와 연필이 낫습니다. 이름, 판 수, 승수. 다섯 줄이면 이십 초입니다. 점수판을 쓰고 싶다면 색을 저녁 내내 고정하십시오. 한 사람이 끝까지 흑을 잡고 선수의 이점은 보정하지 않는 쪽입니다. 둘 중 하나를 첫 돌 전에 고르십시오.</p>
+
+<h2>앉아 있는 사람과 두고, 기계와는 두지 않습니다</h2>
+
+<p>순번 돌리기는 친구와 대국입니다. 컴퓨터 대국에서는 사람 색이 한 판 내내 고정되므로 태블릿을 중간에 넘길 수 없습니다.</p>
+
+<p>혼자 한 판을 둘 때도 기계를 남긴다면 중급에 두십시오. 상급은 한 수에 최대 12초를 쓰는데, 그 12초면 다섯 명의 줄이 부엌으로 흩어집니다. 힌트가 훨씬 얌전합니다. 추천 자리에 3초 반짝이고 끝입니다. <a href="/ko-KR/blog/gomoku-ai-difficulty-levels-which-to-pick">단계별 응답 시간</a>이 이것을 순번에서 빼야 하는 이유입니다.</p>
+
+<h2>밤 아홉 시의 모습</h2>
+
+<p>여섯 판, 다섯 명, 화면 하나. 누구 차례인지 묻는 말이 나오지 않습니다. 규칙이 이미 답했기 때문입니다. 일곱 살은 두 번 이겼고, 둘 다 9줄에서 흑을 잡은 판이었습니다. 점심 뒤로 지지 않던 어른은 마지막 판을 모서리의 죽은 돌 하나와 10초 시계로 시작했습니다.</p>
+
+<p>접시를 아직 치우기 전에 설정하십시오. 9줄, 자유 규칙, 한 수 20초, 새로 앉은 사람이 흑. <a href="/ko-KR/">판은 브라우저에서 열리고</a> 9줄 한 판은 육 분쯤 걸립니다. 순서는 봉투 뒤에 적어 태블릿 밑에 두십시오.</p>
+
+<p>숫자 자체, 즉 당일이 아니라 미리 정해 두어야 하는 세 가지는 <a href="/ko-KR/blog/christmas-gomoku-handicap-and-clock">3주 전 준비 글</a>에 있습니다. 순번 돌리기는 그 숫자가 정해진 뒤에 벌어지는 일입니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">9줄, 한 수 20초, 새로 앉은 사람이 흑</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">판은 브라우저에서 바로 열립니다. 설치할 것은 없습니다. 순서가 된 사람에게 태블릿을 넘기세요.</p>
+            <a href="/ko-KR/#game" class="cta-btn">지금 오목 두기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "크리스마스 당일 순번 돌리기: 다음에 누가 앉고, 얼마나 접어 주는가",
+    "description": "태블릿 하나에 다섯 명. 판이 멈추는 곳은 규칙도 시계도 아니라 다음에 누가 앉는가입니다. 이긴 사람이 자리를 지키고, 새로 앉은 사람이 흑을 잡고, 연승마다 죽은 돌을 하나 얹습니다.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/christmas-gomoku-day-rotation"}
+  }
+  </script>
+</body>
+</html>
