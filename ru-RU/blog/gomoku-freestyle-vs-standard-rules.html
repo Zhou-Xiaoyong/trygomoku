@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гомоку: свободный стиль против стандартных правил | Блог Гомоку</title>
+  <meta name="description" content="В свободном стиле строить можно всё. Стандартные правила связывают только чёрного: ровно пять, запрет оверлайна, двойной четвёрки и двойной тройки.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:title" content="Свободный стиль против стандартных правил">
+  <meta property="og:description" content="Связан только чёрный. Решающий ход из свободного стиля в рэндзю может вернуться как оверлайн.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Свободный стиль и рэндзю">
+  <meta name="twitter:description" content="Один и тот же ход выигрывает в одном своде правил и возвращается в другом.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Перейти к содержанию</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ru-RU/" class="nav-logo" aria-label="Гомоку Онлайн — главная">&#9678;&#9675; Гомоку Онлайн</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить навигационное меню" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ru-RU/#game">Играть</a></li>
+        <li><a href="/ru-RU/#rules">Правила</a></li>
+        <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+        <li><a href="/ru-RU/#history">История</a></li>
+        <li><a href="/ru-RU/blog/" class="active" aria-current="page">Блог</a></li>
+        <li><a href="/ru-RU/#faq">FAQ</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU" selected>Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Сравнение</span>
+          <h1 itemprop="headline">Свободный стиль и стандартные правила: один и тот же ход выигрывает в одном и возвращается в другом</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-09">2026-12-09</time>
+            <span class="blog-read-time">8 мин чтения</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Двадцать седьмой ход. Точка, которая заканчивает партию, пуста, пятёрка на месте. В свободном стиле вы просто ставите камень. В рэндзю тот же камень возвращается, а короткая надпись объясняет причину: он заодно растянул диагональ до шести.</p>
+
+<p>Этот отказ и есть вся разница между двумя сводами правил. Доска та же, камни те же, задача та же. Меняется одно: кому какие формы разрешено строить. И ответ не «обоим одинаково». Ограничен только чёрный.</p>
+
+<h2>Стандартные правила добавляют ровно два пункта</h2>
+
+<p>Свободный стиль это игра без надстроек. Пять и больше в ряд в любом направлении, любым цветом, без исключений, один камень за ход. Стандартные правила (рэндзю в том виде, в каком в них действительно играют) оставляют всё это и добавляют две строки.</p>
+
+<p>Первая: чёрный выигрывает ровно пятью. Вторая: чёрному запрещено создавать оверлайн в шесть и больше, двойную четвёрку и двойную тройку. Белый играет по правилам свободного стиля от начала до конца. Белый может уйти в шесть, может одним камнем сделать две четвёрки, может строить тройки с самого начала.</p>
+
+<p>Асимметрия здесь нарочная. Свободный стиль на пятнадцати линиях с 1993 года доказанно выигрышен за первого: Виктор Аллис опубликовал перебор, который это закрыл. Рэндзю не добавляет белому прав, оно отнимает возможности у чёрного. Это стоит четырёх строк в правилах вместо целой системы уравнивания.</p>
+
+<h2>Правило оверлайна бьёт только по чёрному</h2>
+
+<p>«Шесть в ряд не считается» — так обычно пересказывают оверлайн, и пересказ прячет геометрию. Любой камень, достраивающий шесть, достраивает и пять: внутри шести всегда есть пятёрка, включающая новый камень. Для белого пункт об оверлайне не значит ничего. В его шести уже есть пять, и партия кончилась раньше, чем форма успела стать вопросом.</p>
+
+<p>Для чёрного это граница между «выиграл» и «отказано». Эта доска проверяет запрет первым, а пятёрку вторым, поэтому камень, который даёт пять по одной линии и шесть по другой, возвращается. Им не выиграть, и на доске он не остаётся.</p>
+
+<h2>Выигрышный ход может оказаться запрещённым</h2>
+
+<p>Именно на этом впервые проигрывает игрок из свободного стиля. Чёрный строит четвёрку, видит решающую точку, ставит камень. Если тот же камень вытягивает вторую линию за пятёрку, точка запрещена. «Две угрозы одним ходом», самый чистый навык свободного стиля, в рэндзю становится самым быстрым способом потерять ход.</p>
+
+<p>С двойной четвёркой та же история в другой одежде. Две четвёрки одним камнем в свободном стиле это немедленная победа, в рэндзю запрещённый ход. Даже когда обе четвёрки настоящие и любая заканчивает партию следующим ходом.</p>
+
+<p>Лечится это привычкой, а не знанием. Перед тем как ставить камень в точку, которая выглядит выигрышной, посмотрите три остальных направления и посчитайте, что камень делает там. Две секунды. Это единственный новый навык, который требует рэндзю.</p>
+
+<h2>Что делает переключатель на этой доске</h2>
+
+<p>По умолчанию стоит свободный стиль. Переход в рэндзю сбрасывает партию: превратить начатую игру нельзя, так что решайте до первого камня.</p>
+
+<p>Запрет не проигрыш. Камень снимается, надпись висит на экране около двух с половиной секунд, чёрный продолжает ходить. Теряете вы идею и темп, а не партию.</p>
+
+<p>ИИ играет по тем же правилам. Держа чёрные камни в рэндзю, он отсеивает кандидатов по трём запрещённым формам до того, как поставить камень, и сам отказывается от разветвления, которое в свободном стиле закончило бы партию. <a href="/ru-RU/">Сыграйте несколько партий на пятнадцати линиях</a>, и разница проявится около двадцатого хода, а не второго.</p>
+
+<h2>Чёрный играет в более узкую игру</h2>
+
+<p>Теория рэндзю построена вокруг четвёрки-тройки: один камень даёт четвёрку по одной линии и живую тройку по другой. Это законно, это стандартная выигрышная форма, и она стала стандартной именно потому, что две более дешёвые формы запрещены.</p>
+
+<p>Поэтому двое читают разные доски. Белый считает угрозы по-старому. Чёрный считает угрозы, а потом вычитает все ходы, которые создают вторую тройку, вторую четвёрку или шестой камень. Из-за этого вычитания партии сильных игроков выглядят тихими ходов двадцать.</p>
+
+<p>Разница между самими играми, включая 26 именованных начал и правила первого хода, разобрана в <a href="/ru-RU/blog/gomoku-vs-renju">сравнении с рэндзю</a>. Здесь речь о переключателе, не об истории.</p>
+
+<h2>Где каждая система ломается</h2>
+
+<p>Девять линий это место, где ограничение и полезнее всего, и назойливее. Доска маленькая, контакт наступает рано, и чёрный случайно собирает двойную тройку. Новичок получит три-четыре отказа в партии, которую он выигрывал.</p>
+
+<p>Девятнадцать линий это поломка с другой стороны. Линии длиннее, камню проще закрыть оба конца одного ряда, и оверлайн на краю долгой борьбы ловится легче, чем в центре. <a href="/ru-RU/blog/gomoku-board-setup-and-basic-rules">Гайд по расстановке</a> разбирает, что три размера делают с формой партии. Коротко: рэндзю проектировали на пятнадцати, и на обоих краях оно плывёт.</p>
+
+<p>Для контраста посмотрите на правило, которое меняет доску, а не возможности одной стороны. В <a href="/ru-RU/blog/gomoku-vs-pente-difference">пенте</a> камни исчезают, и все знакомые формы приходится пересчитывать.</p>
+
+<h2>Что играть сегодня вечером</h2>
+
+<p>Свободный стиль для обучения, для детей, для стола, где четверо играют по очереди и никто не хочет слушать про запрещённые формы. Ученик должен проигрывать чтению, а не правилу, которого он не видит.</p>
+
+<ul>
+<li>Выигрышная форма: пять и больше, любой цвет, только свободный стиль.</li>
+<li>Запреты для чёрного: в свободном стиле нет, в стандартных три.</li>
+<li>Перевес первого хода: сохранён в свободном стиле, срезан в стандартных.</li>
+<li>Для какого стола: свободный стиль для смешанной компании и обучения, стандартные для двух равных соперников.</li>
+</ul>
+
+<p>Стандартные правила для двоих, которые хотят убрать перевес первого хода, и для тех, кто собирается играть рэндзю всерьёз: клубы и турниры знают только их.</p>
+
+<p>Один тест перед тем, как решить. Сыграйте три партии в свободном стиле и посчитайте, сколько ходов за чёрного вы хотели сделать, а в рэндзю не смогли. Меньше пяти, и запрет почти не касается вашей игры, можно переключаться насовсем. Пятнадцать, и вы выигрывали формой, которая запрещена, а переход будет стоить месяца результатов.</p>
+
+<p>Первую партию в рэндзю сыграйте против среднего ИИ и запишите каждую точку, где он вам отказал. Этот список и есть ваш план тренировок.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Сыграть по строгим правилам</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Пятнадцать линий, свободный стиль или рэндзю, один переключатель. Сыграйте партию и посчитайте, сколько ходов вернётся.</p>
+            <a href="/ru-RU/#game" class="cta-btn">Играть в гомоку</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Гомоку Онлайн</p>
+          <p class="footer-tagline">Классическая игра «Пять в ряд» — бесплатно.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Быстрые ссылки</h4>
+          <ul>
+            <li><a href="/ru-RU/#game">Играть</a></li>
+            <li><a href="/ru-RU/#rules">Правила</a></li>
+            <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+            <li><a href="/ru-RU/#history">История</a></li>
+            <li><a href="/ru-RU/blog/">Блог</a></li>
+            <li><a href="/ru-RU/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>О сайте</h4>
+          <ul>
+            <li><a href="/ru-RU/about">О нас</a></li>
+            <li><a href="/privacy">Политика конфиденциальности</a></li>
+            <li><a href="/ru-RU/#game">Играть сейчас</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Гомоку Онлайн. Бесплатно — без регистрации.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Свободный стиль и стандартные правила: один и тот же ход выигрывает в одном и возвращается в другом",
+    "description": "В свободном стиле строить можно всё. Стандартные правила связывают только чёрного: ровно пять, запрет оверлайна, двойной четвёрки и двойной тройки.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "author": {"@type": "Organization", "name": "Гомоку Онлайн"},
+    "publisher": {"@type": "Organization", "name": "Гомоку Онлайн", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules"}
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오목 자유형과 표준 규칙의 차이: 결정타가 금수가 될 때 | 오목 블로그</title>
+  <meta name="description" content="자유형은 누구나 어떤 모양이든 만들 수 있습니다. 표준 규칙(렌주)이 묶는 것은 흑 하나뿐이고, 정확히 다섯, 장련·사사·삼삼 금지입니다. 실제 대국에서 무엇이 달라지는지 정리합니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:title" content="자유형과 표준 규칙의 차이">
+  <meta property="og:description" content="묶이는 쪽은 흑 하나입니다. 자유형의 결정타가 렌주에서는 장련으로 되돌아올 수 있습니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="자유형과 표준 규칙">
+  <meta name="twitter:description" content="같은 수가 한쪽에서는 이기고, 한쪽에서는 되돌아옵니다.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">비교</span>
+          <h1 itemprop="headline">자유형과 표준 규칙: 같은 수가 한쪽에서는 이기고, 한쪽에서는 되돌아옵니다</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-09">2026-12-09</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>스물일곱 번째 수. 끝내는 점이 비어 있고, 다섯 개는 거기 있습니다. 자유형에서는 그냥 놓으면 끝입니다. 렌주로 바꾸면 같은 돌이 되돌아옵니다. 대각선까지 여섯 개로 늘어났다는 짧은 안내만 뜹니다.</p>
+
+<p>그 거절이 자유형과 표준 규칙 사이의 거리 전부입니다. 판도 돌도 목표도 같습니다. 달라지는 것은 누가 어떤 모양을 만들 수 있느냐이고, 답은 "양쪽 대칭"이 아닙니다. 제한을 받는 쪽은 흑 하나입니다.</p>
+
+<h2>표준 규칙이 더하는 것은 두 항목뿐</h2>
+
+<p>자유형은 있는 그대로의 게임입니다. 어느 방향이든 다섯 개 이상이면 승리, 색은 상관없고, 예외도 없고, 한 수에 돌 하나. 표준 규칙(실제 대국에서 쓰는 렌주)은 그 전부를 그대로 두고 두 줄만 붙입니다.</p>
+
+<p>첫째, 흑은 정확히 다섯 개로만 이깁니다. 둘째, 흑은 장련(여섯 개 이상), 사사, 삼삼을 만들 수 없습니다. 백은 처음부터 끝까지 자유형 규칙으로 둡니다. 백은 여섯 개로 늘릴 수 있고, 한 수로 사를 두 개 만들 수 있고, 초반부터 삼삼을 쓸 수 있습니다.</p>
+
+<p>이 비대칭은 설계입니다. 15줄 자유형은 1993년 Victor Allis가 탐색 결과를 발표한 뒤 선수 필승이 증명되어 있습니다. 렌주는 백에게 권리를 더한 것이 아니라 흑에게서 선택지를 빼앗았습니다. 규칙서가 네 줄 늘어나는 것으로 끝나는 방식입니다.</p>
+
+<h2>장련 규칙은 언제나 흑만 물어뜯습니다</h2>
+
+<p>"여섯 줄은 승리가 아니다"라는 요약은 기하학을 가립니다. 여섯 개를 완성하는 돌은 반드시 다섯 개도 완성합니다. 여섯 개의 줄 안에 그 새 돌을 포함하는 다섯 개의 줄이 반드시 있기 때문입니다. 그래서 백에게 장련 조항은 의미가 없습니다. 백의 여섯 개에는 이미 다섯 개가 들어 있고, 모양이 문제되기 전에 승부가 끝납니다.</p>
+
+<p>흑에게는 "승리"와 "거절"의 경계선입니다. 이 판은 금수를 먼저 보고 오목을 나중에 봅니다. 그래서 한 줄에서 다섯을 만들고 다른 줄에서 여섯을 만드는 돌은 그대로 되돌아옵니다. 이길 수 없고, 돌도 판에 남지 않습니다.</p>
+
+<h2>결정타가 금수가 될 수 있습니다</h2>
+
+<p>자유형에 익숙한 사람이 처음 지는 지점입니다. 흑이 사를 만들고, 결정타가 보이고, 놓습니다. 그 돌이 다른 줄을 다섯 너머로 밀어내면 그 점은 금수입니다. 자유형에서 가장 깔끔한 습관인 "한 수에 두 개의 위협"이 렌주에서는 가장 빨리 차례를 잃는 방법이 됩니다.</p>
+
+<p>사사도 같은 문제가 모양만 바꾼 것입니다. 한 수로 사 두 개를 만드는 것은 자유형에서는 즉승, 렌주에서는 금수입니다. 두 사가 모두 진짜이고 둘 다 다음 수에 끝낼 수 있어도 마찬가지입니다.</p>
+
+<p>해법은 지식이 아니라 습관입니다. 이기는 것처럼 보이는 점에 놓기 전에 나머지 세 방향을 한 번 훑고, 그 돌이 거기서 무엇을 하는지 세십시오. 2초입니다. 렌주가 새로 요구하는 기술은 이것 하나입니다.</p>
+
+<h2>이 판의 전환 스위치</h2>
+
+<p>기본값은 자유형입니다. 렌주로 바꾸면 국면이 초기화됩니다. 도중에 바꾸는 방법은 없으니 첫 돌을 놓기 전에 정하십시오.</p>
+
+<p>금수는 패배가 아닙니다. 돌이 빠지고, 안내가 2.5초쯤 뜨고, 흑의 차례는 그대로입니다. 잃는 것은 그 발상과 한 수의 흐름이고 판은 아닙니다.</p>
+
+<p>AI도 같은 규칙으로 둡니다. 렌주에서 흑을 잡으면 후보 수를 세 가지 금수로 걸러낸 뒤 두기 때문에, 자유형이라면 끝났을 갈래를 스스로 버립니다. <a href="/ko-KR/">15줄에서 몇 판 두면</a> 차이는 스무 번째 수 근처에서 드러납니다. 두 번째 수가 아닙니다.</p>
+
+<h2>흑은 더 좁은 게임을 두게 됩니다</h2>
+
+<p>렌주 이론은 사삼을 중심으로 짜여 있습니다. 한 수로 한 줄에는 사를, 다른 줄에는 활삼을 만드는 수입니다. 합법이고, 표준 승리 모양이고, 더 싼 두 모양이 금지되어 있기 때문에 표준이 되었습니다.</p>
+
+<p>그래서 두 사람은 같은 판을 읽지 않습니다. 백은 자유형 방식으로 위협을 셉니다. 흑은 위협을 센 다음, 두 번째 삼, 두 번째 사, 여섯 번째 돌을 만드는 수를 전부 뺍니다. 강자끼리 렌주가 스무 수쯤 조용해 보이는 이유가 이 뺄셈입니다.</p>
+
+<p>두 게임 자체의 차이(26가지 정석 이름과 첫 수 제한)는 <a href="/ko-KR/blog/gomoku-vs-renju">렌주 비교</a>에 있습니다. 이 글은 스위치 쪽입니다.</p>
+
+<h2>각 규칙이 무너지는 지점</h2>
+
+<p>9줄은 이 제한이 가장 쓸모 있고 가장 성가신 곳입니다. 판이 좁아 접촉이 빨리 오고, 흑은 노리지 않고 삼삼을 만듭니다. 초보는 이기고 있던 판에서 서너 번 거절당합니다.</p>
+
+<p>19줄은 반대쪽 붕괴입니다. 줄이 길어 한 돌로 같은 줄 양끝을 닫을 여지가 커지고, 긴 전투의 끝에서 장련에 발을 들이기 쉽습니다. <a href="/ko-KR/blog/gomoku-board-setup-and-basic-rules">판 준비 안내</a>에 세 크기가 모양에 주는 영향이 있습니다. 요점은 렌주가 15줄을 전제로 설계되었고 양 끝에서 어긋난다는 것입니다.</p>
+
+<p>판 자체를 바꾸는 규칙을 보고 싶으면 <a href="/ko-KR/blog/gomoku-vs-pente-difference">펜테</a>입니다. 거기서는 돌이 사라지므로 아는 모양을 전부 다시 계산해야 합니다.</p>
+
+<h2>오늘 밤 무엇을 둘까</h2>
+
+<p>가르칠 때, 아이와 둘 때, 네 명이 화면을 돌려 쓸 때는 자유형입니다. 배우는 사람은 읽기의 차이로 져야 하고, 보이지 않는 규칙으로 지면 안 됩니다.</p>
+
+<ul>
+<li>이기는 모양: 다섯 개 이상, 양쪽, 자유형만.</li>
+<li>흑의 금수: 자유형은 없음, 표준 규칙은 세 가지.</li>
+<li>선수 이점: 자유형은 그대로, 표준 규칙은 축소.</li>
+<li>맞는 자리: 자유형은 실력이 섞인 자리와 지도, 표준 규칙은 실력이 비슷한 두 사람.</li>
+</ul>
+
+<p>선수 이점을 없애고 싶은 두 사람, 앞으로 렌주를 진지하게 둘 사람은 표준 규칙입니다. 클럽도 대회도 이것만 씁니다.</p>
+
+<p>정하기 전에 하나만 시험하십시오. 자유형으로 세 판을 두고, 렌주라면 둘 수 없었던 수를 세십시오. 다섯 개 이하면 제한이 내 기보를 거의 건드리지 않습니다. 열다섯 개면 금지된 모양으로 이겨 왔다는 뜻이고, 바꾸면 한 달치 성적을 잃습니다.</p>
+
+<p>첫 판은 중급 AI를 상대로 두고 거절당한 점을 전부 적으십시오. 그 목록이 곧 연습 계획입니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">금수가 있는 규칙으로 두기</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">15줄, 자유형 아니면 렌주, 스위치는 하나. 몇 판 두고 되돌아오는 수가 얼마나 되는지 보십시오.</p>
+            <a href="/ko-KR/#game" class="cta-btn">지금 오목 두기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "자유형과 표준 규칙: 같은 수가 한쪽에서는 이기고, 한쪽에서는 되돌아옵니다",
+    "description": "자유형은 누구나 어떤 모양이든 만들 수 있습니다. 표준 규칙(렌주)이 묶는 것은 흑 하나뿐이고, 정확히 다섯, 장련·사사·삼삼 금지입니다. 실제 대국에서 무엇이 달라지는지 정리합니다.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules"}
+  }
+  </script>
+</body>
+</html>

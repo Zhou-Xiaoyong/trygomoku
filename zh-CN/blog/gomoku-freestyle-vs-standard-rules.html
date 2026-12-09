@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋自由式与标准规则的区别：制胜一手可能被拒 | 五子棋博客</title>
+  <meta name="description" content="自由式谁都能造任何形状，标准规则只限制黑方：必须恰好五连，禁长连、四四、三三。这篇文章讲这套限制在实际对局里到底改变了什么。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:title" content="五子棋自由式与标准规则的区别">
+  <meta property="og:description" content="限制的只有黑方。自由式里的制胜一手，在连珠里可能因为长连被拒收，而这块盘先查禁手再查五连。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="自由式与标准规则，差在哪">
+  <meta name="twitter:description" content="同一手棋，一边直接赢，一边被弹回来。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">对比</span>
+          <h1 itemprop="headline">自由式与标准规则：同一手棋，一边直接赢，一边被拒</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-09">2026-12-09</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>第二十七手，能终结这盘棋的那个点还空着。自由式下，你落下去，五连亮起来。切到连珠，同一颗子被弹回来，屏幕上只有一行小字：这颗子把一条斜线也拉到了六。</p>
+
+<p>就这一下，是自由式和标准规则之间的全部距离。盘一样，子一样，目标一样。变的只有一件事，谁可以造什么形状。而答案不是「双方对称」，被限制的只有黑方。</p>
+
+<h2>标准规则只加了两条</h2>
+
+<p>自由式是最朴素的版本：任意方向连成五子以上即胜，不分颜色，没有例外，一手一子。标准规则（也就是大家实际在下的连珠）把上面每个字都保留，只加两行。</p>
+
+<p>第一条，黑方必须恰好五连才赢。第二条，黑方不得造出六子以上的长连、四四、三三。白方从头到尾按自由式的规则下：白可以拉到六，白可以一手造两个四，白可以从开局一直用三三。</p>
+
+<p>这个不对称是设计。十五路自由式从 1993 年 Victor Allis 公布那份搜索之后，就是被证明的先手必胜。连珠没有给白方补权利，它只是从黑方手里拿走选项，代价是规则书多四行，而不是搞一整套平衡机制。</p>
+
+<h2>长连这条规则，永远只坑黑方</h2>
+
+<p>「六连不算」是长连规则最常见的概括，而这个概括把几何事实藏住了。任何一手能连成六的子，必然也连成了五，因为六个里面一定含着一条包含这颗新子的五。所以对白方，长连条款毫无影响：白的六里已经有一个五，棋早在形状成为问题之前就结束了。</p>
+
+<p>对黑方，它是「赢」和「不算」之间那条线。这块盘先查禁手、再查五连，所以那颗在一条线上成五、在另一条线上成六的子会被直接拒收。你赢不了，子也不留在盘上。</p>
+
+<h2>你的制胜一手可能不合法</h2>
+
+<p>自由式玩家第一次输就输在这。黑方做出一个四，看见制胜点，落下去；如果这颗子顺手把另一条线推过了五，这个点就是禁手。在自由式里最干净的习惯「一手两个威胁」，在连珠里成了最快的丢先手方式。</p>
+
+<p>四四同理，只是换了张脸。一手造出两个四，自由式里是直接赢，连珠里是禁手，哪怕两个四都是真的、任何一个下回合都能终结棋局。</p>
+
+<p>解法是习惯，不是知识。落那颗看起来能赢的子之前，把另外三个方向扫一遍，数一数这颗子在那儿做了什么。两秒。连珠要求你学的新东西只有这一件。</p>
+
+<h2>这块盘上的那个开关</h2>
+
+<p>默认是自由式。切到连珠会重置棋局，下到一半没法转换，所以第一颗子落下之前就得定。</p>
+
+<p>禁手不算输。子被拿回去，提示在屏幕上停两秒半，黑方继续走。你丢掉的是那个念头和这一手的节奏，不是这盘棋。</p>
+
+<p>AI 也受同一条规则约束。连珠模式下它执黑时，落子前会把候选点按三种禁形筛一遍，所以它宁可放弃一个在自由式里能直接结束棋局的岔路。<a href="/zh-CN/">在十五路上开几盘</a>，差别大概在第二十手出现，不在第二手。</p>
+
+<h2>黑方下的是一盘更窄的棋</h2>
+
+<p>连珠棋理是围着「四三」建的：一手棋，在一条线上成四，在另一条线上成活三。它合法，是标准制胜形，而它之所以成为标准，正因为更便宜的两种形状被禁掉了。</p>
+
+<p>于是两个人读的不是同一块盘。白方按自由式的方式数威胁；黑方数完威胁，还要把每一手会造出第二个三、第二个四、第六颗子的点减掉。高手之间连珠前二十手看着那么闷，原因就是这个减法。</p>
+
+<p>两个棋种本身的历史差异，包括 26 种有名字的开局和首手规则，在<a href="/zh-CN/blog/gomoku-vs-renju">连珠对比</a>那篇里。这篇讲的是那个开关，不是历史。</p>
+
+<h2>两套规则各自在哪儿失灵</h2>
+
+<p>九路是这套限制最有用、也最烦人的地方。盘小，接触早，黑方常常在没打算的情况下凑出双三。新手会在自己本来要赢的一盘里被拒三四次。</p>
+
+<p>十九路是另一种失灵。线更长，一颗子同时封住同一行两端的余地更大，长连在长战线的边上比在中腹更容易踩到。<a href="/zh-CN/blog/gomoku-board-setup-and-basic-rules">摆盘那篇</a>讲过三种尺寸对棋形的影响。简单说，连珠是按十五路设计的，两头都偏。</p>
+
+<p>想看一条改变盘面、而不是改变某一方选项的规则，得看<a href="/zh-CN/blog/gomoku-vs-pente-difference">Pente</a>：那边子会消失，你熟悉的所有形状都得重算。</p>
+
+<h2>今晚下哪一套</h2>
+
+<p>教人、带孩子、四个人轮着上一块屏，用自由式。新手该输给读棋，不该输给一条他看不见的规则。</p>
+
+<ul>
+<li>制胜形：五子以上，双方都算，仅限自由式。</li>
+<li>黑方禁形：自由式没有，标准规则三种。</li>
+<li>先手优势：自由式原样保留，标准规则压下去。</li>
+<li>适合的桌子：自由式适合水平不齐和教棋，标准规则适合两个水平接近的人。</li>
+</ul>
+
+<p>两个人都想拿掉先手优势，或者打算认真下连珠，用标准规则。俱乐部和比赛只认这一套。</p>
+
+<p>定之前先做个测试。自由式下三盘，数一数有多少手你想下、在连珠里下不了。数字在五个以内，说明这套限制基本碰不到你的棋，可以一直切过去。数字到十五个，说明你一直靠一个不合法的形状在赢，切过去要交一个月的成绩。</p>
+
+<p>第一盘连珠拿去打中等难度的 AI，记住它拒你的每一个点。那份清单就是你的训练计划。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">去下一盘有禁手的棋</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">十五路，自由式或连珠，一个开关。下几盘，看看有多少手会被退回来。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "自由式与标准规则：同一手棋，一边直接赢，一边被拒",
+    "description": "自由式谁都能造任何形状，标准规则只限制黑方：必须恰好五连，禁长连、四四、三三。这篇文章讲这套限制在实际对局里到底改变了什么。",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules"}
+  }
+  </script>
+</body>
+</html>

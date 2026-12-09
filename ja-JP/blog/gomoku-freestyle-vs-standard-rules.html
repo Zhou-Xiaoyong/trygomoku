@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五目並べの自由スタイルと標準ルールの違い：決め手が禁手になるとき | 五目並べブログ</title>
+  <meta name="description" content="自由スタイルは誰でもどんな形も作れます。標準ルール（連珠）が縛るのは黒だけで、ちょうど五個、長連・四四・三三の禁止。実際の対局で何が変わるかを書きます。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-freestyle-vs-standard-rules">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:title" content="自由スタイルと標準ルールの違い">
+  <meta property="og:description" content="縛られるのは黒だけです。自由スタイルの決め手が、連珠では長連として戻されることがあります。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="自由スタイルと標準ルール">
+  <meta name="twitter:description" content="同じ一手が、片方では勝ち、片方では戻されます。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">比較</span>
+          <h1 itemprop="headline">自由スタイルと標準ルール：同じ一手が、片方では勝ち、片方では戻される</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-09">2026-12-09</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>二十七手目。勝ちを決める点が空いていて、五連はそこにあります。自由スタイルなら置くだけで終わりです。連珠に切り替えると、同じ石が戻ってきます。斜めの線まで六個に伸びた、という短い表示が出るだけです。</p>
+
+<p>この拒否が、自由スタイルと標準ルールの間の距離のすべてです。盤も石も目的も同じ。変わるのは、どちらがどんな形を作ってよいか。そして答えは「両者対称」ではありません。制限されるのは黒だけです。</p>
+
+<h2>標準ルールが足すのは二項目だけ</h2>
+
+<p>自由スタイルは素のゲームです。どの方向でも五個以上並べば勝ち、色は問わず、例外なし、一手に一石。標準ルール（実際の対局で使われている連珠）はそれを全部そのまま残して、二行だけ足します。</p>
+
+<p>ひとつ、黒はちょうど五個で勝ち。ふたつ、黒は長連（六個以上）、四四、三三を作ってはいけない。白は最初から最後まで自由スタイルの規則で打ちます。白は六個に伸ばせますし、一石で四を二本作れますし、序盤から三三を使えます。</p>
+
+<p>この非対称は設計です。十五路の自由スタイルは、1993 年に Victor Allis が探索結果を公表して以来、先手必勝が証明されています。連珠は白に権利を足したのではなく、黒から選択肢を奪いました。規則書が四行増えるだけで済む方法です。</p>
+
+<h2>長連の規則が効くのは、いつも黒だけ</h2>
+
+<p>「六連は勝ちにならない」という要約は、幾何学を隠します。六個を完成させる石は、必ず五個も完成させます。六個の並びの中に、その新しい石を含む五個の並びが必ずあるからです。つまり白にとって長連の条項は無意味です。白の六個にはすでに五個が入っていて、形が問題になる前に勝敗は決まっています。</p>
+
+<p>黒にとっては「勝ち」と「拒否」の境界線です。この盤は禁手を先に、五連を後に判定します。ですから一本の線で五を作り、別の線で六を作る石はそのまま戻されます。勝てませんし、石も盤に残りません。</p>
+
+<h2>決め手が禁手になることがある</h2>
+
+<p>自由スタイルの人が最初に落ちるのはここです。黒が四を作り、決め手が見えて、置く。その石が別の線を五の先まで押し出していれば、その点は禁手です。自由スタイルで最もきれいな習慣である「一手で二つの脅威」は、連珠では最も早く手番を失う方法になります。</p>
+
+<p>四四も同じ問題が形を変えただけです。一石で四を二本作るのは、自由スタイルなら即勝ち、連珠なら禁手です。二本とも本物で、どちらも次の手で終わらせられるとしても。</p>
+
+<p>対処は知識ではなく習慣です。勝ちに見える点に置く前に、残り三方向を一度見て、その石がそこで何をするかを数える。二秒です。連珠が新しく要求する技術はこれだけです。</p>
+
+<h2>この盤の切り替えスイッチ</h2>
+
+<p>既定は自由スタイルです。連珠に切り替えると局面はリセットされます。途中で変換する方法はないので、最初の石を置く前に決めてください。</p>
+
+<p>禁手は負けではありません。石は取り除かれ、表示が二秒半ほど出て、黒の手番のままです。失うのはその発想と一手のテンポで、勝負そのものではありません。</p>
+
+<p>AI も同じ規則で打ちます。連珠で黒を持つときは、候補手を三つの禁形でふるいにかけてから着手するので、自由スタイルなら終局になる分岐を自分から捨てます。<a href="/ja-JP/">十五路で数局打つ</a>と、差は二十手目あたりに出ます。二手目ではありません。</p>
+
+<h2>黒はより狭いゲームを打つことになる</h2>
+
+<p>連珠の棋理は四三を中心に組み立てられています。一石で、ある線に四を作り、別の線に活三を作る手です。合法で、標準の勝ち形で、より安い二つの形が禁じられているからこそ標準になりました。</p>
+
+<p>つまり二人は同じ盤を読んでいません。白は自由スタイルのやり方で脅威を数えます。黒は脅威を数えたうえで、第二の三、第二の四、六個目の石を作る手を全部引きます。強豪同士の連珠が二十手ほど静かに見えるのは、この引き算のせいです。</p>
+
+<p>二つのゲーム自体の違い（26 の定石名や先手の制限）は<a href="/ja-JP/blog/gomoku-vs-renju">連珠との比較</a>にあります。この記事が扱うのはスイッチのほうです。</p>
+
+<h2>それぞれの規則が破綻する場所</h2>
+
+<p>九路は、この制限が最も役に立ち、最も煩わしい場所です。盤が狭いので接触が早く来て、黒は狙わずに三三を作ってしまいます。初心者は勝っていた局で三回四回と拒否されます。</p>
+
+<p>十九路は逆側の破綻です。線が長いぶん、一石で同じ列の両端を閉じる余地が増え、長い戦いの端では長連に踏み込みやすくなります。<a href="/ja-JP/blog/gomoku-board-setup-and-basic-rules">盤の準備の記事</a>に、三つのサイズが形に与える影響があります。要は、連珠は十五路を前提に設計されていて、両端ではずれるということです。</p>
+
+<p>盤そのものを変える規則を見たいなら<a href="/ja-JP/blog/gomoku-vs-pente-difference">ペンテ</a>です。あちらは石が消えるので、知っている形はすべて計算し直しになります。</p>
+
+<h2>今夜どちらを打つか</h2>
+
+<p>教えるとき、子どもと打つとき、四人で画面を回すときは自由スタイルです。覚えたての人は読みの差で負けるべきで、見えない規則で負うべきではありません。</p>
+
+<ul>
+<li>勝ちの形：五個以上、双方、自由スタイルのみ。</li>
+<li>黒の禁形：自由スタイルはなし、標準ルールは三つ。</li>
+<li>先手の利：自由スタイルはそのまま、標準ルールは圧縮。</li>
+<li>向く場面：自由スタイルは腕が混ざる卓と指導、標準ルールは実力の近い二人。</li>
+</ul>
+
+<p>先手の利を消したい二人、これから連珠を本気で打つ人は標準ルールです。クラブも大会もこれしか使いません。</p>
+
+<p>決める前に一つ試してください。自由スタイルで三局打ち、連珠なら打てなかった手を数えます。五つ以下なら、制限はほとんど自分の棋譜に触れません。十五個なら、禁じられた形で勝っていたということです。切り替えると一か月ぶんの結果を失います。</p>
+
+<p>最初の一局は中級の AI 相手に打って、拒否された点を全部書き留めてください。そのリストがそのまま練習メニューになります。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">禁手のあるルールで打つ</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">十五路、自由スタイルか連珠か、スイッチは一つ。数局打って、戻される手がどれだけあるか見てください。</p>
+            <a href="/ja-JP/#game" class="cta-btn">五目並べを遊ぶ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "自由スタイルと標準ルール：同じ一手が、片方では勝ち、片方では戻される",
+    "description": "自由スタイルは誰でもどんな形も作れます。標準ルール（連珠）が縛るのは黒だけで、ちょうど五個、長連・四四・三三の禁止。実際の対局で何が変わるかを書きます。",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/gomoku-freestyle-vs-standard-rules"}
+  }
+  </script>
+</body>
+</html>
