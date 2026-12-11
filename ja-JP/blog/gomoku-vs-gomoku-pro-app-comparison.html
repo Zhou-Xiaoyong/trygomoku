@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五目並べとGomoku Proの比較：11路盤・ランキング・19路盤 | 五目並べブログ</title>
+  <meta name="description" content="Gomoku Proには11路盤とランキング、このページには19路盤と連珠の切り替えがあります。それぞれ何が足りないのかを具体的に整理します。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <meta property="og:title" content="五目並べとGomoku Proアプリの比較">
+  <meta property="og:description" content="11路か19路か。連勝を覚えるか、何も保存しないか。決めるのは4点だけです。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五目並べとGomoku Proの比較">
+  <meta name="twitter:description" content="アプリは15路まで、この盤は19路まで。それぞれ何を失うのか。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">比較</span>
+          <h1 itemprop="headline">五目並べとGomoku Proアプリ、どちらの盤を開くべきか</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-11">2026-12-11</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+
+<p>ストアで「五目並べ」を検索すると、有料の上位に Gomoku Pro が出てきます。アニメーションの対戦相手が12人、盤は9&times;9・11&times;11・15&times;15、ランキング機能、同じ画面で二人打ち。購入すればホーム画面にアイコンが残ります。</p>
+<p>このページは何もインストールしません。だからといってWeb版のほうが得だとは限りません。どちらもまともな製品で、壊れる場所が違うだけです。判断は4点に絞れます。盤の大きさ、勝敗を誰が覚えているか、途中でルールを変えられるか、禁手を打ったあとに何が起きるか。</p>
+
+<h2>同じ名前の製品が三つあります</h2>
+<p>Gomoku Pro は一つではありません。Google Play と App Store にある AI Factory 版が、12人の対戦相手とランキングのついた例のアプリです。iOS には Gomoku Pro+ という別アプリがあり、こちらはレーティング付きのオンライン対戦で、一手20秒の持ち時間が付きます。itch.io にも同名のWeb版があります。以下で比べるのは AI Factory 版です。検索で最初に出てくるのがそれで、ストアに置かれている期間も一番長いからです。</p>
+
+<h2>有料アプリにあって、このページにないもの</h2>
+<p>三つあります。機能と呼べるのは一つだけです。</p>
+<ul>
+<li><strong>11路盤。</strong> 当サイトにこのサイズはありません。9・15・19の三種類です。11路は覚えておく価値のある中間で、四が伸びる余地はあり、四十手も打てば盤は埋まります。方眼紙で五目並べを覚えた世代にとっては、この大きさが基準でした。</li>
+<li><strong>記録されるランキング。</strong> こちらは何も保存しません。タブを再読み込みすれば15路・フリースタイル・中級AI・空の盤に戻ります。連勝も履歴も勝率も残りません。意図した設計ですが、強くなったかを数字で見たい人には物足りないはずです。</li>
+<li><strong>はじめからオフライン。</strong> 地下、トンネル、機内。アプリは開けば打てます。このページは最初に一度読み込む必要があり、そのあとはエンジンがタブの中で動くので、対局中に回線が切れても止まりません。</li>
+</ul>
+
+<h2>Web版にあって、アプリにないもの</h2>
+<ul>
+<li><strong>19路盤。</strong> アプリは15路までです。19路は読みの練習として別物で、石が一本の線の両端を同時に塞ぎやすくなります。長い戦いの途中、中央より辺のほうが長連に踏み込む確率は上がります。</li>
+<li><strong>同じ画面の連珠スイッチ。</strong> 一度押すだけで、設定画面を探す必要はありません。切り替えると盤は消えるので、三十手目ではなく初手の前に決めてください。</li>
+<li><strong>四段階のAI。最上位は乱数を減らした中級ではありません。</strong> マスターはVCFの連続四による追い込みを読み、一手に12秒使います。四手先にしか現れない勝ちも見つけます。ここで止まっている人は、<a href="/ja-JP/blog/beat-gomoku-ai">AI攻略の記事</a>に、打ちたくなる三をわざと外す理由が書いてあります。</li>
+<li><strong>ヒント表示。</strong> エンジンが選ぶ交点を光らせます。赤は即詰みか活四、橙は活三。3秒で消えます。負けたあとに「あの三」を確認するのが一番速い使い方です。</li>
+<li><strong>一手ではなく一組を戻す待った。</strong> 対AIでは自分の石とAIの応手をまとめて戻すので、自分の手番に戻ります。エンジンが考えている間と終局後は押せません。</li>
+</ul>
+<p>ヒントの色分けと各段階の探索内容は<a href="/ja-JP/blog/trygomoku-features">機能紹介のページ</a>にまとめてあります。インストールするかどうかだけを知りたい場合は<a href="/ja-JP/blog/play-gomoku-online-free-no-download">ダウンロード不要の記事</a>のほうが詳しいです。この記事は、二つの盤が実際どう違うかに絞っています。</p>
+
+<h2>禁手はあちらでは敗北、こちらでは打てないだけ</h2>
+<p>公式の連珠は禁手に容赦がありません。黒が四四を作れば審判が時計を止め、黒の負けです。先手の有利を人が消すための、実質的に唯一の方法だからです。</p>
+<p>こちらは石を拒むだけです。石は戻り、画面に短い説明が2秒半ほど残り、手番は黒のままです。失うのは一手の発想とテンポで、対局そのものではありません。</p>
+<p>この差は禁手の形の覚え方を変えます。拒否は安いので、一晩に十回長連へ踏み込んでも打ち続けられます。敗北は安くありません。だから道場では必ず誰かが見ている前で教えます。まず拒否される版で形を覚え、それから一度きちんと負けてください。</p>
+<p>見落としやすいのは判定の順番です。この盤は五連より先に禁手を見ます。ある線で五を作り、別の線を六に伸ばす石は、まるごと取り消されます。フリースタイルで勝ちになる一手が、ここでは何も起きません。黒を持つAIも同じ順番で候補を篩います。</p>
+
+<h2>打つ前の四つの決定</h2>
+<ul>
+<li><strong>盤。</strong> 15路が標準で、読んだことのある定石はすべてこの大きさが前提です。子どもに教えるなら9路、長い読みを鍛えるなら19路。11路はアプリにしかありません。</li>
+<li><strong>相手。</strong> 中級は放った四を罰します。上級は脅威を検出し、三が三になる前に止めます。マスターは追い込みます。一か月ぶりなら中級から。</li>
+<li><strong>ルール。</strong> 人数が多く実力がばらつくならフリースタイル、近い実力の二人なら連珠。切り替えると盤は消えます。</li>
+<li><strong>手番。</strong> 対AIでは色が対局中に固定されます。二人打ちでは色のボタンが無効で、常に黒から始まります。相手に先手を譲るとは、端末を渡すということです。</li>
+</ul>
+
+<h2>今夜どちらを開くか</h2>
+<p>ランキング、11路盤、電波のない通勤。そのどれかが要るならアプリを買ってください。買い切りの広告なしで、ランキングだけはWeb版に真似できません。</p>
+<p>19路盤、一押しで切り替わるルール、借りたノートPC、四人で回す食卓。そのどれかならこのページに残ってください。インストールも登録も保存もしません。</p>
+<p>避けたいのは、片方がもう片方の上位版だと思うことです。15路フリースタイルで重なり、盤の大きさの両端で別れます。まず<a href="/ja-JP/#game">盤を開いて</a>、15路・中級で一度打ってみてください。そのあとランキングが欲しければ、答えはもう出ています。</p>
+
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">まずは15路盤で一局</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">インストールも登録も不要です。盤とルールを選べば、初手まであと一回のタップです。</p>
+            <a href="/ja-JP/#game" class="cta-btn">今すぐ五目並べで遊ぶ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五目並べとGomoku Proアプリ、どちらの盤を開くべきか",
+    "description": "Gomoku Proには11路盤とランキング、このページには19路盤と連珠の切り替えがあります。それぞれ何が足りないのかを具体的に整理します。",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/gomoku-vs-gomoku-pro-app-comparison"}
+  }
+  </script>
+</body>
+</html>

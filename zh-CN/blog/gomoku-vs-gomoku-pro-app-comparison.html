@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋 vs Gomoku Pro App 对比：11 路、天梯与 19 路 | 五子棋博客</title>
+  <meta name="description" content="Gomoku Pro 有 11 路盘和天梯，这个网页有五子棋 19 路盘和一键连珠开关、不用注册。两边各自缺什么，怎么选。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <meta property="og:title" content="五子棋 vs Gomoku Pro App">
+  <meta property="og:description" content="11 路还是 19 路，记住连胜还是什么都不存。四个决定就能选定。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-vs-gomoku-pro-app-comparison">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五子棋 vs Gomoku Pro App">
+  <meta name="twitter:description" content="App 到 15 路为止，网页能开到 19 路。各自要付什么代价。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">对比</span>
+          <h1 itemprop="headline">五子棋 vs Gomoku Pro App：先开哪一张盘</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-11">2026-12-11</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+
+<p>在应用商店搜「五子棋」，靠前的付费结果通常是 Gomoku Pro：12 个动画对手、9&times;9 / 11&times;11 / 15&times;15 三种盘面、一条天梯、双人同屏。付一次钱，图标就留在桌面上。</p>
+<p>这个网页什么都不用装。这不等于网页更划算。两边都是正经做出来的东西，坏的部位不一样。选哪个只看四件事：盘面几路、谁记住胜负、能不能中途换规则、下了禁手之后发生什么。</p>
+
+<h2>同一个名字挂着三个产品</h2>
+<p>Gomoku Pro 不是唯一一个。Google Play 和 App Store 上那个 AI Factory 版本，才是有 12 个动画对手和天梯的那个。iOS 上另有一个 Gomoku Pro+，主打带积分的在线对局，每手 20 秒。itch.io 上还有一个同名网页版。下面只比 AI Factory 那个：搜出来第一个是它，在两个商店里活得也最久。</p>
+
+<h2>付费 App 有、这个网页没有的三样</h2>
+<p>三样，只有一样算功能。</p>
+<ul>
+<li><strong>11 路盘。</strong> 本站没有这一档，只有 9、15、19。11 路是值得单独说的中间值：四子已经有伸展空间，四十手左右盘面就挤满。在方格纸上入门的那些人，基准盘就是这一档。</li>
+<li><strong>会记住的天梯。</strong> 这边什么都不存。刷新标签页，回到 15 路、无禁手、中等 AI、空盘。连胜、历史、胜率全没了。这是有意为之，但你如果是靠数字看自己有没有长进，这一条就是实打实的损失。</li>
+<li><strong>默认离线。</strong> 地下室、隧道、飞机上，App 打开就能下。这个页面要先加载一次；加载完引擎跑在标签页里，中途断网不会打断已经开局的这一盘。</li>
+</ul>
+
+<h2>网页有、App 没有的几样</h2>
+<ul>
+<li><strong>19 路盘。</strong> App 到 15 路为止。19 路是另一种读盘训练：单颗子更容易同时封住一条线的两头，长战打到边上撞出长连的概率，比中路高得多。</li>
+<li><strong>同一屏里的连珠开关。</strong> 点一下就行，不用翻设置菜单。切换会清盘，所以要在第一手之前定，不是下到三十手再改主意。</li>
+<li><strong>四档 AI，最高档不是把随机数调小。</strong> 大师档跑的是 VCF 连续冲四搜索，每手给 12 秒。四步之后才成立的杀，它照样找得到。卡在这一档的，<a href="/zh-CN/blog/beat-gomoku-ai">AI 对局指南</a>解释过它为什么放掉你很想下的那手活三。</li>
+<li><strong>提示层。</strong> 把引擎会选的交点闪出来：红色是立刻成五或活四，橙色是活三，闪 3 秒自己消失。刚被打死的那手威胁，这样看最快。</li>
+<li><strong>退一整回合的悔棋。</strong> 人机模式退掉你的子加上 AI 的应手，落在自己该走的那一手，不是只退一颗。引擎思考中和棋局结束后按不动。</li>
+</ul>
+<p>提示颜色、四档各自搜什么，都在<a href="/zh-CN/blog/trygomoku-features">功能页</a>上写清楚了。只想搞清楚「装不装」，<a href="/zh-CN/blog/play-gomoku-online-free-no-download">免下载那篇</a>讲得更细；这篇关心的是两张盘下起来差在哪。</p>
+
+<h2>禁手在那边判负，在这边只是不许下</h2>
+<p>正式连珠对禁手不留情面。黑棋做出四四，裁判停表，黑棋输。这条规则存在的理由只有一个：不这样，先手优势会替人决定胜负。</p>
+<p>本站是拒收。棋子弹回，屏幕上留一行提示，大约两秒半，然后还是黑棋走。丢的是一步棋和一点节奏，不是这盘棋。</p>
+<p>这个差别决定你怎么学三种禁形。拒收很便宜，一晚上撞十次长连还能接着下；判负不便宜，所以棋社教禁形必须有人在旁边看着。先用拒收那一版把形状记住，再去正经输一盘。</p>
+<p>有个细节最常把人绊住：棋盘先查禁手，再查五连。一颗子在一行成五、在另一行推到六，整手退回。无禁手里的赢棋，到这里可能什么都不算。执黑的 AI 也按同样顺序筛，所以它有时会放掉你很想做的双三。</p>
+
+<h2>开局前的四个决定</h2>
+<ul>
+<li><strong>盘面。</strong> 15 路是标准格，你读过的棋形都按它写。教小孩用 9 路，想练长线读盘用 19 路。11 路只有 App 有。</li>
+<li><strong>对手。</strong> 中等会惩罚你吊着的四。困难加了威胁识别，三还没成形就先挡。大师是强制搜索。停了一个月没下，从中等开始。</li>
+<li><strong>规则。</strong> 一桌人水平不齐用无禁手，两个水平接近的人用连珠。切换会清盘。</li>
+<li><strong>座位。</strong> 人机模式下颜色整局锁定。双人模式换色按钮是禁用的，永远黑先，想让对方先行，只能把设备递过去。</li>
+</ul>
+
+<h2>今晚开哪一个</h2>
+<p>要天梯、要 11 路、要在地铁没信号时下，就买 App。一次性付费、无广告，天梯这件事网页确实假装不了。</p>
+<p>要 19 路、要一键切规则、要在借来的笔记本上摆一盘、要四个人轮流上，就留在这个页面。不装、不注册、不留痕。</p>
+<p>最容易犯的错，是以为其中一个是另一个的超集。两者在 15 路无禁手上重叠，在尺寸两端各走各的。先把<a href="/zh-CN/#game">棋盘打开</a>，设成 15 路、中等，下一盘再决定要不要花钱。下完还是想要天梯，答案就已经有了。</p>
+
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">先用 15 路盘下一局</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">不用安装，不用注册。选好盘面和规则，第一手就在一个点击之外。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五子棋 vs Gomoku Pro App：先开哪一张盘",
+    "description": "Gomoku Pro 有 11 路盘和天梯，这个网页有五子棋 19 路盘和一键连珠开关、不用注册。两边各自缺什么，怎么选。",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-vs-gomoku-pro-app-comparison"}
+  }
+  </script>
+</body>
+</html>
