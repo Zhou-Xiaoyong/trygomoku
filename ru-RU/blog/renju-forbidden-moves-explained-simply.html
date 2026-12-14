@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <link rel="prefetch" href="/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/zh-CN/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запрещённые ходы в рэндзю простыми словами | Блог Гомоку</title>
+  <meta name="description" content="Три запрещённых хода в рэндзю без обращения к регламенту: перебор, двойная четвёрка и двойная тройка с координатами, приоритет пятёрки и цена фола.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <meta property="og:title" content="Запрещённые ходы в рэндзю: три фигуры чёрных">
+  <meta property="og:description" content="Одна точка пересечения, три возвращённых камня и проверка на две секунды.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Запрещённые ходы в рэндзю без регламента">
+  <meta name="twitter:description" content="Перебор, двойная четвёрка, двойная тройка: геометрия и приоритет пятёрки.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Перейти к содержанию</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ru-RU/" class="nav-logo" aria-label="Гомоку Онлайн — главная">&#9678;&#9675; Гомоку Онлайн</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить навигационное меню" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ru-RU/#game">Играть</a></li>
+        <li><a href="/ru-RU/#rules">Правила</a></li>
+        <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+        <li><a href="/ru-RU/#history">История</a></li>
+        <li><a href="/ru-RU/blog/" class="active" aria-current="page">Блог</a></li>
+        <li><a href="/ru-RU/#faq">FAQ</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU" selected>Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Правила и варианты</span>
+          <h1 itemprop="headline">Запрещённые ходы в рэндзю: три фигуры, которые чёрным не разрешены</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-14">2026-12-14</time>
+            <span class="blog-read-time">8 мин чтения</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Шесть чёрных камней, одна пустая точка, две четвёрки. По средней горизонтали стоят E8, F8 и G8, по центральной вертикали H5, H6 и H7. Ход на H8 замыкает четвёрку сразу на обеих линиях. В свободном гомоку это победа, в рэндзю камень возвращается обратно.</p>
+
+<p>Возвращают только три фигуры, и все три касаются лишь чёрных. Запоминать их нужно не как пункт регламента, а как привычку считать на одну линию дальше обычного.</p>
+
+<h2>Почему запреты висят только на чёрных</h2>
+
+<p>Рэндзю играется на 15 линиях и только на них. Рэндзю на 19 линиях не существует, потому что сам свод правил придуман, чтобы закрыть дефект доски 15×15: первый игрок выигрывает. То, что свободная игра на пятнадцати линиях выиграна за чёрных, Виктор Аллис доказал перебором в 1993 году, а в клубах так играли на десятки лет раньше.</p>
+
+<p>Баланс можно было получить торгами, очками вроде коми или ничьей с перевесом. Рэндзю выбрало вариант, который стоит четыре строки регламента. У белых не отнято ничего, у чёрных исчезают три фигуры. Полная разница между играми, включая 26 именованных дебютов, лежит в <a href="/ru-RU/blog/gomoku-vs-renju">сравнении с рэндзю</a>, здесь только геометрия трёх запретов.</p>
+
+<p>Одно следствие стоит проговорить сразу. Если переключить правило посреди партии, ваша пятёрка может перестать быть пятёркой. Рэндзю меняет определение законного камня, а не определение выигрышной линии.</p>
+
+<h2>Запрет первый: перебор, шесть и больше</h2>
+
+<p>У чёрных E8 и F8, а на той же горизонтали H8, I8 и J8. Пробел на G8 даёт пятёрку и выглядит точкой, к которой вы шли десять ходов. Поставьте камень, и линия читается от E8 до J8, шесть камней, и ход потерян.</p>
+
+<p>Шесть содержит пять, на этом и держится ловушка. Новичок считает пятёрку внутри шестёрки и думает, что партия закончена. Но эта пятёрка не складывалась сама: ход сварил две отдельные тройки в один длинный ряд. Ряд из шести и более камней рэндзю называет перебором.</p>
+
+<p>Белых это не касается. Шесть белых это победа, причём победа именно той пятёркой, что внутри. Асимметрия кажется произволом ровно до того момента, когда вспоминаешь цель правила: проблема в силе первого игрока, значит урезают фигуры первого игрока.</p>
+
+<h2>Запрет второй: двойная четвёрка, две четвёрки одним камнем</h2>
+
+<p>Вернёмся к начальной позиции, она самый чистый пример. По горизонтали E8, F8, G8, по вертикали H5, H6, H7. H8 стоит на пересечении и закрывает четвёрку на обеих линиях сразу.</p>
+
+<p>В свободной игре это сильнейший ход на доске: белые закрывают одну четвёрку, чёрные доигрывают вторую. В рэндзю это фол, причём безразлично, открыты ли эти четвёрки. Две заблокированные четвёрки одним камнем тоже запрещены, даже когда ни одна не грозит немедленной победой: правило считает четвёрки, а не угрозы.</p>
+
+<p>Именно на этом запрете игроки свободного гомоку теряют больше всего партий. Двойная угроза и есть вся техника свободной игры: один камень, два угла атаки, белые не успевают закрыть оба. Рэндзю оставляет законной только одну двойную угрозу, где одна линия даёт четвёрку, а вторая открытую тройку. Любое другое сочетание нужно пересчитать до хода.</p>
+
+<h2>Запрет третий: двойная тройка, две открытые тройки одним камнем</h2>
+
+<p>Снимем по камню с каждой линии предыдущей позиции. У чёрных F8 и G8, у чёрных H6 и H7, и H8 теперь даёт две тройки вместо двух четвёрок. На бумаге ход слабее. В рэндзю он всё равно запрещён, потому что обе тройки открытые.</p>
+
+<p>Тройка считается, только если следующий камень превращает её в открытую четвёрку, то есть в четвёрку с пустыми концами. F8-G8-H8 подходит, пока E8 и I8 пусты и место за ними свободно: заполните любой конец, и у четвёрки два способа закончить. Уберите один путь отхода, и та же тройка засыпает, её называют спящей, и спящая тройка в подсчёт запрета не входит вообще.</p>
+
+<p>Значит запрещённая фигура заметно уже, чем две тройки. Две спящие тройки законны, открытая тройка со спящей тоже. Запрещены именно две открытые тройки с общим камнем, и этот общий камень может стоять на пересечении, на конце одной линии или в середине другой. На последних двух вариантах чаще всего и перестают видеть запрет.</p>
+
+<h2>Рекурсия, из-за которой нужен судья</h2>
+
+<p>Открыта ли тройка, зависит от того, законен ли камень, который её удлиняет. Если единственная точка, делающая из тройки открытую четвёрку, сама является запрещённой, тройка не открыта, в запрет не идёт, и ваша двойная тройка может вовсе не быть двойной.</p>
+
+<p>Цепочка тянется на несколько звеньев. Поэтому на турнирах есть судьи и поэтому третий запрет путают чаще остальных. Перебор и двойную четвёрку видно за секунду. Двойная тройка иногда требует обратного счёта на два-три предполагаемых хода, и ответ меняется, когда камень в двух линиях оттуда меняет состояние.</p>
+
+<h2>Пятёрка сильнее двух запретов, но не перебора</h2>
+
+<p>Официальные правила дают пятёрке приоритет. Камень, дающий ровно пять, приносит победу, даже если тот же камень создаёт двойную тройку или двойную четвёрку. Выигранная партия не отбирается за формальность.</p>
+
+<p>На перебор льготы нет. Шесть для чёрных не пятёрка никогда, поэтому камень, растягивающий линию до шести, отклоняется, что бы он попутно ни создавал. Эта доска проверяет фол раньше, чем считает пятёрку, поэтому ход, дающий пять по одной линии и шесть по другой, отклоняется целиком, а не засчитывается как победа.</p>
+
+<p>В переводе на практику: если решающая точка удлиняет любую линию дальше пяти, ищите другую решающую точку, прежде чем касаться доски. Игроки в рэндзю проверяют все четыре направления перед каждым ходом, который выглядит решающим, не из осторожности, а потому что потерянный ход в игре, где ход это всё, стоит партии.</p>
+
+<h2>Здесь фол стоит 2,5 секунды, на турнире партию</h2>
+
+<p>В турнире на фоле останавливают часы чёрных, и чёрные проигрывают. Поэтому игроки в рэндзю в одиночку раскладывают запрещённые фигуры, как шахматисты раскладывают матовые конструкции.</p>
+
+<p>Браузерная доска не может отобрать партию за правило, которого игрок не видит, поэтому здешняя доска возвращает камень. Камень поднимается, короткая подсказка держится на экране около двух с половиной секунд, ход остаётся за чёрными. Теряете замысел и темп, не партию. Счёт не уменьшается.</p>
+
+<p>Терпимость сделана намеренно: за один вечер можно наткнуться на одну и ту же двойную тройку десять раз и продолжать играть. Пользуйтесь. Переключите доску на рэндзю, возьмите чёрных и раскладывайте две позиции выше, пока рука не начнёт останавливаться до того, как камень ляжет. <a href="/ru-RU/">Пятнадцать линий, рэндзю, чёрные у вас</a> — самый быстрый способ выучить фигуру, быстрее чтения.</p>
+
+<h2>Проверка на две секунды</h2>
+
+<p>Перед ходом на точку, которая выглядит победной, посмотрите три других направления. Посчитайте, что камень делает на каждой линии. Если хоть одна линия уходит за пять, если две линии становятся четвёрками, если две становятся открытыми тройками, точка запрещена.</p>
+
+<p>Две секунды на каждый решающий камень. Примерно через неделю проверка включается сама, и фигуры перестают быть правилами, становятся тем, что видно. Вся клубная грамотность в рэндзю примерно в этом и состоит, и стоит она дешевле дебютов.</p>
+
+<p>Координаты в тексте считаются от A1 в левом нижнем углу до O15 в правом верхнем, как на схеме пятнадцати линий в <a href="/ru-RU/blog/gomoku-board-setup-and-basic-rules">руководстве по доске и базовым правилам</a>. Там же о том, что делают с этими фигурами девять и девятнадцать линий и почему рэндзю остаётся на пятнадцати. Разницу между возвращённым камнем и правилом, которое убирает камни с доски совсем, разбирает <a href="/ru-RU/blog/gomoku-freestyle-vs-standard-rules">сравнение со свободным стилем</a>, начиная с отбитого решающего хода на двадцать седьмом ходу.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Разложите фигуру сами</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Пятнадцать линий, рэндзю, чёрные у вас. Повторяйте позицию, пока рука не начнёт останавливаться до камня.</p>
+            <a href="/ru-RU/#game" class="cta-btn">Играть в гомоку</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Гомоку Онлайн</p>
+          <p class="footer-tagline">Классическая игра «Пять в ряд» — бесплатно.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Быстрые ссылки</h4>
+          <ul>
+            <li><a href="/ru-RU/#game">Играть</a></li>
+            <li><a href="/ru-RU/#rules">Правила</a></li>
+            <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+            <li><a href="/ru-RU/#history">История</a></li>
+            <li><a href="/ru-RU/blog/">Блог</a></li>
+            <li><a href="/ru-RU/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>О сайте</h4>
+          <ul>
+            <li><a href="/ru-RU/about">О нас</a></li>
+            <li><a href="/privacy">Политика конфиденциальности</a></li>
+            <li><a href="/ru-RU/#game">Играть сейчас</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Гомоку Онлайн. Бесплатно — без регистрации.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Запрещённые ходы в рэндзю: три фигуры, которые чёрным не разрешены",
+    "description": "Три запрещённых хода в рэндзю без обращения к регламенту: перебор, двойная четвёрка и двойная тройка с координатами, приоритет пятёрки и цена фола.",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {"@type": "Organization", "name": "Гомоку Онлайн"},
+    "publisher": {"@type": "Organization", "name": "Гомоку Онлайн", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ru-RU/blog/renju-forbidden-moves-explained-simply"}
+  }
+  </script>
+</body>
+</html>

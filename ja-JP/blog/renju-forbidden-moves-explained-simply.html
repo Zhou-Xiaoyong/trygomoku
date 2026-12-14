@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/zh-CN/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>連珠の禁手をやさしく解説：長連・四四・三三 | 五目並べブログ</title>
+  <meta name="description" content="連珠の禁手を規則書なしで整理します。長連・四四・三三を盤の座標つきで解説し、五が二つの禁手に優先する理由、違反の代償まで。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <meta property="og:title" content="連珠の禁手をやさしく解説：黒が打てない三つの形">
+  <meta property="og:description" content="一つの交点、戻される三つの形、二秒の確認で全部見つかります。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="連珠の禁手、規則書なしで理解する">
+  <meta name="twitter:description" content="長連・四四・三三。三つの禁手の幾何と、五が優先する条件。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">ルールとバリエーション</span>
+          <h1 itemprop="headline">連珠の禁手をやさしく解説：長連・四四・三三</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-14">2026-12-14</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>黒石が六つ、空点が一つ、四が二本。中段の横に E8・F8・G8、中央の縦に H5・H6・H7 が並んでいます。H8 に置けば二本の線が同時に四になる。自由ルールならこれで終わり、連珠ならこの一手は戻されます。</p>
+
+<p>戻される形は三つだけで、しかもすべて黒にだけ適用されます。覚え方は規則の暗記ではなく、いつもより一本多く線を数えることです。</p>
+
+<h2>なぜ禁手は黒だけなのか</h2>
+
+<p>連珠は十五路盤のゲームで、十五路以外では成立しません。十九路盤の連珠というものはありません。このルール自体が 15×15 の欠陥を埋めるために作られているからです。その欠陥とは、先手が必勝になること。無禁手の十五路は 1993 年に Victor Allis が探索で先手必勝と示しましたが、道場ではその何十年も前からそう指されていました。</p>
+
+<p>均衡を取る方法は他にもありました。入札、コミのような点数、引き分けの幅。連珠が選んだのは規則書四行で済む方法です。白の権利は一切削らず、黒の選択肢から三つの形を消す。二つのゲームの違い全体は<a href="/ja-JP/blog/gomoku-vs-renju">連珠との比較</a>に譲り、ここでは三つの禁手の形だけを見ます。</p>
+
+<p>先に一つ。自由ルールで打っている途中に連珠へ切り替えると、自分が五だと思っていた形が五でないことがあります。連珠が変えるのは合法な着手の定義であって、勝ちの線の定義ではありません。</p>
+
+<h2>禁手その一：長連、六つ以上</h2>
+
+<p>E8 と F8 に黒、同じ横線の H8・I8・J8 にも黒。間の G8 を埋めれば五になり、十手かけて狙ってきた点に見えます。実際に置くと、その線は E8 から J8 までの六連。黒は一手を捨てます。</p>
+
+<p>六の中に五が含まれるから、この罠は機能します。初心者は六の中の五を数えて勝ったと思います。しかしその五は単独では一度も完成していません。この一手は、つながっていなかった二つの三を一本の長い列に溶接しただけです。六以上の連を連珠では長連と呼びます。</p>
+
+<p>白にはこの制限がありません。白の六は勝ちで、しかも六の中の五で勝っています。この非対称は恣意的に見えますが、規則の目的を思い出せば筋が通ります。問題は先手の強さなので、削られるのは先手の形だけです。</p>
+
+<h2>禁手その二：四四、一子で四が二本</h2>
+
+<p>最初の局面に戻ります。これが一番きれいな例です。横に E8・F8・G8、縦に H5・H6・H7。H8 は交点にあり、置いた瞬間に二本の線が四になります。</p>
+
+<p>自由ルールでは盤上最強の一手です。白が一本を止めれば、黒がもう一本を完成させます。連珠では禁手で、しかも二つの四が活四かどうかは問いません。両端を止められた四でも、一子で二本作れば禁手です。規則が数えているのは四であって脅威ではないからです。</p>
+
+<p>この条項で一番多く落ちるのが自由ルールの指し手です。二つの脅威を同時に作ることは自由ルールの技術そのものです。一子で二方向、白は両方は受けられない。連珠で合法な二重の脅威は、一本が四でもう一本が活三になる形だけです。それ以外の組み合わせは、打つ前に数える必要があります。</p>
+
+<h2>禁手その三：三三、一子で活三が二本</h2>
+
+<p>さっきの局面から、それぞれの線で一子ずつ減らします。黒は F8・G8、黒は H6・H7。H8 は今度、四ではなく三を二本作ります。紙の上では弱い手です。それでも連珠では禁手です。二つの三がどちらも生きているからです。</p>
+
+<p>三が数えられるのは、もう一子で活四になる場合だけです。活四とは両端が空いた四。F8-G8-H8 は E8 と I8 が空き、その先も空いていれば成立します。どちらかの端を埋めれば、その四には二通りの決め方があります。逃げ道を一つ塞ぐと、同じ三は眠ります。眠三と呼び、眠三は禁手の計算に一切入りません。</p>
+
+<p>つまり禁じられる形は、三が二本という括りよりずっと狭い。眠三が二本なら合法、活三と眠三の組み合わせも合法。二本の活三が一子を共有したときだけ禁手で、その共有する石は交点にも、片方の端にも、もう片方の途中にも置けます。見落とすのは最後の二つです。</p>
+
+<h2>審判が必要になる再帰の部分</h2>
+
+<p>三が生きているかは、それを活四に伸ばす一子が合法かどうかで決まります。三を活四にできる唯一の点が禁点なら、その三は生きていない。だから禁手に数えらず、先ほど打った三三は三三ではないかもしれません。</p>
+
+<p>この連鎖は何段も続くことがあります。公式戦に審判がいる理由であり、三つ目の禁手が一番間違えられる理由でもあります。長連と四四は一秒で目視できます。三三は二、三手の仮定を逆算する必要があり、二路離れた石の状態が変われば答えも変わります。</p>
+
+<h2>五は二つの禁手に勝ち、長連には勝てない</h2>
+
+<p>公式規則では五が優先します。ちょうど五を作る一子は、同じ一子で三三や四四を同時に作っても勝ちです。決まっていた勝ちが事務処理で消えることはありません。</p>
+
+<p>長連にこの免除はありません。黒にとって六はどこまでも五ではないので、線を六まで伸ばす一子は、他に何を作っていても拒否されます。この盤は禁手を先に判定し、五を数えるのはその後です。ですから一本で五、別の一本で六になる手は、勝ちとして扱われずそのまま戻されます。</p>
+
+<p>実戦向けに言い換えると、勝ちに見える点がどれかの線を五より先へ伸ばすなら、触る前に別の勝点を探してください。連珠の指し手が決定的に見える一手のたびに四方向を確認するのは慎重だからではなく、一手が全てのゲームで一手を失うのが致命的だからです。</p>
+
+<h2>ここでの代償は 2.5 秒、公式戦では一局</h2>
+
+<p>公式戦では黒の違反で黒の時計が止まり、そのまま負けです。連珠の指し手が一人で禁手の形を並べるのは、詰め将棋を並べるのと同じ理由です。</p>
+
+<p>ブラウザの盤は、見えない規則のために一局を没収できません。この盤は代わりに石を戻します。石が浮き、短い説明が二秒半ほど画面に残り、次はまた黒の番です。失うのは構想とテンポで、対局ではありません。記録も減りません。</p>
+
+<p>この寛容さは意図的です。一晩に同じ三三を十回ぶつけても、そのまま指し続けられます。使ってください。連珠に切り替えて黒を持ち、上の二つの局面を、石を置く前に手が止まるまで並べる。<a href="/ja-JP/">十五路・連珠・黒番</a>が、この形を覚える最短の方法です。読むより速い。</p>
+
+<h2>二秒の確認</h2>
+
+<p>勝ちに見える点に置く前に、残り三方向を見ます。その一子が各線で何をするかを数えてください。五を越える線がある、二本が四になる、二本が活三になる。どれか一つでも当てはまれば禁手です。</p>
+
+<p>二秒、決定的な一手ごとに。一週間もすれば確認は意識せず回るようになり、形は規則ではなく目に見えるものになります。道場レベルの連珠の読みの基礎はこの程度で、定石を覚えるより安く済みます。</p>
+
+<p>本稿の座標は左下 A1、右上 O15 の表記で、<a href="/ja-JP/blog/gomoku-board-setup-and-basic-rules">盤と基本ルールの解説</a>にある十五路の図と同じです。九路や十九路でこれらの形がどう変わるか、連珠がなぜ十五路に留まるかもそちらにあります。石を戻される場合と、盤から石が消える規則の違いは、<a href="/ja-JP/blog/gomoku-freestyle-vs-standard-rules">自由ルールとの比較</a>が二十七手目に戻された決め手から始めています。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">自分の手で形を並べる</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">十五路、連珠、黒番。石を置く前に手が止まるまで、同じ局面を並べてください。</p>
+            <a href="/ja-JP/#game" class="cta-btn">五目並べを今すぐ遊ぶ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "連珠の禁手をやさしく解説：長連・四四・三三",
+    "description": "連珠の禁手を規則書なしで整理します。長連・四四・三三を盤の座標つきで解説し、五が二つの禁手に優先する理由、違反の代償まで。",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/renju-forbidden-moves-explained-simply"}
+  }
+  </script>
+</body>
+</html>

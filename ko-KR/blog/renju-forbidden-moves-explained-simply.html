@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/zh-CN/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <link rel="prefetch" href="/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>렌주 금수 쉽게 이해하기: 장련·사사·삼삼 | 오목 블로그</title>
+  <meta name="description" content="렌주 금수를 규칙서 없이 정리합니다. 장련·사사·삼삼을 판 좌표와 함께 설명하고, 오가 두 금수를 이기는 이유와 반칙의 대가까지 다룹니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/renju-forbidden-moves-explained-simply">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <meta property="og:title" content="렌주 금수, 쉽게 정리: 흑이 둘 수 없는 세 가지 모양">
+  <meta property="og:description" content="교차점 하나, 되돌아오는 세 가지 모양, 2초 점검이면 전부 걸러집니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/renju-forbidden-moves-explained-simply">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="렌주 금수, 규칙서 없이 이해하기">
+  <meta name="twitter:description" content="장련·사사·삼삼, 세 금수의 기하와 오가 우선하는 조건.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">규칙 및 변형</span>
+          <h1 itemprop="headline">렌주 금수 쉽게 이해하기: 장련·사사·삼삼</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-14">2026-12-14</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>흑돌 여섯 개, 빈 점 하나, 사 두 줄. 가운데 가로줄에 E8·F8·G8, 세로줄에 H5·H6·H7이 놓여 있습니다. H8에 두면 두 줄이 동시에 사가 됩니다. 자유 규칙에서는 그대로 끝나는 수이고, 렌주에서는 이 수가 되돌아옵니다.</p>
+
+<p>되돌아오는 모양은 세 가지뿐이고, 셋 다 흑에게만 적용됩니다. 외우는 요령은 규칙 암기가 아니라 평소보다 한 줄 더 세는 것입니다.</p>
+
+<h2>금수가 흑에게만 붙는 이유</h2>
+
+<p>렌주는 15줄 판의 게임이고, 15줄이 아니면 성립하지 않습니다. 19줄 렌주라는 것은 없습니다. 이 규칙 자체가 15×15의 결함을 메우려고 만들어졌기 때문입니다. 그 결함은 선수가 필승이라는 점입니다. 금수 없는 15줄은 1993년 Victor Allis가 탐색으로 선수 필승을 증명했고, 기원에서는 그 수십 년 전부터 그렇게 두고 있었습니다.</p>
+
+<p>균형을 맞추는 방법은 다른 데도 있었습니다. 입찰, 콤미 같은 점수, 무승부 폭. 렌주가 고른 것은 규칙서 네 줄로 끝나는 쪽입니다. 백의 권리는 하나도 건드리지 않고 흑의 선택지에서 세 가지 모양을 지웁니다. 두 게임의 차이 전체는 <a href="/ko-KR/blog/gomoku-vs-renju">렌주 비교</a>에 두고, 여기서는 세 금수의 모양만 봅니다.</p>
+
+<p>먼저 하나. 자유 규칙으로 두다가 중간에 렌주로 바꾸면, 내가 오라고 믿었던 모양이 오가 아닐 수 있습니다. 렌주가 바꾸는 것은 합법적인 착수의 정의이고, 승리 형태의 정의가 아닙니다.</p>
+
+<h2>첫째 금수: 장련, 여섯 개 이상</h2>
+
+<p>E8과 F8에 흑, 같은 가로줄 H8·I8·J8에도 흑. 사이의 G8을 채우면 오가 되고, 열 수 동안 노려온 자리처럼 보입니다. 실제로 두면 그 줄은 E8에서 J8까지 여섯입니다. 흑은 한 수를 버립니다.</p>
+
+<p>여섯 안에 오가 들어 있기 때문에 이 함정이 작동합니다. 초보자는 여섯 속의 오를 세고 이겼다고 생각합니다. 하지만 그 오는 따로 완성된 적이 없습니다. 이 한 수는 서로 떨어져 있던 두 개의 삼을 하나의 긴 줄로 이어 붙였을 뿐입니다. 여섯 이상 이어진 줄을 렌주에서는 장련이라고 부릅니다.</p>
+
+<p>백에게는 이 제한이 없습니다. 백의 여섯은 승리이고, 그것도 여섯 속의 오로 이깁니다. 이 비대칭이 임의로 보이지만 규칙의 목적을 떠올리면 앞뒤가 맞습니다. 문제는 선수의 강함이므로 깎이는 것도 선수의 모양입니다.</p>
+
+<h2>둘째 금수: 사사, 한 수로 사 두 줄</h2>
+
+<p>처음 국면으로 돌아갑니다. 가장 깔끔한 예입니다. 가로에 E8·F8·G8, 세로에 H5·H6·H7. H8은 교차점에 있어서 놓는 순간 두 줄이 사가 됩니다.</p>
+
+<p>자유 규칙에서는 판에서 가장 강한 수입니다. 백이 한 줄을 막으면 흑이 다른 줄을 완성합니다. 렌주에서는 금수이고, 두 사가 활사인지도 따지지 않습니다. 양 끝이 막힌 사라도 한 수로 두 줄을 만들면 금수입니다. 규칙이 세는 것은 사이고 위협이 아니기 때문입니다.</p>
+
+<p>이 조항에서 가장 많이 지는 쪽이 자유 규칙에 익숙한 사람입니다. 두 개의 위협을 동시에 만드는 것이 자유 규칙의 기술 그 자체입니다. 한 수로 두 방향, 백은 둘 다 받을 수 없습니다. 렌주에서 합법인 이중 위협은 한 줄이 사, 다른 줄이 활삼인 형태뿐입니다. 나머지 조합은 두기 전에 세어 봐야 합니다.</p>
+
+<h2>셋째 금수: 삼삼, 한 수로 활삼 두 줄</h2>
+
+<p>앞 국면에서 각 줄의 돌을 하나씩 뺍니다. 흑은 F8·G8, 흑은 H6·H7. H8은 이제 사가 아니라 삼을 두 개 만듭니다. 종이 위에서는 더 약한 수입니다. 그래도 렌주에서는 금수입니다. 두 삼이 모두 살아 있기 때문입니다.</p>
+
+<p>삼이 인정되려면 한 수 더로 활사가 되어야 합니다. 활사는 양 끝이 비어 있는 사입니다. F8-G8-H8은 E8과 I8이 비어 있고 그 너머도 비어 있으면 성립합니다. 어느 한 끝을 채우면 그 사는 두 가지로 끝낼 수 있습니다. 도망갈 자리 하나를 막으면 같은 삼은 잠들고, 잠든 삼은 금수 계산에 전혀 들어가지 않습니다.</p>
+
+<p>그래서 금지되는 모양은 삼 두 개보다 훨씬 좁습니다. 잠든 삼 두 개는 합법이고, 활삼과 잠든 삼의 조합도 합법입니다. 활삼 두 개가 한 점을 공유할 때만 금수이고, 그 공유점은 교차점일 수도, 한쪽 끝일 수도, 다른 줄의 중간일 수도 있습니다. 마지막 두 경우를 놓칩니다.</p>
+
+<h2>심판이 필요한 재귀 부분</h2>
+
+<p>삼이 살아 있는지는 그 삼을 활사로 늘릴 한 수가 합법인지로 결정됩니다. 삼을 활사로 만들 수 있는 유일한 점이 금수점이라면 그 삼은 살아 있지 않습니다. 따라서 금수에 들어가지 않고, 방금 둔 삼삼은 삼삼이 아닐 수도 있습니다.</p>
+
+<p>이 연쇄는 몇 단계까지 이어집니다. 공식전에 심판이 있는 이유이고, 세 번째 금수를 가장 자주 틀리는 이유입니다. 장련과 사사는 1초면 눈으로 확인됩니다. 삼삼은 두세 수의 가정을 거꾸로 계산해야 하고, 두 줄 떨어진 돌의 상태가 바뀌면 답도 바뀝니다.</p>
+
+<h2>오는 두 금수를 이기고, 장련에는 못 이긴다</h2>
+
+<p>공식 규칙에서 오가 우선합니다. 정확히 오를 만드는 한 수는 같은 수로 삼삼이나 사사를 동시에 만들어도 승리입니다. 잡아둔 승리가 절차 때문에 사라지지 않습니다.</p>
+
+<p>장련에는 이 면제가 없습니다. 흑에게 육은 끝까지 오가 아니므로, 줄을 육까지 늘리는 수는 다른 무엇을 만들든 거부됩니다. 이 판은 금수를 먼저 판정하고 오를 나중에 셉니다. 그래서 한 줄로 오, 다른 줄로 육이 되는 수는 승리로 처리되지 않고 그대로 되돌아옵니다.</p>
+
+<p>실전용으로 바꾸면 이렇습니다. 이기는 것처럼 보이는 점이 어느 줄이든 오를 넘겨 늘린다면, 만지기 전에 다른 승점을 찾으십시오. 렌주 기사가 결정적으로 보이는 수마다 네 방향을 확인하는 것은 신중해서가 아니라, 한 수가 전부인 게임에서 한 수를 잃는 것이 치명적이기 때문입니다.</p>
+
+<h2>여기서 대가는 2.5초, 공식전에서는 한 판</h2>
+
+<p>공식전에서는 흑의 반칙에 흑의 시계가 멈추고 그대로 패배입니다. 렌주 기사가 혼자 금수 모양을 늘어놓는 것은 묘수를 외우는 것과 같은 이유입니다.</p>
+
+<p>브라우저 판은 보이지 않는 규칙 때문에 한 판을 몰수할 수 없습니다. 이 판은 대신 돌을 되돌립니다. 돌이 들리고 짧은 안내가 2초 반쯤 화면에 남고, 다시 흑 차례입니다. 잃는 것은 구상과 템포이고 대국은 아닙니다. 기록도 줄지 않습니다.</p>
+
+<p>이 관대함은 의도된 것입니다. 하룻밤에 같은 삼삼을 열 번 부딪혀도 계속 둘 수 있습니다. 쓰십시오. 렌주로 바꾸고 흑을 잡은 뒤, 위의 두 국면을 돌이 놓이기 전에 손이 먼저 멈출 때까지 반복하십시오. <a href="/ko-KR/">15줄, 렌주, 흑 차례</a>가 이 모양을 배우는 가장 빠른 길입니다. 읽는 것보다 빠릅니다.</p>
+
+<h2>2초 점검</h2>
+
+<p>이기는 것처럼 보이는 점에 두기 전에 나머지 세 방향을 봅니다. 그 한 수가 각 줄에서 무엇을 하는지 세십시오. 오를 넘는 줄이 있는지, 두 줄이 사가 되는지, 두 줄이 활삼이 되는지. 하나라도 해당하면 금수입니다.</p>
+
+<p>2초, 결정적인 수마다. 일주일쯤 지나면 점검은 저절로 돌아가고, 모양은 규칙이 아니라 눈에 보이는 것이 됩니다. 기원 수준의 렌주 소양은 이 정도이고, 정석을 외우는 것보다 쌉니다.</p>
+
+<p>본문 좌표는 왼쪽 아래 A1, 오른쪽 위 O15 표기이며 <a href="/ko-KR/blog/gomoku-board-setup-and-basic-rules">판과 기본 규칙 안내</a>의 15줄 그림과 같습니다. 9줄과 19줄에서 이 모양이 어떻게 달라지는지, 렌주가 왜 15줄에 머무는지도 그쪽에 있습니다. 돌이 되돌아오는 경우와 판에서 돌이 사라지는 규칙의 차이는 <a href="/ko-KR/blog/gomoku-freestyle-vs-standard-rules">자유 규칙 비교</a>가 27수째 되돌아온 결정타에서 시작합니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">직접 모양을 만들어 보기</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">15줄, 렌주, 흑 차례. 돌이 놓이기 전에 손이 먼저 멈출 때까지 같은 국면을 반복하십시오.</p>
+            <a href="/ko-KR/#game" class="cta-btn">지금 오목 두기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "렌주 금수 쉽게 이해하기: 장련·사사·삼삼",
+    "description": "렌주 금수를 규칙서 없이 정리합니다. 장련·사사·삼삼을 판 좌표와 함께 설명하고, 오가 두 금수를 이기는 이유와 반칙의 대가까지 다룹니다.",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/renju-forbidden-moves-explained-simply"}
+  }
+  </script>
+</body>
+</html>
