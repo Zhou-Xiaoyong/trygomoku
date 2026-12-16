@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gomoku Swap Rule: A Balanced Opening in Three Stones | Gomoku Blog</title>
+  <meta name="description" content="White takes black's two stones at move four, or plays on as white. How the gomoku swap rule balances a 15x15 opening, what Swap2 adds, and how to run it without a swap button.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:title" content="The Gomoku Swap Rule, Explained">
+  <meta property="og:description" content="Three stones, one question: stay white or take black. The pie rule and Swap2 on a board with no swap button.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gomoku Swap Rule: Staying White or Taking Black">
+  <meta name="twitter:description" content="Why 15x15 gomoku needs an opening rule, what Swap2 adds to plain swap, and the handshake that makes it work on screen.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Skip to content</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../" class="nav-logo" aria-label="Gomoku Online Home">&#9678;&#9675; Gomoku</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../#game">Play</a></li>
+        <li><a href="../#rules">Rules</a></li>
+        <li><a href="../#strategy">Strategy</a></li>
+        <li><a href="../#history">History</a></li>
+        <li><a href="./" class="active" aria-current="page">Blog</a></li>
+        <li><a href="../#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Rules &amp; Variants</span>
+          <h1 itemprop="headline">Gomoku Swap Rule: A Balanced Opening in Three Stones</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-16">2026-12-16</time>
+            <span class="blog-read-time">8 min read</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Black plays H8. White answers at G8. Black puts the third stone at I7, and the board now holds three stones and one question: does white stay white, or take over those two black stones and hand the white stones to the player who just placed them?</p>
+
+<p>That question is the swap rule, often called the pie rule. It adds no ban on any shape and no extra winning condition. It changes who owns the position after move three, and that single choice is enough to turn the opening from a memory contest into a decision.</p>
+
+<h2>Why a 15&times;15 opening needs fixing</h2>
+
+<p>Fifteen lines give 225 intersections. With perfect play from the empty board, black wins, and that result has been settled by search since 1993, when Victor Allis proved it in his thesis at Maastricht. Casual players do not need the proof to feel it. The center stone at H8 sits on four lines at once, and every stone the second player puts down has to answer those four lines before building one of its own.</p>
+
+<p>Renju attacks the problem by taking options away from black: overline, double-four and double-three are refused, which is the subject of <a href="gomoku-vs-renju">the renju comparison</a>. The swap rule attacks the same problem from the other end. It leaves black with every shape and makes the first player pay for a bad opening by having to play it from the weaker side. For the bans themselves, move by move, see <a href="gomoku-freestyle-vs-standard-rules">freestyle versus standard rules</a>.</p>
+
+<h2>How the swap rule works</h2>
+
+<p>The protocol is short. Black's first stone goes on the center, H8 on a fifteen-line board. White's second stone goes anywhere, and black's third stone goes anywhere too. Three stones are on the board, two black and one white, and now it is white's turn to move four.</p>
+
+<ol>
+<li>White may simply play move four and the game continues with white owning the position.</li>
+<li>White may instead say "swap", take over the two black stones, and make the opener play move four as white.</li>
+</ol>
+
+<p>The logic is the pie rule: one player cuts, the other chooses. Because white gets to pick the better side, black cannot gain from laying down a three-stone position that favors black. Nor can black gain from handing white a generous opening, because white will stay white and take it. The only three-stone setup black can profit from is one that sits close to even. That is what a balanced opening means in practice: not that the position is proven equal, but that the player who designed it had to aim for equal to survive the choice.</p>
+
+<p>Swap works on any three-stone position both players are willing to use. The named families, direct and indirect, are listed in <a href="top-10-gomoku-openings">the opening guide</a>; the swap rule lets you try them without having to trust anyone's claim about which side they favor.</p>
+
+<p>One limit shows up as soon as both players know theory. A three-stone swap only balances the game if an opener can build a position close enough to even that the chooser is indifferent. If every such position is a known win for one side, the chooser simply takes the winning side every time and the opener loses the opening regardless of what gets played.</p>
+
+<h2>Swap2: a third option for the second player</h2>
+
+<p>Swap2 is the version used in freestyle gomoku competitions, and it fixes that limit by giving the second player one more choice. The first three moves are unchanged: black center, white anywhere, black anywhere. Then the second player picks from three options.</p>
+
+<ol>
+<li>Play on as white, placing move four.</li>
+<li>Swap: take black, and let the opener play move four as white.</li>
+<li>Place two more stones, one white and one black, to build a five-stone position.</li>
+</ol>
+
+<p>If the second player chooses the third option, the first player then picks a color and the game continues with white to move, move six. So a five-stone Swap2 setup is three black stones and two white stones, and whoever ends up white is the one who moves next.</p>
+
+<p>Why the extra branch matters: with plain swap, the second player can only take the better side, which hands the chooser a lot of power. With Swap2, if the three-stone opening leans too far one way, the second player can add two stones to pull it back toward even instead of just grabbing the favorable color. The first player's color choice then acts as the second check. Neither side can hand over a known win and expect to keep it.</p>
+
+<h2>Running the swap on this board</h2>
+
+<p>There is no swap button here, no opening protocol in the settings, and no code that records who swapped. That is not a missing feature. It is what happens when the board has no player slots at all.</p>
+
+<p>Switch to <strong>vs Friend</strong> and the color row and difficulty row go gray. Every new game starts with black to move, and the color control refuses to switch sides. But the board does not know which person is touching it: in a two-player game any tap places a stone for the side whose turn it is. So swapping colors is done by swapping seats. The stones, the last-move marker, and the position stay exactly where they are. The player who chose black sits down and plays the next black stone. No reset, no setting, no lost board.</p>
+
+<p>A few rules make that handshake reliable:</p>
+
+<ul>
+<li>Set the board before the first stone. Choosing <strong>vs Friend</strong>, the board size, or the rule each clears the position. Tap mode, then size, then rule, and only then place H8.</li>
+<li>Lock the setup stones. In two-player mode <strong>Undo</strong> removes only the last stone and gives the turn back to its owner, with no confirmation. Before the choice is made, the player holding the tablet could quietly delete the third stone. Agree that nothing gets taken back until move four, or move six under Swap2.</li>
+<li>For Swap2's third option, one person taps twice. Moves four and five are white then black, and the board alternates them on its own, so the second player places both extra stones without touching any setting.</li>
+<li>Count people, not colors. The scoreboard adds points to black and white separately and keeps counting between games. In a series where seats swap after every opening, "black leads 3-2" says nothing about who is ahead. Write names on paper.</li>
+<li>Do not refresh mid-opening. The board stores nothing locally, so a reload returns to playing the computer on fifteen lines with freestyle rules, and the three stones are gone.</li>
+</ul>
+
+<p>Two more details from the code are worth knowing before you sit down. The computer never swaps: its first stone is always the center, and on fifteen lines its reply to a center stone is one of four points around it, chosen at random from a short opening list. There is no color choice and no Swap2 branch, so the swap rule needs two people. And with the <strong>renju</strong> toggle on, the board checks only the three forbidden shapes for black, bouncing the stone and giving black the turn again. It does not enforce renju's opening zones, where white's second stone belongs inside the 3&times;3 around the center and black's third inside the 5&times;5. If you want a renju swap, agree on those placements out loud first.</p>
+
+<h2>Which version to play</h2>
+
+<p>For two players still learning the game, plain swap on 15&times;15 freestyle is enough. Three stones, one decision, and the opening stops being a memory test. If one of you has studied openings, use Swap2. Plain swap gives the chooser too much leverage against an opener who knows the theory, and Swap2 hands the decision back and forth until the position is genuinely close.</p>
+
+<p>Nine and nineteen lines accept the same protocol; the center just moves to E5 and J10. The exchange itself never changes. Put the first stone down, answer it, put the third down, and let the other player choose.</p>
+
+<p>Play the opening until the choice is real. Start with H8, answer one point off center, place the third stone, and then make the second player say the word before touching anything. <a href="../">The board is on the home page</a>, already set for fifteen lines.</p>
+
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Play the Opening Out</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Open the board, switch to vs Friend, put black on H8, and let the second player make the call.</p>
+            <a href="../#game" class="cta-btn">Play Gomoku Now</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Gomoku Online</p>
+          <p class="footer-tagline">The classic game of Five in a Row, free to play.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../#game">Play Game</a></li>
+            <li><a href="../#rules">Rules</a></li>
+            <li><a href="./">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+        <p>&copy; 2026 Gomoku Online. Free to play &mdash; no sign-up required.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gomoku Swap Rule: A Balanced Opening in Three Stones",
+    "description": "White takes black's two stones at move four, or plays on as white. How the gomoku swap rule balances a 15x15 opening, what Swap2 adds, and how to run it without a swap button.",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "author": {"@type": "Organization", "name": "Gomoku Online"},
+    "publisher": {"@type": "Organization", "name": "Gomoku Online", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening"}
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五目並べの交換ルール：三石で作るバランス開局 | 五目並べブログ</title>
+  <meta name="description" content="白は四手目にそのまま打つか、黒の二石を受け取るか。五目並べの交換ルール（パイ・ルール）が十五路の開局をどう整えるか、Swap2 が何を足すか、交換ボタンのないこの盤でどうやるかを説明します。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:title" content="交換ルール：白は残るか、黒を受け取るか">
+  <meta property="og:description" content="三石、ひとつの問い。パイ・ルールと Swap2 を、交換ボタンのない盤で実行する手順。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五目並べの交換ルールと Swap2">
+  <meta name="twitter:description" content="十五路の開局にルールが要る理由、Swap2 が足す選択肢、そして画面上の合図の決め方。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">ルールとバリエーション</span>
+          <h1 itemprop="headline">五目並べの交換ルール：三石で作るバランス開局</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-16">2026-12-16</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>黒が H8 に置き、白が G8 と応え、黒が三石目を I7 に下ろします。盤には三石、残る問いはひとつです。白はそのまま四手目を打つのか、それとも黒の二石を受け取り、白をここまで並べた相手に渡すのか。</p>
+
+<p>これが交換ルール、別名パイ・ルールです。禁じ手を増やすわけでも、勝ちの条件を変えるわけでもありません。三手目以降の局面をどちらのものにするかだけを決めます。その一手で、開局は暗記勝負から選択の問題に変わります。</p>
+
+<h2>十五路の開局に手当てが要る理由</h2>
+
+<p>十五路には交点が 225 あります。空盤から双方が最善を尽くせば黒勝ちで、この結論は 1993 年、Victor Allis がマーストリヒトの学位論文で探索によって示しました。趣味で打つ人も証明を読まなくても肌で分かります。天元 H8 の一石は四本の線に同時に乗り、白は自分の石を並べる前に、その四本へ返事をしなければなりません。</p>
+
+<p>連珠が採った手当ては、黒から選択肢を外すことでした。長連・四四・三三を認めないという方法で、<a href="/ja-JP/blog/gomoku-vs-renju">連珠と五目並べの違い</a>で全体を扱っています。交換ルールは反対側から同じ問題に触ります。黒の形は何も制限せず、代わりに偏った開局を選んだらその局面を白側で打ち切らせます。禁止形そのものの話は<a href="/ja-JP/blog/gomoku-freestyle-vs-standard-rules">自由ルールと標準ルールの比較</a>に置いてあります。</p>
+
+<h2>交換ルールの手順</h2>
+
+<p>手順は短いです。黒の一石目は天元、十五路なら H8。白の二石目はどこでもよく、黒の三石目もどこでも構いません。盤に三石、黒二つに白一つ。ここで白の四手目です。</p>
+
+<ol>
+<li>白はそのまま四手目を打つ。局面は白のもので、そのまま続行。</li>
+<li>白は「交換」と言って黒の二石を受け取り、もと黒だった人が白として四手目を打つ。</li>
+</ol>
+
+<p>理屈はパイの分け方と同じです。片方が切り、もう片方が選ぶ。白が有利な側を取れるので、黒は黒に傾いた三石局面を出しても得をしません。白に甘い局面を渡しても、白は残ってそれを取り込みます。黒が得をする三石開局は、ほぼ五分のものだけです。ここでいうバランス開局とは、局面が均等だと証明されているという意味ではなく、局面を作った側が交換されないために五分を狙わざるを得ない、という意味です。</p>
+
+<p>双方が使うと決めた三石局面なら、どれでも交換に載せられます。直指・間接といった名前のある一族は<a href="/ja-JP/blog/top-10-gomoku-openings">開局ガイド</a>に並んでいます。交換ルールがあれば、その局面がどちらに傾いているかという他人の判断を信じずに試せます。</p>
+
+<p>ただし両者が定石を知っていると、この方式には限界が見えます。三石の交換が成立するのは、切り手が五分に近い三石局面を用意できる場合だけです。どの三石局面もどちらかの必勝と分かっているなら、選ぶ側は毎回勝つ側を取るだけで済み、切り手は開局の時点で負けてしまいます。</p>
+
+<h2>Swap2：後手にもう一つ選択肢を</h2>
+
+<p>自由ルールの五目並べ競技で使われるのが Swap2 で、この限界に蓋をします。最初の三手は同じです。黒天元、白は任意、黒も任意。そのあと後手が三つから選びます。</p>
+
+<ol>
+<li>白のまま続け、四手目を打つ。</li>
+<li>交換する。黒を受け取り、もと黒だった人に白で四手目を打たせる。</li>
+<li>白と黒を一石ずつ足し、五石の局面を作る。</li>
+</ol>
+
+<p>後手が三つ目を選んだ場合、次は先手が色を選び、白の六手目から再開します。つまり Swap2 の五石局面は黒三石に白二石、白を持つことになった側が次の一手を打ちます。</p>
+
+<p>この分岐が効く理由はこうです。単純な交換では後手は有利な側を取ることしかできず、選ぶ側に力が偏りすぎます。Swap2 なら、三石局面がどちらかに傾いていても、後手は二石を足して五分へ引き戻せます。そのうえで先手がもう一度色を選ぶので、片方が既知の必勝を押し付けても引き受けても得になりません。</p>
+
+<h2>この盤で交換を実行する</h2>
+
+<p>こちらに交換ボタンはありません。設定に開局規定もなく、誰が交換したかを記録するコードもありません。機能が欠けているのではなく、この盤にプレイヤーという枠がないからです。</p>
+
+<p><strong>友達対戦</strong>に切り替えると、色の行と難易度の行が灰色になります。対局は毎回黒から始まり、色の切り替えも効きません。ところが盤は、今触れているのが誰の指かを知りません。二人対戦では、どのタップも手番の側の石として置かれます。だから交換は席を入れ替えるだけで成立します。石も、直前の一手を示す印も、局面もそのままです。黒を選んだ人が座り直して次の黒を打つ。リスタートも設定変更も局面の消失も要りません。</p>
+
+<p>この申し合わせを崩さないために、いくつか決めておきます。</p>
+
+<ul>
+<li>一石目を置く前に設定を済ませる。<strong>友達対戦</strong>、盤の大きさ、ルールのどれを押しても盤は消えます。モード、サイズ、ルールの順に決めてから H8 を置きます。</li>
+<li>並べた石は動かさない。二人対戦の<strong>戻す</strong>は最後の一石だけを取り、その石の持ち主に手番を返します。確認はありません。選択の前に、盤を持つ側が三石目を内緒で消すこともできてしまいます。四手目まで、Swap2 なら六手目まで戻さないと決めます。</li>
+<li>Swap2 の三つ目は一人で二回タップします。四手目が白、五手目が黒と盤が自動で切り替えるので、後手が二回押せば追加の二石が並びます。設定は触りません。</li>
+<li>色ではなく人で数える。スコアボードは黒と白に別々に点数を足し、対局の間も消えません。席を入れ替える連戦では「黒が 3 対 2 でリード」は誰がリードしているかを何も示しません。名前は紙に書きます。</li>
+<li>開局の途中で再読み込みしない。この盤はブラウザに何も残さないので、読み込み直すと十五路・自由スタイル・コンピュータ戦に戻り、三石は消えます。</li>
+</ul>
+
+<p>座る前に知っておきたいコード側の事実が二つあります。コンピュータは交換しません。一石目は必ず天元で、十五路で天元に置かれたときの応手は、短いリストから無作為に選ばれた四点のどれかです。色の選択も Swap2 の分岐もないので、交換ルールは二人で打つものです。それから<strong>連珠</strong>をオンにすると、盤が検査するのは黒の三つの禁じ手だけで、抵触した石は弾き返され、黒の手番のまま戻ります。連珠の開局制限、白の二石目は天元の 3×3 以内、黒の三石目は 5×5 以内、は判定しません。連珠で交換するなら、そこは口頭で合わせてください。</p>
+
+<h2>どちらで遊ぶか</h2>
+
+<p>二人とも覚えたてなら、十五路の自由スタイルで単純な交換で十分です。三石とひとつの判断で、開局が記憶力の試験でなくなります。相手が定石を勉強しているなら Swap2 を使ってください。単純な交換は定石を知る切り手に不利すぎるので、Swap2 で選択権を行き来させ、局面が本当に五分に近づくまで絞ります。</p>
+
+<p>九路と十九路でも手順は同じです。天元が E5 と J10 に変わるだけで、交換の動きは何も変わりません。一石置き、応え、三石目を置き、相手に選ばせます。</p>
+
+<p>選択が本当に成立するまで並べてみてください。H8 から始めて、白は一つずらして応え、黒が三石目を置く。そこで相手に言葉を出させてから盤に触る。<a href="/ja-JP/">盤はトップページ</a>にあり、最初から十五路です。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">開局を実際に並べてみる</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">盤を開いて友達対戦に切り替え、黒を H8 に置いたら、相手に選ばせてください。</p>
+            <a href="/ja-JP/#game" class="cta-btn">五目並べを今すぐ遊ぶ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五目並べの交換ルール：三石で作るバランス開局",
+    "description": "白は四手目にそのまま打つか、黒の二石を受け取るか。五目並べの交換ルール（パイ・ルール）が十五路の開局をどう整えるか、Swap2 が何を足すか、交換ボタンのないこの盤でどうやるかを説明します。",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/gomoku-swap-rule-balanced-opening"}
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Правила обмена в гомоку: сбалансированная партия за три камня | Блог Гомоку</title>
+  <meta name="description" content="Белые на четвёртом ходу либо продолжают свою партию, либо забирают два чёрных камня. Как правило обмена (pie rule) выравнивает дебют на 15 линиях, что добавляет Swap2 и как всё это устроить на доске без кнопки обмена.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:title" content="Правило обмена: остаться белым или забрать чёрных">
+  <meta property="og:description" content="Три камня и один вопрос. Pie rule и Swap2 на доске, где нет кнопки смены цвета.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Правило обмена и Swap2 в гомоку">
+  <meta name="twitter:description" content="Зачем дебюту на 15 линиях отдельное правило, что даёт Swap2 и о чём договориться перед доской.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Перейти к содержанию</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ru-RU/" class="nav-logo" aria-label="Гомоку Онлайн — главная">&#9678;&#9675; Гомоку Онлайн</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить навигационное меню" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ru-RU/#game">Играть</a></li>
+        <li><a href="/ru-RU/#rules">Правила</a></li>
+        <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+        <li><a href="/ru-RU/#history">История</a></li>
+        <li><a href="/ru-RU/blog/" class="active" aria-current="page">Блог</a></li>
+        <li><a href="/ru-RU/#faq">FAQ</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU" selected>Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Правила и варианты</span>
+          <h1 itemprop="headline">Правила обмена в гомоку: сбалансированная партия за три камня</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-16">2026-12-16</time>
+            <span class="blog-read-time">8 мин чтения</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Чёрные ставят H8. Белые отвечают G8. Чёрные опускают третий камень на I7, и на доске три камня и один вопрос: белые остаются белыми или забирают эти два чёрных камня, а белые отдают тому, кто только что их поставил?</p>
+
+<p>Это и есть правило обмена (swap rule), которое ещё называют pie rule. Оно не добавляет запретов и не меняет условие победы. Оно решает, кому принадлежит позиция после третьего хода, и одного этого выбора хватает, чтобы дебют перестал быть соревнованием по заучиванию.</p>
+
+<h2>Зачем чинить дебют на 15 линиях</h2>
+
+<p>На пятнадцати линиях 225 пересечений. При идеальной игре с пустой доски выигрывают чёрные, и этот результат установлен поиском ещё в 1993 году: Виктор Аллис доказал его в диссертации в Маастрихте. Любителям доказательство не нужно, чтобы это почувствовать. Камень на H8 стоит сразу на четырёх линиях, и белые своим камнем сначала должны ответить этим четырём линиям, а уже потом строить свою.</p>
+
+<p>Рэндзю решает задачу иначе: отбирает варианты у чёрных. Перебор, двойная четвёрка и двойная тройка запрещены, и об этом подробно в <a href="/ru-RU/blog/gomoku-vs-renju">сравнении гомоку и рэндзю</a>. Правило обмена подходит с другой стороны. Оно оставляет чёрным все фигуры, но заставляет расплачиваться за неудачный дебют игрой за более слабую сторону. О самих запретах, ход за ходом, в <a href="/ru-RU/blog/gomoku-freestyle-vs-standard-rules">сравнении свободных и стандартных правил</a>.</p>
+
+<h2>Как работает правило обмена</h2>
+
+<p>Порядок короткий. Первый камень чёрных на центральной точке, на пятнадцати линиях это H8. Второй камень белых куда угодно, третий камень чёрных тоже куда угодно. На доске три камня, два чёрных и один белый, и очередь белых на четвёртый ход.</p>
+
+<ol>
+<li>Белые просто играют четвёртый ход, и позиция остаётся их.</li>
+<li>Белые говорят «обмен», забирают два чёрных камня, а тот, кто начинал, играет четвёртый ход белыми.</li>
+</ol>
+
+<p>Логика здесь как с делением пирога: один режет, другой выбирает. Белые могут взять более удобную сторону, поэтому чёрным невыгодно выставлять три камня с перевесом в свою пользу: белые поменяются. Невыгодно и отдавать белым щедрую позицию: белые останутся и заберут её. Единственный выгодный для чёрных дебют это тот, где шансы почти равны. В этом и смысл слов «сбалансированный дебют»: речь не о том, что позиция доказанно ничейная, а о том, что составитель вынужден целиться в равенство, иначе выбор сделают против него.</p>
+
+<p>Обмен работает с любой расстановкой из трёх камней, на которую согласны оба. Именованные семейства, прямые и косвенные, перечислены в <a href="/ru-RU/blog/top-10-gomoku-openings">обзоре дебютов</a>. С правилом обмена их можно пробовать, не полагаясь на чужое мнение о том, какая сторона в них сильнее.</p>
+
+<p>У способа есть предел, и он виден, как только оба игрока знают теорию. Обмен после трёх камней выравнивает игру только тогда, когда начинающий может поставить позицию, близкую к равной. Если каждая трёхкаменная позиция оказывается выигрышем для одной из сторон, выбирающий просто берёт сильную сторону, и начинающий проигрывает уже в дебюте.</p>
+
+<h2>Swap2: третий вариант для второго игрока</h2>
+
+<p>В турнирах по свободному гомоку применяют Swap2, и он закрывает этот предел. Первые три хода те же: чёрные в центр, белые куда угодно, чёрные куда угодно. Дальше второй игрок выбирает из трёх вариантов.</p>
+
+<ol>
+<li>Продолжить белыми и сделать четвёртый ход.</li>
+<li>Поменяться: забрать чёрных и дать начинающему сыграть четвёртый ход белыми.</li>
+<li>Поставить ещё два камня, белый и чёрный, чтобы получилась позиция из пяти камней.</li>
+</ol>
+
+<p>Если выбран третий вариант, начинающий выбирает цвет, и партия продолжается ходом белых, шестым по счёту. Значит, в позиции Swap2 три чёрных камня и два белых, и ходит тот, кому достались белые.</p>
+
+<p>Зачем нужна лишняя ветка: при простом обмене второй игрок может только взять более выгодную сторону, и вся власть у выбирающего. В Swap2, если три камня сильно перекошены, второй игрок добавляет два своих камня и возвращает позицию к равновесию, а не просто забирает удобный цвет. Затем первый игрок ещё раз выбирает цвет, и это вторая проверка. Ни одна сторона не может передать известный выигрыш сопернику и оставить его себе.</p>
+
+<h2>Как выполнить обмен на этой доске</h2>
+
+<p>Кнопки обмена здесь нет, протокола дебюта в настройках нет, и код не записывает, кто менялся цветами. Это не пропущенная функция. Просто у доски вообще нет ячеек для игроков.</p>
+
+<p>Переключитесь на <strong>«с другом»</strong>, и строка цвета вместе со строкой сложности станет серой. Новая партия всегда начинается с чёрных, и кнопка цвета не переключает сторону. Но доска не знает, чей палец её касается: в игре вдвоём любое касание ставит камень за сторону, чья сейчас очередь. Поэтому обмен цветов делается обменом мест. Камни, отметка последнего хода и позиция остаются на месте. Тот, кто выбрал чёрных, садится и ставит следующий чёрный камень. Без перезапуска, без настроек, без потери позиции.</p>
+
+<p>Чтобы договорённость не рассыпалась, есть несколько правил:</p>
+
+<ul>
+<li>Настройте доску до первого камня. Выбор <strong>«с другом»</strong>, размера доски или правил очищает позицию. Сначала режим, потом размер, потом правила, и только затем H8.</li>
+<li>Не трогайте выставленные камни. В игре вдвоём <strong>«Отменить»</strong> убирает только последний камень и возвращает ход его владельцу, без подтверждения. До решения игрок с планшетом может молча стереть третий камень. Договоритесь не отменять ходы до четвёртого, а в Swap2 до шестого.</li>
+<li>В третьем варианте Swap2 один человек нажимает дважды. Четвёртый ход белый, пятый чёрный, доска чередует цвета сама, так что второй игрок ставит оба дополнительных камня, не трогая настройки.</li>
+<li>Считайте людей, а не цвета. Табло добавляет очки чёрным и белым отдельно и не обнуляется между партиями. В серии, где места меняются, «чёрные ведут 3:2» ничего не говорит о том, кто впереди. Имена записывайте на бумаге.</li>
+<li>Не обновляйте страницу посреди дебюта. Доска ничего не хранит в браузере, поэтому перезагрузка возвращает игру против компьютера на пятнадцати линиях со свободными правилами, а три камня исчезают.</li>
+</ul>
+
+<p>Перед тем как сесть, стоит знать ещё две вещи из кода. Компьютер никогда не меняется цветами: первый его камень всегда в центре, а на пятнадцати линиях ответ на центральный камень это одна из четырёх точек рядом, выбранная случайно из короткого списка. Выбора цвета и ветки Swap2 там нет, так что правило обмена нужно двум людям. И если включён <strong>рэндзю</strong>, доска проверяет только три запрещённые фигуры для чёрных: камень отскакивает, а ход остаётся за чёрными. Зоны дебюта рэндзю она не проверяет: второй камень белых внутри 3×3 от центра и третий камень чёрных внутри 5×5. Если хотите обмен по рэндзю, договоритесь об этих точках вслух.</p>
+
+<h2>Какой вариант играть</h2>
+
+<p>Если оба только учатся, хватит простого обмена на 15 линиях по свободным правилам. Три камня, одно решение, и дебют перестаёт быть экзаменом по памяти. Если один из вас разбирал дебюты, берите Swap2. Простой обмен слишком выгодно играет против начинающего, который знает теорию, а Swap2 передаёт выбор туда и обратно, пока позиция не станет по-настоящему близкой к равной.</p>
+
+<p>Девять и девятнадцать линий принимают тот же порядок, просто центр переезжает на E5 и J10. Сам обмен не меняется: поставить первый камень, ответить, поставить третий и дать сопернику выбрать.</p>
+
+<p>Разыгрывайте дебют, пока выбор не станет настоящим. Начните с H8, ответьте на точку рядом с центром, поставьте третий камень и дождитесь, пока второй игрок скажет слово, прежде чем касаться доски. <a href="/ru-RU/">Доска на главной странице</a>, пятнадцать линий уже выставлены.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Разыграйте дебют сами</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Откройте доску, переключитесь на «с другом», поставьте чёрный камень на H8 и дайте второму игроку выбрать.</p>
+            <a href="/ru-RU/#game" class="cta-btn">Играть в гомоку</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Гомоку Онлайн</p>
+          <p class="footer-tagline">Классическая игра «Пять в ряд» — бесплатно.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Быстрые ссылки</h4>
+          <ul>
+            <li><a href="/ru-RU/#game">Играть</a></li>
+            <li><a href="/ru-RU/#rules">Правила</a></li>
+            <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+            <li><a href="/ru-RU/#history">История</a></li>
+            <li><a href="/ru-RU/blog/">Блог</a></li>
+            <li><a href="/ru-RU/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>О сайте</h4>
+          <ul>
+            <li><a href="/ru-RU/about">О нас</a></li>
+            <li><a href="/privacy">Политика конфиденциальности</a></li>
+            <li><a href="/ru-RU/#game">Играть сейчас</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Гомоку Онлайн. Бесплатно — без регистрации.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Правила обмена в гомоку: сбалансированная партия за три камня",
+    "description": "Белые на четвёртом ходу либо продолжают свою партию, либо забирают два чёрных камня. Как правило обмена (pie rule) выравнивает дебют на 15 линиях, что добавляет Swap2 и как всё это устроить на доске без кнопки обмена.",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "author": {"@type": "Organization", "name": "Гомоку Онлайн"},
+    "publisher": {"@type": "Organization", "name": "Гомоку Онлайн", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ru-RU/blog/gomoku-swap-rule-balanced-opening"}
+  }
+  </script>
+</body>
+</html>

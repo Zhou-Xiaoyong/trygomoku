@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋交换规则：三颗子摆出平衡开局 | 五子棋博客</title>
+  <meta name="description" content="白棋第四手可以留下，也可以接过黑棋的两颗子。五子棋交换规则（换色规则）怎样平衡十五路开局，Swap2 多给了什么，以及这块没有换子键的棋盘怎么照做。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-swap-rule-balanced-opening">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:title" content="五子棋交换规则：留下，还是接过黑棋">
+  <meta property="og:description" content="三颗子，一个问题：白棋留下还是换色。切派规则与 Swap2，在没有换色键的棋盘上怎么执行。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-swap-rule-balanced-opening">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五子棋交换规则：白棋第四手的选择">
+  <meta name="twitter:description" content="十五路为什么需要开局规则、Swap2 比直接交换多了什么，以及屏幕上那套口头约定。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">规则与变体</span>
+          <h1 itemprop="headline">五子棋交换规则：三颗子摆出平衡开局</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-16">2026-12-16</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>黑棋落 H8，白棋应在 G8，黑棋第三颗下 I7。盘上三颗子，只留下一句话要问：白棋接着执白下第四手，还是接过那两颗黑棋，把白棋让给刚刚摆出这个局面的人？</p>
+
+<p>这句话就是交换规则（swap rule），也叫切派规则。它不加禁手，也不改胜负条件，只改第三手之后局面归谁。就这一下，开局从背定式变成了做选择。</p>
+
+<h2>十五路的开局为什么需要修补</h2>
+
+<p>十五路有 225 个交叉点。空盘双方都走对，黑棋必胜；这个结论 1993 年就被搜索定死了，Victor Allis 在马斯特里赫特的博士论文里给出了证明。业余棋手不用看证明也感受得到：天元 H8 一颗子同时压在四条线上，白棋每一颗子都得先应付这四条线，才轮得到做自己的。</p>
+
+<p>连珠的修法是从黑棋手里拿掉选项：长连、四四、三三一律不收，<a href="/zh-CN/blog/gomoku-vs-renju">连珠与五子棋的区别</a>里讲了这套规则的来龙去脉。交换规则从另一头下手：黑棋什么形状都能做，但第一手要是摆出一个不占便宜的开局，就得自己拿白棋把它下完。两套规则逐手的差别，<a href="/zh-CN/blog/gomoku-freestyle-vs-standard-rules">自由规则与标准规则</a>那篇讲的是禁手本身。</p>
+
+<h2>交换规则怎么走</h2>
+
+<p>流程很短。黑棋第一颗落天元，十五路就是 H8。白棋第二颗随便下，黑棋第三颗也随便下。盘上三颗子，两黑一白，轮到白棋走第四手。</p>
+
+<ol>
+<li>白棋直接下第四手，局面归白棋，继续下。</li>
+<li>白棋说「换」，接过两颗黑子，原来执黑的人改执白下第四手。</li>
+</ol>
+
+<p>道理就是切派：一个人切，另一个人选。白棋能挑对自己有利的那一边，所以黑棋摆出一个偏黑的三子局面没好处，白棋会换过去；摆出一个偏白的厚局也没好处，白棋会留下来收下。黑棋唯一能占到便宜的三子开局，是两边几乎五五开的那个。所谓「平衡开局」就是这个意思：不是说局面真被证明成均势，而是设计局面的人为了不被换走，只能奔着均势去摆。</p>
+
+<p>只要双方愿意，任何三子局面都能拿来交换。有名有姓的直指、斜指两族列在<a href="/zh-CN/blog/top-10-gomoku-openings">开局指南</a>里；有了交换规则，用它们不用先听信谁对「这局面偏哪边」的判断。</p>
+
+<p>可这个办法有个上限，双方都懂理论就会碰到。三子交换要成立，前提是黑棋能摆出一个接近五五开的三子局面；如果每一个三子局面都被算成某一方的必胜，那选择方每次都拿走赢的那一边，摆开局的人怎么摆都输在开局。</p>
+
+<h2>Swap2：给后手多一个选项</h2>
+
+<p>无禁手五子棋比赛用的是 Swap2，它补的就是这个上限。前三手不变：黑天元、白任意、黑任意。之后后手从三条路里挑一条。</p>
+
+<ol>
+<li>继续执白，下第四手。</li>
+<li>换色：接过黑棋，让原来执黑的人执白下第四手。</li>
+<li>再摆两颗子，一白一黑，凑成一个五子局面。</li>
+</ol>
+
+<p>如果后手选第三条，就由先手来挑颜色，然后轮到白棋下第六手。所以 Swap2 的五子局面是三黑两白，谁最后拿白棋，谁就走下一手。</p>
+
+<p>多这一条为什么重要：只有直接交换时，后手只能挑占优的一边，选择权太重；有了 Swap2，三子局面偏得厉害，后手可以补两颗子把它拉回均势，而不是只能拿走占便宜的颜色。然后先手再挑一次颜色，等于上了第二道锁。哪一方都没法把一个已知的必胜局面塞给对方再自己拿走。</p>
+
+<h2>在这块盘上怎么执行交换</h2>
+
+<p>这里没有换子键，设置里没有开局协议，代码里也不记录谁换了色。这不是缺功能，而是这块盘压根没有「玩家」这个对象。</p>
+
+<p>切到<strong>双人对战</strong>，选颜色的那一行和难度那一行会变灰。每局重新开始都是黑先，颜色键按了也不换边。但棋盘不知道现在是谁的手指在点它：双人模式下，任何一次点击都会替当前该走的一方落子。所以换色就是换座位。盘上的子、最后一手的标记、整个局面原地不动，选了黑棋的人坐下来接着下黑子就行。不用重开，不用改设置，局面一点不丢。</p>
+
+<p>要让这套口头约定不出岔子，有几条规矩：</p>
+
+<ul>
+<li>三颗子落下之前先把设置定完。点<strong>双人对战</strong>、改棋盘大小、改规则，每一个都会清盘。顺序是模式、盘面、规则，都定好了再落 H8。</li>
+<li>摆局的三颗子锁死。双人模式下<strong>悔棋</strong>只退最后一颗，还把回合交还给这颗子的主人，没有二次确认。决定还没做，拿着平板的人完全可以把第三颗悄悄删掉。约好第四手之前不许悔棋，打 Swap2 就约到第六手之前。</li>
+<li>Swap2 的第三条只需要一个人点两下。第四手是白、第五手是黑，棋盘自己交替，后手连点两下就把两颗补子摆完，不用动任何设置。</li>
+<li>记人不记色。记分板黑棋一分、白棋一分分开加，两局之间不清零。换座位的系列赛里，「黑 3 比 2 领先」说明不了谁领先，名字记在纸上。</li>
+<li>开局阶段别刷新。这块盘不在本地存任何东西，一刷新就回到十五路自由式打电脑，三颗子全没。</li>
+</ul>
+
+<p>坐下来之前还有两个代码里的细节值得知道。电脑不会换色：它第一颗永远下天元，十五路上对天元的应手是从一个很短的列表里随机取的四点之一，没有选色，也没有 Swap2 分支，所以交换规则得两个人玩。另外，开着<strong>连珠</strong>时，棋盘只查黑棋的三种禁手，越界的那一手会被弹回、仍然轮黑走；连珠的开局落点区它不管，白棋第二手要在天元 3×3 以内、黑棋第三手要在 5×5 以内，都得靠双方口头说好。</p>
+
+<h2>玩哪一版</h2>
+
+<p>两个人都还在学棋，十五路自由式直接交换就够用。三颗子，一个决定，开局从此不考记性。要是其中一个人研究过定式，就上 Swap2：直接交换对懂理论的开局方太吃亏，Swap2 把选择权来回递，直到局面真的接近五五开。</p>
+
+<p>九路和十九路照搬同一套流程，天元换成 E5 和 J10 而已，交换的动作一个字都不用改：落第一颗，应一颗，落第三颗，让对面的人选。</p>
+
+<p>把这三颗子摆到选择真的成立为止。H8 起手，白棋贴一格应，黑棋落第三颗，然后等对方开口说出那个字，再动平板。<a href="/zh-CN/">棋盘在首页</a>，默认就是十五路。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">把开局摆出来</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">打开棋盘，切到双人对战，黑棋先落 H8，让对面的人做决定。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五子棋交换规则：三颗子摆出平衡开局",
+    "description": "白棋第四手可以留下，也可以接过黑棋的两颗子。五子棋交换规则（换色规则）怎样平衡十五路开局，Swap2 多给了什么，以及这块没有换子键的棋盘怎么照做。",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-swap-rule-balanced-opening"}
+  }
+  </script>
+</body>
+</html>
