@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gomoku Standard Board Size: Why 15×15 Wins Out | Gomoku Blog</title>
+  <meta name="description" content="Why gomoku standardized on a 15×15 board: 225 intersections, 572 five-cell lines, how 9×9 and 19×19 compare, and what changes when you switch sizes here.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:title" content="Why 15×15 Is the Gomoku Standard">
+  <meta property="og:description" content="572 five-cell lines on 15×15 against 140 on 9×9 and 1,020 on 19×19. What the standard board size decides, and how to pick between the three.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gomoku Board Size: 15×15 Against 9×9 and 19×19">
+  <meta name="twitter:description" content="225 points and 572 ways to make five. Why gomoku settled on 15 lines, and what the computer does differently on the other two.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Skip to content</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../" class="nav-logo" aria-label="Gomoku Online Home">&#9678;&#9675; Gomoku</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../#game">Play</a></li>
+        <li><a href="../#rules">Rules</a></li>
+        <li><a href="../#strategy">Strategy</a></li>
+        <li><a href="../#history">History</a></li>
+        <li><a href="./" class="active" aria-current="page">Blog</a></li>
+        <li><a href="../#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Rules &amp; Variants</span>
+          <h1 itemprop="headline">Gomoku Standard Board Size: Why 15×15 Wins Out</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-18">2026-12-18</time>
+            <span class="blog-read-time">8 min read</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Count every five-cell line on a 15&times;15 gomoku grid and you get 572. The 9&times;9 board has 140. The 19&times;19 Go board in the closet has 1,020. Board size is not packaging: it sets how many ways five stones can connect, how long a threat takes to mature, and whether a game ends on move 22 or move 65.</p>
+
+<p>Fifteen lines each way, 225 intersections, became the standard because it is the smallest board where attack and defense both still work. Shrink to 9 and one missed block settles the game. Grow to 19 and the same fight takes twenty more moves to reach the same tension.</p>
+
+<h2>What 15&times;15 actually counts</h2>
+
+<p>A 15&times;15 board is fifteen vertical and fifteen horizontal lines. They cross at 225 points, and stones go on the crossings, never inside the squares. Columns run A to O, rows 1 to 15, so the center point is H8. A full set holds 113 black stones and 112 white ones, one for every point, though most games finish inside 45 moves.</p>
+
+<p>Nine star points are printed on lines 4, 8 and 12: D4, D8, D12, H4, H8, H12, L4, L8, L12. They are reference marks only and carry no rule of their own. The middle one is tengen. On the 19&times;19 board the outer stars also sit on the 4th line from each edge (lines 4, 10 and 16), while on 9&times;9 they move in to the 3rd line. If the physical board is new to you, <a href="gomoku-board-setup-and-basic-rules">the board setup guide</a> lays out the stones, the grid and the first move.</p>
+
+<h2>Why 15: the line count</h2>
+
+<p>An n-by-n board contains 4&times;(n - 4)&times;(n - 2) five-cell windows. Fifteen gives 4&times;11&times;13 = 572: 165 across, 165 down, 121 on each diagonal. Nine gives 140, nineteen gives 1,020, and a 13&times;13 travel set gives 396.</p>
+
+<p>Where a stone sits matters as much as the total. The center point belongs to 20 of these windows on any board size: five horizontal, five vertical, five on each diagonal. An edge midpoint belongs to 8. A corner belongs to 3. That 20 never changes when you move from 9 lines to 19. What changes is how much of the board sits far enough from an edge to support more than one line at a time.</p>
+
+<table class="compare-table">
+<tr class="tr-dark"><th>Board</th><th>Points</th><th>Five-cell windows</th><th>Center</th><th>Typical game</th></tr>
+<tr class="tr-light"><td>9&times;9</td><td>81</td><td>140</td><td>E5</td><td>20-24 moves</td></tr>
+<tr class="tr-dark"><td>15&times;15</td><td>225</td><td>572</td><td>H8</td><td>40-45 moves</td></tr>
+<tr class="tr-light"><td>19&times;19</td><td>361</td><td>1,020</td><td>J10</td><td>60-70 moves</td></tr>
+</table>
+
+<p>Look at the two jumps. Going from 9 lines to 15 adds 144 intersections and multiplies the five-cell windows by 4.1. Going from 15 to 19 adds 136 intersections, 60 percent more board, and only raises the window count by 78 percent while stretching a normal game from 40 to 45 moves out to 60 or 70. Extra space on 19 lines is mostly empty space: it lengthens the race without adding many new ways to finish it.</p>
+
+<p>The edge explains the rest. On a 9&times;9 board every point sits at most four lines from an edge, so lines die early and defense is cheap. On 15 the center is seven lines from any edge. On 19 it is nine, which is why a player who loses the first fight can start a second one in a corner and still have room.</p>
+
+<p>Freestyle gomoku on 15&times;15 was solved as a first-player win in 1993, when Victor Allis proved it in his thesis at Maastricht. That is the result renju was built to answer, with three forbidden shapes for black and a short opening protocol, covered in <a href="gomoku-vs-renju">gomoku versus renju</a>. Every tournament listed on this site's tournament pages, the US freestyle championship, the renju titles in Singapore, Hong Kong (China), China, Japan and Russia, the RIF world championship and the student events, specifies a 15&times;15 board. Fifteen is the size the rulebooks were written around, and <a href="what-is-gomoku-and-how-do-you-win">the shape ladder from two to open three to open four</a> was put together with those 572 windows in mind.</p>
+
+<h2>What changes when you switch sizes here</h2>
+
+<p>The size selector offers 9&times;9, 15&times;15 and 19&times;19. Some phone apps use 11&times;11 and travel sets often use 13&times;13, but neither is a tournament standard and neither is offered here. Every load starts on 15&times;15, and a few behaviors around size are specific to this board:</p>
+
+<ul>
+<li><strong>Changing size wipes the position.</strong> Picking a different size starts a fresh game at once, with no confirmation. Tapping the size that is already active does nothing at all, so a stray tap on 15&times;15 mid-game costs nothing.</li>
+<li><strong>Reloading resets to 15&times;15.</strong> There is no account and no local storage here. Refresh the page and you are back to 15&times;15, freestyle, vs Computer, medium.</li>
+<li><strong>Tournament pages are locked.</strong> On the tournament pages the size and rule buttons are disabled: 15&times;15 renju only, with no way to switch to 9 or 19.</li>
+<li><strong>The center moves with the size.</strong> E5 on 9&times;9, H8 on 15&times;15, J10 on 19&times;19. When the computer opens, it always takes the exact center of the selected board.</li>
+<li><strong>The computer stays center-focused longer on 19&times;19.</strong> Candidate moves get a bonus for being near the center that fades as the board fills. It reaches its floor after about 15 stones on 9&times;9, about 40 on 15&times;15 and about 65 on 19&times;19, close to how long those games last anyway.</li>
+<li><strong>The 12-second clock stays fixed, the board does not.</strong> Each evaluation re-scans every point, 361 on 19&times;19 against 225 on 15&times;15. The master level's 12-second cap therefore reaches a shallower search on the big board, and its moves come from less lookahead than the same setting on 15.</li>
+</ul>
+
+<h2>Which size to play</h2>
+
+<p>9&times;9 is a teaching board. With 140 windows a game lasts 20 to 24 moves, every point is close to an edge, and an open three has to be answered right now. Use it for a five-minute game, for a child learning to spot threats, or for drilling the habit of checking both open ends of a three before playing anywhere else.</p>
+
+<p>15&times;15 is the one to leave on. Openings, renju forbidden-move practice and every rulebook example assume it. The three extra lines on each side of the center compared with 9 are what let a lost position be turned around in the middle.</p>
+
+<p>19&times;19 suits two kinds of player: a Go player who keeps wanting more room, and anyone who wants a long game. It has the most empty space per stone, so a quiet first fifteen moves is normal. Switching to renju works here, but no federation plays renju on 19&times;19, so treat it as a practice mode rather than a format.</p>
+
+<p>Leave the selector on 15&times;15 and play one game against the computer on medium. Count how many of your stones land within two lines of an edge before move 30. More than a third means the 9&times;9 board will teach you more than 19 right now, because you are still learning what an edge does to a line. Four or fewer means you can use the room on 19&times;19, as long as you accept a game that runs twice as long. <a href="../">The board on the home page</a> opens at 15&times;15, the size the rulebooks use.</p>
+
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Start on the Standard Board</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">The selector opens at 15×15, freestyle, vs Computer. Put a stone on H8 and see how many of the 572 lines you can use.</p>
+            <a href="../#game" class="cta-btn">Play Gomoku Now</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Gomoku Online</p>
+          <p class="footer-tagline">The classic game of Five in a Row, free to play.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../#game">Play Game</a></li>
+            <li><a href="../#rules">Rules</a></li>
+            <li><a href="./">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+        <p>&copy; 2026 Gomoku Online. Free to play &mdash; no sign-up required.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gomoku Standard Board Size: Why 15×15 Wins Out",
+    "description": "Why gomoku standardized on a 15×15 board: 225 intersections, 572 five-cell lines, how 9×9 and 19×19 compare, and what changes when you switch sizes here.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": {"@type": "Organization", "name": "Gomoku Online"},
+    "publisher": {"@type": "Organization", "name": "Gomoku Online", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/blog/gomoku-standard-board-size-15x15"}
+  }
+  </script>
+</body>
+</html>

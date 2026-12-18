@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋标准棋盘尺寸：为什么是 15×15 | 五子棋博客</title>
+  <meta name="description" content="15×15 有 225 个交叉点、572 条五格直线，9×9 是 140 条，19×19 是 1020 条。标准为什么停在 15 路，三个尺寸怎么选，换尺寸时棋盘会怎样。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:title" content="五子棋标准盘为什么是 15×15">
+  <meta property="og:description" content="572 条连五直线对 140 条和 1020 条。标准尺寸决定了什么，三个尺寸又该怎么选。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五子棋盘面尺寸：15×15、9×9 与 19×19">
+  <meta name="twitter:description" content="225 个点、572 条连五直线。五子棋为什么定在 15 路，换到另外两档时电脑又有什么不同。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">规则与变体</span>
+          <h1 itemprop="headline">五子棋标准棋盘尺寸：为什么是 15×15</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-18">2026-12-18</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>把 15×15 五子棋棋盘上所有能连成五连的五格直线数一遍，一共 572 条。9×9 是 140 条，家里那副 19×19 围棋盘是 1020 条。棋盘尺寸从来不只是外观问题：它决定五颗子有多少种连法、一个威胁要几手才能成形，也决定一局棋是在第 22 手结束还是拖到第 65 手。</p>
+
+<p>横竖各 15 条线、225 个交叉点之所以成为标准，原因很实在：这是攻守都还成立的最小棋盘。再缩到 9 路，漏挡一个活三就交代了；放大到 19 路，同样的对抗要多花二十来手才能走到同样的紧张程度。</p>
+
+<h2>15×15 到底数的是什么</h2>
+
+<p>15×15 指横竖各 15 条线，交叉出 225 个点。棋子下在线与线的交叉点上，不是格子里。横坐标 A 到 O，纵坐标 1 到 15，正中心是 H8。一副完整棋子是 113 颗黑子加 112 颗白子，一个点正好一颗，实战里一局很少超过 45 手。</p>
+
+<p>盘上有九个星位，在第 4、8、12 条线上：D4、D8、D12、H4、H8、H12、L4、L8、L12。星位只是参照标记，本身不带任何规则，正中间那个叫天元。19×19 的外圈星位同样落在离边第 4 条线（第 4、10、16 条线），9×9 则退到第 3 条线。刚接触实物棋盘的话，<a href="/zh-CN/blog/gomoku-board-setup-and-basic-rules">棋盘与基本规则那篇</a>把棋子、网格和第一手讲得更细。</p>
+
+<h2>572 条连五线是怎么来的</h2>
+
+<p>n×n 的棋盘一共有 4×(n - 4)×(n - 2) 条五格直线。15 路算下来是 4×11×13 = 572 条：横向 165、纵向 165、两条对角各 121。9 路 140 条，19 路 1020 条，13 路旅行围棋盘是 396 条。</p>
+
+<p>点位和总数一样重要。任何一个尺寸下，天元都同时属于 20 条五格直线：横 5 条、竖 5 条、两条斜线各 5 条。边线中点属于 8 条，角点只属于 3 条。天元的这个 20 不会因为你把棋盘从 9 路换成 19 路而变化，真正变化的是离边够远、能同时撑起多条线的区域有多大。</p>
+
+<table class="compare-table">
+<tr class="tr-dark"><th>盘面</th><th>交叉点</th><th>五格直线</th><th>天元</th><th>常见手数</th></tr>
+<tr class="tr-light"><td>9×9</td><td>81</td><td>140</td><td>E5</td><td>20-24 手</td></tr>
+<tr class="tr-dark"><td>15×15</td><td>225</td><td>572</td><td>H8</td><td>40-45 手</td></tr>
+<tr class="tr-light"><td>19×19</td><td>361</td><td>1020</td><td>J10</td><td>60-70 手</td></tr>
+</table>
+
+<p>看两段增幅就明白了。9 路到 15 路，多了 144 个交叉点，五格直线翻了 4.1 倍。15 路到 19 路，多了 136 个点（棋盘大 60%），五格直线只多 78%，一局棋却从 40 到 45 手拉长到 60 到 70 手。19 路多出来的空间大半是空地，它让同样的追逐跑得更久，并没有多出多少新的取胜方式。</p>
+
+<p>边线的距离把剩下的也说完了。9 路上每个点到最近一条边最多 4 条线，线很容易被边堵死，防守便宜；15 路天元离边 7 条线；19 路是 9 条线，所以开局打输的一方还能到角上另起一条线，空间够用。</p>
+
+<p>15 路自由式五子棋在 1993 年被 Victor Allis 的论文证明先手必胜，连珠的三三、四四、长连禁手和开局规则就是冲着这个结论设计的，细节见 <a href="/zh-CN/blog/gomoku-vs-renju">五子棋与连珠的区别</a>。本站赛事页列出的每一项比赛，美国自由规则锦标赛、新加坡与中国香港、中国、日本、俄罗斯的连珠头衔赛、RIF 世界锦标赛和青少年与大学生赛事，棋盘一栏写的都是 15×15。规则书是围着这个尺寸写的，<a href="/zh-CN/blog/what-is-gomoku-and-how-do-you-win">从二到活三再到活四的形状阶梯</a>同样是按这 572 条线排出来的。</p>
+
+<h2>这块盘的三个尺寸，切换时会发生什么</h2>
+
+<p>本站可选 9×9、15×15、19×19 三档。有些手机 App 用 11 路，旅行棋具常用 13 路，两者都不是比赛标准，这里也没有提供。每次打开默认 15×15，和尺寸相关的几个行为只在这块盘上成立：</p>
+
+<ul>
+<li><strong>换尺寸会直接清盘。</strong>点另一个尺寸立刻开新局，没有确认框；点当前已经选中的尺寸则什么都不发生，所以下到一半误碰一下 15×15 不会丢局面。</li>
+<li><strong>刷新回到 15×15。</strong>没有账号也没有本地存储，刷新页面就变回 15×15、自由式、人机对战、中等。</li>
+<li><strong>赛事页把尺寸锁死。</strong>赛事页上尺寸和规则两排按钮是禁用的，只能下 15 路连珠，切不到 9 路和 19 路。</li>
+<li><strong>天元跟着尺寸走。</strong>9 路是 E5，15 路是 H8，19 路是 J10。电脑先手时永远落在当前棋盘的正中心。</li>
+<li><strong>棋盘越大，电脑越久才离开中心。</strong>候选点有一个随棋盘填充而衰减的中心加分，9 路大约 15 颗子后衰减到底，15 路约 40 颗，19 路约 65 颗，差不多正好是各自一局棋的长度。</li>
+<li><strong>12 秒预算不变，棋盘变了。</strong>每次评估都要把整张盘扫一遍，19 路 361 个点对 15 路 225 个点，同样 12 秒上限在大盘上搜到的层数更浅，大师档的棋也就不如 15 路看得远。</li>
+</ul>
+
+<h2>三个尺寸分别适合谁</h2>
+
+<p>9 路是教学盘。140 条线，一局 20 到 24 手，每个点都离边很近，活三必须马上应。适合五分钟一局、给孩子练找威胁，或者专门练「落子前先数清活三两头空不空」这个习惯。</p>
+
+<p>15 路是默认选项。开局定式、连珠禁手练习、规则书里的例子都以它为准。比起 9 路，天元每侧多出的三条线，才让落后的局面有地方翻回来。</p>
+
+<p>19 路适合两种人：下惯围棋、总觉得地方不够的，以及想下一局长的。它每颗子摊到的空地最多，前十五手安安静静很正常。这里开着连珠也能下，但没有哪个协会在 19 路下连珠，当成练习模式就好，别当正式赛制。</p>
+
+<p>把选择器留在 15×15，先和中等难度电脑下一局。数一数第 30 手之前，你有多少颗子落在离边两条线以内。超过三分之一，说明现在换 9 路比换 19 路更能帮你，因为你还在体会边线会把一条线怎样堵死；四颗以内，19 路的空间你就用得上，前提是愿意下一局两倍长的棋。<a href="/zh-CN/">首页的棋盘</a>默认就是 15×15，规则书用的那个尺寸。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">从标准盘开始下</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">选择器默认 15×15、自由式、人机对战。把第一颗子落在 H8，看看这 572 条线你能用上几条。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五子棋标准棋盘尺寸：为什么是 15×15",
+    "description": "15×15 有 225 个交叉点、572 条五格直线，9×9 是 140 条，19×19 是 1020 条。标准为什么停在 15 路，三个尺寸怎么选，换尺寸时棋盘会怎样。",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-standard-board-size-15x15"}
+  }
+  </script>
+</body>
+</html>

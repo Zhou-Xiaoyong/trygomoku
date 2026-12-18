@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五目並べの標準盤はなぜ15×15なのか | 五目並べブログ</title>
+  <meta name="description" content="15×15は交点225、五連ライン572本。9×9は140本、19×19は1020本です。標準が15路に落ち着いた理由、三つのサイズの選び方、切り替えたときの挙動をまとめます。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:title" content="五目並べの標準盤が15×15である理由">
+  <meta property="og:description" content="572本の五連ライン、9×9の140本、19×19の1020本。標準サイズが決めているものと、三つの盤の選び方。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五目並べの盤サイズ：15×15と9×9と19×19">
+  <meta name="twitter:description" content="225点、五連の作り方は572通り。なぜ15路が標準なのか、ほかの二つでAIの挙動はどう変わるのか。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">コンテンツへスキップ</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ja-JP/" class="nav-logo" aria-label="五目並べオンライン ホーム">&#9678;&#9675; 五目並べオンライン</a>
+      <button class="nav-toggle" id="navToggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ja-JP/#game">遊ぶ</a></li>
+        <li><a href="/ja-JP/#rules">ルール</a></li>
+        <li><a href="/ja-JP/#strategy">戦略</a></li>
+        <li><a href="/ja-JP/#history">歴史</a></li>
+        <li><a href="/ja-JP/blog/" class="active" aria-current="page">ブログ</a></li>
+        <li><a href="/ja-JP/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP" selected>日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">ルールとバリエーション</span>
+          <h1 itemprop="headline">五目並べの標準盤サイズ：15×15が選ばれる理由</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-18">2026-12-18</time>
+            <span class="blog-read-time">8 分で読了</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>15×15の五目並べ盤で、五つ並べられる5マスの直線を全部数えると572本あります。9×9盤は140本、押し入れの囲碁盤19×19は1020本です。盤の大きさは見た目の問題ではありません。五石がつながる道がいくつあるか、脅威が育つのに何手かかるか、そして一局が22手で終わるか65手まで続くかを決めています。</p>
+
+<p>縦横15本ずつ、交点225。この15×15が標準になったのは、攻めも守りもまだ成立するいちばん小さい盤だからです。9路まで縮めれば活三を一つ見落としただけで終わり、19路まで広げれば同じ攻防に届くまでにさらに二十手ほどかかります。</p>
+
+<h2>15×15が数えているもの</h2>
+
+<p>15×15は縦15本、横15本の線を指します。線は225か所で交わり、石はマスではなく交点に置きます。横はAからO、縦は1から15で、中心はH8です。石は黒113個・白112個で1セット、225点ぴったり分ありますが、一局が45手を超えることはほとんどありません。</p>
+
+<p>盤面には星が九つ、4本目・8本目・12本目の線に打ってあります。D4、D8、D12、H4、H8、H12、L4、L8、L12の九点で、単なる目印でありルールには関係しません。中央の星を天元と呼びます。19×19の外側の星も端から4本目の線（4・10・16本目）にあり、9×9では3本目の線に移ります。盤そのものから確認したい場合は<a href="/ja-JP/blog/gomoku-board-setup-and-basic-rules">盤の準備と基本ルール</a>に、石とマス目、最初の一手までまとめてあります。</p>
+
+<h2>572本という数字の根拠</h2>
+
+<p>n路盤に含まれる五目ラインの数は4×(n - 4)×(n - 2)本です。15路なら4×11×13で572本、内訳は横165、縦165、斜めがそれぞれ121本。9路は140本、19路は1020本、13路の旅行用囲碁盤は396本です。</p>
+
+<p>総数より、点がいくつのラインに属するかが効いてきます。どのサイズでも天元は20本のラインに属します。横5、縦5、斜め2方向に5本ずつです。辺の中点は8本、角は3本だけです。天元の20本は9路でも19路でも変わりません。変わるのは、端から十分離れていて複数のラインを同時に支えられる領域の広さです。</p>
+
+<table class="compare-table">
+<tr class="tr-dark"><th>盤</th><th>交点</th><th>五連ライン</th><th>中心</th><th>一局の目安</th></tr>
+<tr class="tr-light"><td>9×9</td><td>81</td><td>140</td><td>E5</td><td>20〜24手</td></tr>
+<tr class="tr-dark"><td>15×15</td><td>225</td><td>572</td><td>H8</td><td>40〜45手</td></tr>
+<tr class="tr-light"><td>19×19</td><td>361</td><td>1020</td><td>J10</td><td>60〜70手</td></tr>
+</table>
+
+<p>二つの伸び幅を比べてください。9路から15路では交点が144増え、ラインは4.1倍になります。15路から19路では交点が136増えて盤は60パーセント広くなりますが、ラインは78パーセント増にとどまり、一局の長さは40〜45手から60〜70手へ伸びます。19路で増える面積の大半は空地で、同じ競争を長くするだけで、決まり方の種類はそれほど増えません。</p>
+
+<p>残りは端の距離が説明します。9路ではどの点もいちばん近い端まで4本以内です。線が端で切れやすく、守りは安く済みます。15路の天元は端まで7本、19路では9本あり、序盤を落とした側が隅でもう一本立ち上げる余地が残ります。</p>
+
+<p>15路のフリースタイル五目並べは、1993年にVictor Allisがマーストリヒトの論文で先手必勝を証明しました。連珠の禁手（三三・四四・長連）と開局規定は、この結論への答えとして整えられたものです。詳しくは<a href="/ja-JP/blog/gomoku-vs-renju">五目並べと連珠の違い</a>で扱っています。このサイトの大会ページに並ぶ大会、アメリカのフリースタイル選手権、シンガポール・中国香港・中国・日本・ロシアの連珠タイトル戦、RIF世界選手権、学生大会は、いずれも盤面が15×15です。ルールブックも<a href="/ja-JP/blog/what-is-gomoku-and-how-do-you-win">二から活三、活四と続く形の階段</a>も、この572本を前提にまとめられています。</p>
+
+<h2>この盤でサイズを変えると起きること</h2>
+
+<p>選べるのは9×9、15×15、19×19の三段階です。11路を使うアプリもありますし、旅行用の囲碁盤は13路が普通ですが、どちらも大会標準ではなく、ここでは選べません。読み込みのたびに15×15から始まります。サイズについて知っておきたい挙動は次のとおりです。</p>
+
+<ul>
+<li><strong>サイズを変えると盤が消えます。</strong>別のサイズを押した瞬間に新しい対局が始まり、確認は出ません。いま選ばれているサイズを押しても何も起きないので、対局中の誤タップで15×15を押しても盤面は失われません。</li>
+<li><strong>再読み込みで15×15に戻ります。</strong>アカウントもローカル保存もありません。ページを更新すると15×15、フリースタイル、vs AI、普通に戻ります。</li>
+<li><strong>大会ページでは固定です。</strong>大会ページではサイズとルールのボタンが無効になり、15路の連珠しか選べません。</li>
+<li><strong>中心はサイズごとに動きます。</strong>9路はE5、15路はH8、19路はJ10です。AIが先に打つときは、選んだ盤のちょうど中央に置きます。</li>
+<li><strong>盤が大きいほどAIは中心に長くこだわります。</strong>候補点には盤が埋まるほど弱まる中心ボーナスがあり、底まで落ちるのは9路で約15石、15路で約40石、19路で約65石です。それぞれ一局の長さとほぼ一致します。</li>
+<li><strong>12秒の制限はそのまま、盤だけ広がります。</strong>評価のたびに全交点を走査するため、19路の361点は15路の225点より重く、同じ12秒でマスターが読める手数は浅くなります。</li>
+</ul>
+
+<h2>どのサイズで打つか</h2>
+
+<p>9路は練習盤です。ライン140本、一局20〜24手、どの点も端が近く、活三はすぐ受けなければなりません。5分で終わる対局、脅威を見つける練習、活三の両端を数える癖をつける用途に向いています。</p>
+
+<p>15路はそのままにしておく盤です。定石、連珠の禁手練習、ルールブックの例はすべてこのサイズが前提です。9路より中心の左右に3本ずつ余裕があるからこそ、不利な局面を中央で戻せます。</p>
+
+<p>19路は二種類の人に向きます。囲碁をやっていて手狭さを感じる人と、長い一局を打ちたい人です。石あたりの空地がいちばん広いので、最初の十五手が静かなのは普通のことです。ここで連珠に切り替えることはできますが、19路で連珠を指す連盟はないので、練習用と考えてください。</p>
+
+<p>切り替えは15×15のままにして、普通のAIと一局打ってみてください。30手までに、自分の石が端から2本以内に何個あるか数えます。三分の一を超えるなら、いまは19路より9路の方が学べることが多いはずです。端が線をどう殺すかをまだ確かめている段階だからです。四つ以下なら19路の広さを使ってかまいません。ただし一局が二倍長くなることは受け入れてください。<a href="/ja-JP/">ホームの盤</a>は15×15で開きます。ルールブックと同じサイズです。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">標準の盤で打ち始める</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">選択は15×15、フリースタイル、vs AIのまま。H8に最初の石を置いて、572本のうち何本を使えるか見てください。</p>
+            <a href="/ja-JP/#game" class="cta-btn">五目並べを今すぐ遊ぶ</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五目並べオンライン</p>
+          <p class="footer-tagline">クラシックな「五目並べ」— 無料で遊べます。</p>
+        </div>
+        <div class="footer-links">
+          <h4>クイックリンク</h4>
+          <ul>
+            <li><a href="/ja-JP/#game">遊ぶ</a></li>
+            <li><a href="/ja-JP/#rules">ルール</a></li>
+            <li><a href="/ja-JP/#strategy">戦略</a></li>
+            <li><a href="/ja-JP/#history">歴史</a></li>
+            <li><a href="/ja-JP/blog/">ブログ</a></li>
+            <li><a href="/ja-JP/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="/ja-JP/about">私たちについて</a></li>
+            <li><a href="/privacy">プライバシーポリシー</a></li>
+            <li><a href="/ja-JP/#game">今すぐ遊ぶ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五目並べオンライン。無料で遊べる — 登録不要。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "五目並べの標準盤サイズ：15×15が選ばれる理由",
+    "description": "15×15は交点225、五連ライン572本。9×9は140本、19×19は1020本です。標準が15路に落ち着いた理由、三つのサイズの選び方、切り替えたときの挙動をまとめます。",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": {"@type": "Organization", "name": "五目並べオンライン"},
+    "publisher": {"@type": "Organization", "name": "五目並べオンライン", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ja-JP/blog/gomoku-standard-board-size-15x15"}
+  }
+  </script>
+</body>
+</html>

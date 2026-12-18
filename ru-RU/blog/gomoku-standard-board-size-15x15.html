@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стандартный размер доски в гомоку: почему 15×15 | Блог Гомоку</title>
+  <meta name="description" content="На доске 15×15 225 пересечений и 572 отрезка из пяти клеток, на 9×9 их 140, на 19×19 1020. Почему стандарт остановился на 15 линиях, как выбрать размер и что меняется при переключении.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:title" content="Почему стандартная доска гомоку 15×15">
+  <meta property="og:description" content="572 отрезка из пяти клеток против 140 и 1020. Что решает стандартный размер доски и как выбрать между тремя.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ru-RU/blog/gomoku-standard-board-size-15x15">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Размер доски в гомоку: 15×15, 9×9 и 19×19">
+  <meta name="twitter:description" content="225 пересечений и 572 способа составить пять в ряд. Почему стандартом стали 15 линий и чем на других досках занят компьютер.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">Перейти к содержанию</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ru-RU/" class="nav-logo" aria-label="Гомоку Онлайн — главная">&#9678;&#9675; Гомоку Онлайн</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить навигационное меню" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ru-RU/#game">Играть</a></li>
+        <li><a href="/ru-RU/#rules">Правила</a></li>
+        <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+        <li><a href="/ru-RU/#history">История</a></li>
+        <li><a href="/ru-RU/blog/" class="active" aria-current="page">Блог</a></li>
+        <li><a href="/ru-RU/#faq">FAQ</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU" selected>Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">Правила и варианты</span>
+          <h1 itemprop="headline">Почему стандартная доска гомоку именно 15×15</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-18">2026-12-18</time>
+            <span class="blog-read-time">8 мин чтения</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>Если выписать все отрезки из пяти клеток на доске 15×15, их набирается 572. На доске 9×9 их 140, на доске 19×19 от го, которая стоит дома, 1020. Размер доски определяет не только вид: от него зависит, сколькими способами могут соединиться пять камней, сколько ходов нужно угрозе, чтобы вырасти, и закончится партия на 22-м ходу или на 65-м.</p>
+
+<p>Пятнадцать линий по горизонтали и столько же по вертикали, 225 пересечений. Этот размер стал стандартом потому, что это наименьшая доска, где ещё работают и атака, и защита. Сократите её до 9 линий, и одна пропущенная открытая тройка решит партию. Расширьте до 19, и та же борьба растянется ещё на два десятка ходов.</p>
+
+<h2>Что означает 15×15</h2>
+
+<p>Доска 15×15 это пятнадцать вертикальных и пятнадцать горизонтальных линий. Они пересекаются в 225 точках, и камни ставятся на пересечения, а не в клетки. Горизонталь обозначают буквами от A до O, вертикаль числами от 1 до 15, центр приходится на H8. В полном комплекте 113 чёрных камней и 112 белых, по одному на каждое пересечение, хотя партия редко доходит до 45 камней.</p>
+
+<p>На доске нанесены девять звёздных пунктов на 4-й, 8-й и 12-й линиях: D4, D8, D12, H4, H8, H12, L4, L8, L12. Это только ориентиры, никаких правил с ними не связано. Центральный звёздный пункт называется тэнгэн. На доске 19×19 внешние звёзды тоже стоят на 4-й линии от края (4-я, 10-я и 16-я), а на 9×9 они сдвигаются на 3-ю. Если доска в руках впервые, <a href="/ru-RU/blog/gomoku-board-setup-and-basic-rules">обзор доски и базовых правил</a> разбирает комплект, сетку и первый ход подробнее.</p>
+
+<h2>Откуда берётся число 572</h2>
+
+<p>На доске из n линий в каждую сторону помещается 4×(n - 4)×(n - 2) отрезков из пяти клеток. Для 15 линий это 4×11×13 = 572: 165 по горизонтали, 165 по вертикали и по 121 на каждой диагонали. Для 9 линий выходит 140, для 19 линий 1020, для дорожной доски 13×13 получается 396.</p>
+
+<p>Важнее не сумма, а то, каким числом отрезков владеет отдельная точка. Центр на любой доске входит в 20 отрезков: пять по горизонтали, пять по вертикали и по пять на двух диагоналях. Середина края входит в 8, угол всего в 3. Эти 20 у центра не меняются при переходе с 9 линий на 19. Меняется площадь, которая отстоит от края достаточно далеко, чтобы держать несколько линий сразу.</p>
+
+<table class="compare-table">
+<tr class="tr-dark"><th>Доска</th><th>Пересечения</th><th>Отрезки из 5</th><th>Центр</th><th>Партия</th></tr>
+<tr class="tr-light"><td>9×9</td><td>81</td><td>140</td><td>E5</td><td>20-24 хода</td></tr>
+<tr class="tr-dark"><td>15×15</td><td>225</td><td>572</td><td>H8</td><td>40-45 ходов</td></tr>
+<tr class="tr-light"><td>19×19</td><td>361</td><td>1020</td><td>J10</td><td>60-70 ходов</td></tr>
+</table>
+
+<p>Сравните два шага. Переход с 9 линий на 15 добавляет 144 пересечения и увеличивает число отрезков в 4,1 раза. Переход с 15 на 19 добавляет 136 пересечений, то есть 60 процентов площади, а отрезков становится больше лишь на 78 процентов, зато партия вырастает с 40-45 ходов до 60-70. Лишнее место на 19 в основном пустует: оно удлиняет ту же гонку, а не добавляет новых способов её закончить.</p>
+
+<p>Остальное объясняет край. На доске 9×9 любая точка находится не дальше четырёх линий от края, поэтому линии обрываются рано и защищаться дёшево. На 15 линиях центр отстоит от края на семь линий, на 19 на девять. Поэтому проигравший первый бой может начать второй в углу, и место для него останется.</p>
+
+<p>Свободное гомоку на 15×15 решено как выигрыш первого игрока в 1993 году: Виктор Аллис доказал это в диссертации в Маастрихте. Именно на этот результат отвечает рэндзю, с тремя запрещёнными фигурами для чёрных и коротким дебютным протоколом, о них в статье <a href="/ru-RU/blog/gomoku-vs-renju">«Гомоку и рэндзю»</a>. Все турниры, перечисленные на страницах турниров этого сайта, от американского чемпионата по свободному стилю до титулов рэндзю в Сингапуре, Гонконге (Китай), Китае, Японии и России, мирового первенства RIF и студенческих турниров, играются на доске 15×15. Под этот размер написаны и правила, и <a href="/ru-RU/blog/what-is-gomoku-and-how-do-you-win">лестница фигур от двойки до открытой тройки и открытой четвёрки</a>.</p>
+
+<h2>Что меняется при выборе размера здесь</h2>
+
+<p>На этой доске три размера: 9×9, 15×15 и 19×19. В некоторых приложениях встречается 11×11, а дорожные наборы часто бывают 13×13, но ни тот, ни другой размер не является турнирным стандартом, и здесь их нет. При каждом открытии страницы включается 15×15. С размером связаны несколько особенностей именно этой площадки:</p>
+
+<ul>
+<li><strong>Смена размера очищает позицию.</strong> Нажатие на другой размер сразу начинает новую партию, без подтверждения. Нажатие на уже выбранный размер не делает ничего, поэтому случайное касание 15×15 посреди партии ничего не стоит.</li>
+<li><strong>Перезагрузка возвращает 15×15.</strong> Аккаунта и локального хранилища нет. Обновите страницу, и снова будут 15×15, свободный стиль, против ИИ, средний уровень.</li>
+<li><strong>На турнирных страницах размер заперт.</strong> Кнопки размера и правил там отключены: только 15 линий и рэндзю.</li>
+<li><strong>Центр зависит от размера.</strong> E5 на 9×9, H8 на 15×15, J10 на 19×19. Если компьютер ходит первым, он всегда ставит камень точно в центр выбранной доски.</li>
+<li><strong>На большой доске компьютер дольше держится за центр.</strong> У кандидатов есть бонус за близость к центру, который тает по мере заполнения доски. Он опускается до минимума примерно после 15 камней на 9×9, после 40 на 15×15 и после 65 на 19×19, то есть почти к концу партии.</li>
+<li><strong>Лимит в 12 секунд прежний, а доска больше.</strong> Каждая оценка заново обходит все пересечения: 361 на 19×19 против 225 на 15×15. Поэтому на большой доске мастер за те же 12 секунд просчитывает меньше ходов вперёд, чем на 15 линиях.</li>
+</ul>
+
+<h2>Какой размер выбрать</h2>
+
+<p>9×9 это учебная доска. 140 отрезков, партия идёт 20-24 хода, любая точка близко к краю, и открытую тройку надо закрывать немедленно. Она годится для пятиминутной партии, для ребёнка, который учится замечать угрозы, и для привычки пересчитывать оба конца тройки перед своим ходом.</p>
+
+<p>15×15 это доска по умолчанию. К ней привязаны дебюты, тренировка запрещённых фигур рэндзю и все примеры из правил. По сравнению с 9 линиями у центра здесь по три лишние линии с каждой стороны, и именно это позволяет отыграть проигранную позицию в середине.</p>
+
+<p>19×19 подходит двоим: тому, кто пришёл из го и которому всё время мало места, и тому, кто хочет длинную партию. На камень здесь приходится больше всего пустого пространства, поэтому спокойные первые пятнадцать ходов нормальны. Включить на 19 линиях рэндзю можно, но ни одна федерация на такой доске в рэндзю не играет, так что считайте это тренировочным режимом.</p>
+
+<p>Оставьте переключатель на 15×15 и сыграйте одну партию против компьютера на среднем уровне. Посчитайте, сколько ваших камней до 30-го хода стоит не дальше двух линий от края. Если больше трети, сейчас доска 9×9 научит вас большему, чем 19: вы ещё разбираетесь, как край обрезает линию. Если четыре или меньше, пространство 19×19 вам пригодится, при условии что вы готовы к партии вдвое длиннее. <a href="/ru-RU/">Доска на главной</a> открывается на 15×15, том самом размере из правил.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">Начать на стандартной доске</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">Доска открывается на 15×15, свободный стиль, против ИИ. Поставьте камень на H8 и проверьте, сколько из 572 линий вы умеете использовать.</p>
+            <a href="/ru-RU/#game" class="cta-btn">Играть в гомоку</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; Гомоку Онлайн</p>
+          <p class="footer-tagline">Классическая игра «Пять в ряд» — бесплатно.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Быстрые ссылки</h4>
+          <ul>
+            <li><a href="/ru-RU/#game">Играть</a></li>
+            <li><a href="/ru-RU/#rules">Правила</a></li>
+            <li><a href="/ru-RU/#strategy">Стратегия</a></li>
+            <li><a href="/ru-RU/#history">История</a></li>
+            <li><a href="/ru-RU/blog/">Блог</a></li>
+            <li><a href="/ru-RU/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>О сайте</h4>
+          <ul>
+            <li><a href="/ru-RU/about">О нас</a></li>
+            <li><a href="/privacy">Политика конфиденциальности</a></li>
+            <li><a href="/ru-RU/#game">Играть сейчас</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Гомоку Онлайн. Бесплатно — без регистрации.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Почему стандартная доска гомоку именно 15×15",
+    "description": "На доске 15×15 225 пересечений и 572 отрезка из пяти клеток, на 9×9 их 140, на 19×19 1020. Почему стандарт остановился на 15 линиях, как выбрать размер и что меняется при переключении.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": {"@type": "Organization", "name": "Гомоку Онлайн"},
+    "publisher": {"@type": "Organization", "name": "Гомоку Онлайн", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ru-RU/blog/gomoku-standard-board-size-15x15"}
+  }
+  </script>
+</body>
+</html>
