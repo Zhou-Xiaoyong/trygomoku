@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/christmas-gomoku-three-minute-rules">
+  <link rel="prefetch" href="/zh-CN/blog/christmas-gomoku-three-minute-rules">
+  <link rel="prefetch" href="/ja-JP/blog/christmas-gomoku-three-minute-rules">
+  <link rel="prefetch" href="/ru-RU/blog/christmas-gomoku-three-minute-rules">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>크리스마스 밤 3분, 오목 규칙을 어떻게 알려줄까 | 오목 블로그</title>
+  <meta name="description" content="한 문장, 세 개의 선, 9줄 판. 3분 동안 무엇을 말할지, 왜 같은 색 돌 다섯 개를 늘어놓아 보여줄 수 없는지, 첫 판이 이미 어긋났을 때의 대처까지.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-three-minute-rules">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/christmas-gomoku-three-minute-rules">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/christmas-gomoku-three-minute-rules">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/christmas-gomoku-three-minute-rules">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/christmas-gomoku-three-minute-rules">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/christmas-gomoku-three-minute-rules">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/christmas-gomoku-three-minute-rules">
+  <meta property="og:title" content="크리스마스 밤, 3분으로 오목 규칙 전하기">
+  <meta property="og:description" content="다섯 개를 이으면 승리, 방향은 가리지 않고, 흑부터. 렌주도 시계도 접어 두고 나머지는 판에 맡깁니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/christmas-gomoku-three-minute-rules">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="크리스마스 밤은 3분뿐, 오목 규칙 알려주기">
+  <meta name="twitter:description" content="한 문장과 반드시 막아야 하는 모양, 그리고 다섯 개를 보여줄 수 없는 9줄 판 이야기.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">가족과 생활</span>
+          <h1 itemprop="headline">크리스마스 밤 3분: 오목 규칙을 어떻게 알려줄까?</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-20">2026-12-20</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>크리스마스 밤, 누군가 태블릿을 건네고 한 번도 둬 본 적 없는 손님이 규칙을 묻습니다. 대답은 한 문장입니다. 다섯 개를 곧은 줄로 이으면 이기고, 가로든 세로든 대각선이든 상관없으며, 흑부터 둡니다. 렌주 얘기도, 시계 얘기도, 역사 얘기도 필요 없습니다. 말하고 나서 태블릿을 돌려주고 돌을 놓게 하세요.</p>
+
+<p>이 3분은 생각하는 곳에 쓰이지 않습니다. 설정을 맞추는 시간도 아니고, 다섯 개를 늘어놓아 이기는 모양을 보여주는 시간도 아닙니다. 이 판은 시범을 세우게 두지 않기 때문입니다. 한 번 누를 때마다 지금 차례인 색의 돌이 놓인 뒤 차례가 넘어가므로, 두 번째 놓는 돌은 반드시 백입니다. 3분이 실제로 건네는 것은 세 가지입니다. 한 문장짜리 규칙, 반드시 막아야 하는 모양 하나, 그리고 첫 판에 꼭 나오는 세 가지 질문의 답입니다.</p>
+
+<h2>같은 색 돌 다섯 개를 늘어놓아 보여줄 수는 없습니다</h2>
+
+<p>해 보면 흑, 백, 흑이 됩니다. 판은 누를 때마다 색을 바꾸고, 무르기는 돌을 하나만 빼면서 차례를 그 돌을 놓은 사람에게 돌려주므로, 빈 판에 한 색을 다섯 개 쌓을 방법이 없습니다. 놓아 보는 모드도 없습니다. 쓸 수 있는 시범은 화면 위를 손가락으로 짚는 것뿐입니다.</p>
+
+<p>가운데 행을 짚습니다. 9줄 판의 한 행에는 점이 아홉 개 있고, 그 행에 만들어지는 다섯 칸짜리 연속은 모두 한가운데 점을 지납니다. 그래서 중심점에서 시작해 가운데 행, 가운데 열, 대각선 하나를 차례로 짚으면 네 방향이 10초에 끝납니다. 짚으면서 그 문장을 한 번 말하세요. 다섯 개를 곧은 줄로 이으면 이기고, 방향은 가리지 않으며, 대각선도 들어갑니다.</p>
+
+<p>그다음부터는 판이 맡습니다. 다섯 번째 돌이 놓이는 순간 판이 멈춥니다. 더 눌러도 아무 일이 없고 무르기도 듣지 않습니다. 다섯 돌을 따라 선이 그어지고, 마지막 돌에는 빨간 점이 남고, 0.3초쯤 뒤에 흑 승리 또는 백 승리 화면이 뜨며 버튼은 하나만 남습니다. 누가 이겼는지, 어느 줄이 이어졌는지는 가르칠 필요가 없습니다. 화면이 말해 줍니다.</p>
+
+<h2>세 문장, 판이 물을 때 말합니다</h2>
+
+<p>처음에 규칙을 한 번에 읽어 주지 마세요. 첫 돌 전에 남는 것은 한 문장뿐이고, 나머지 두 문장은 그것이 사실이 되는 순간에 말할 때 더 잘 들어옵니다.</p>
+
+<ul>
+<li><strong>첫 돌 전: “다섯 개를 곧은 줄로 이으면 이기고, 방향은 어디든 되고, 흑부터.”</strong> 규칙은 이게 전부입니다. 세 번째 수에 반드시 나오는 “대각선도 돼요?”에 대한 답도 들어 있습니다.</li>
+<li><strong>양쪽 끝이 빈 활삼이 처음 생겼을 때: “이건 지금 막아야 해요.”</strong> 그리고 직접 한쪽을 막으면서 이유를 소리 내어 말합니다. 한쪽을 막으면 자랄 곳이 한 군데뿐이고, 양쪽이 비어 있으면 다음 한 수로 막을 수 없는 활사가 됩니다. 처음에 설명하지 마세요. 세 번째 수에서는 관념이지만 아홉 번째 수에서는 눈앞의 돌입니다.</li>
+<li><strong>첫 사가 나타났을 때: “한쪽만 비었으면 막고, 양쪽이 다 비었으면 이미 끝난 거예요.”</strong> 활삼은 활사가 되고, 활사에는 이기는 점이 두 개라서 하나만 막을 수 있습니다. 이 두 문장이 이 놀이의 뼈대 전부입니다. 한 번 본 초보자는 다음 판에서 스스로 찾아냅니다.</li>
+</ul>
+
+<p>가르치는 한 판에서는 렌주를 끄세요. 흑의 삼삼, 사사, 장련은 여기서 그 자리에서 거절됩니다. 돌이 손가락 밑으로 되돌아가고 경고가 2.5초쯤 떠 있으며 흑이 다시 둡니다. 아는 두 사람 사이에서는 공정한 규칙이지만, 오목이 어떤 모양인지 배우는 중인 사람에게는 혼란만 줍니다. 렌주는 한 판 남은 밤에 설명할 것이 아닙니다.</p>
+
+<h2>180초, 순서대로</h2>
+
+<ol>
+<li><strong>0:00.</strong> 앉기 전에 두 번 누릅니다. 친구 대결, 그리고 9&times;9. 판은 15줄, 컴퓨터 대전, 중간 난이도로 열리고 설정을 바꾸면 돌이 지워지므로 첫 수 전에 끝내야 합니다.</li>
+<li><strong>0:10.</strong> 중심점에서 가운데 행, 가운데 열, 대각선 하나를 짚습니다. 10초, 돌은 놓지 않습니다.</li>
+<li><strong>0:40.</strong> 첫 돌을 놓게 합니다. 친구 대결에서는 먼저 누른 사람이 흑이고, 판 위 상태 표시가 이미 차례인 색을 보여 주므로 심판은 필요 없습니다.</li>
+<li><strong>1:20.</strong> 양쪽 끝이 빈 활삼이 처음 생기면 두 번째 문장을 말하고 직접 한쪽을 막습니다. 내 활삼이어도 막으면서 왜인지 보여 줍니다.</li>
+<li><strong>2:10.</strong> 첫 사가 나오면 세 번째 문장을 말합니다. 양쪽이 빈 활사라면 승부는 정해진 것이니 끝까지 두게 합니다.</li>
+<li><strong>2:50.</strong> 화면이 뜨고 판이 멈춥니다. 그 버튼을 누르면 9줄과 친구 대결은 그대로인 채 새 판이 됩니다. 누르고 두 번째 판은 말없이 시작합니다.</li>
+</ol>
+
+<p>몇 초가 남는데, 이건 일부러 남긴 것입니다. 꼭 시계가 있느냐고 묻습니다. 없습니다. 이런 식탁의 시간 제한은 모두 말로 정한 규칙이고, <a href="/ko-KR/blog/christmas-gomoku-handicap-and-clock">25일 전에 정할 숫자</a>에 판 크기, 한 수의 초, 바깥줄에 놓을 죽은 돌 개수가 정리되어 있습니다.</p>
+
+<h2>눌렀는데 돌이 안 놓일 때</h2>
+
+<p>처음 하는 사람의 다섯 번 누르기에는 반드시 한 번은 헛손질이 섞입니다. 원인은 셋이고 모두 기계적인 것입니다.</p>
+
+<p><strong>칸 가운데를 누른 경우.</strong> 판은 교차점에서 반 칸 안쪽, 정확히는 0.516칸까지 받습니다. 칸의 중심은 네 모서리 점에서 모두 0.707칸 떨어져 있어 범위 밖이고, 판 면적의 약 17.5%는 반응하지 않습니다. 눌러도 아무 일이 없고 이유도 나오지 않습니다.</p>
+
+<p><strong>손가락이 움직인 경우.</strong> 누른 뒤 떼기까지 8픽셀을 넘게 움직이면 누르기가 아니라 스크롤로 처리됩니다. 돌이 놓이지 않고 안내도 없습니다. 아이가 태블릿을 잡을 때 흔한 원인입니다.</p>
+
+<p><strong>떼는 것이 늦은 경우.</strong> 터치 화면에서는 손가락이 유리를 떠나는 지점에 돌이 놓입니다. 처음 닿은 곳이 아닙니다. 마우스처럼 손가락 아래에 미리 보기가 뜨지도 않습니다. 엄지가 떼면서 한 칸 옆으로 밀리면 돌도 한 칸 옆에 놓입니다.</p>
+
+<p>네 번째 원인은 어른이 더 자주 걸립니다. 이미 돌이 있는 점을 눌러도 아무 일이 없고, 친구 대결에서는 어떤 누르기든 차례인 쪽의 합법적인 수가 되므로, 옆에서 손가락으로 가리키던 구경꾼이 상대 대신 돌을 놓아 버릴 수 있습니다. 가리킬 때는 화면에서 한 뼘 떨어져서 하라고 알려 주세요.</p>
+
+<p>과녁 크기는 가르치는 판으로 9줄을 고르는 이유이기도 합니다. 화면 너비 360픽셀일 때 교차점 하나의 유효 범위 지름은 9줄에서 약 41픽셀, 15줄에서 약 23픽셀, 19줄에서 약 18픽셀입니다. 손가락 끝은 23픽셀보다 넓습니다. 9줄은 아이들 판이 아니라, 초보자가 겨냥해서 놓을 수 있는 유일한 크기입니다.</p>
+
+<h2>첫 수 전에 정할 표</h2>
+
+<table class="compare-table">
+<thead>
+<tr class="tr-dark"><th>배우는 사람</th><th>판</th><th>한 수 초</th><th>접바둑</th><th>이것만 가르칩니다</th></tr>
+</thead>
+<tbody>
+<tr class="tr-light"><td>여섯 살, 처음</td><td>9&times;9</td><td>30</td><td>아이가 먼저 눌러 흑, 어른은 백</td><td>활삼 막기</td></tr>
+<tr class="tr-dark"><td>어른 둘, 한 명은 처음</td><td>9&times;9</td><td>20</td><td>없음</td><td>세 선을 짚고 바로 두기</td></tr>
+<tr class="tr-light"><td>예전에 두던 조부모</td><td>9&times;9</td><td>20</td><td>없음</td><td>이긴 줄은 판이 스스로 긋습니다</td></tr>
+<tr class="tr-dark"><td>체스를 두는 손님</td><td>15&times;15</td><td>20</td><td>없음</td><td>한쪽 빈 사는 체크입니다</td></tr>
+<tr class="tr-light"><td>두 판 마친 둘</td><td>15&times;15</td><td>30</td><td>없음, 또는 바깥줄에 죽은 돌 하나</td><td>새로 가르칠 것 없음. 그냥 두게 합니다</td></tr>
+</tbody>
+</table>
+
+<p>접바둑 칸은 누가 앉아 있는지의 결과로 읽으세요. 먼저 누른 아이가 흑이 되는 것은 친구 대결에서 색 줄이 잠겨 있고 매 판 흑부터 시작하기 때문입니다. 선수의 이점은 설정이 아니라 태블릿을 건네는 순서로 양보합니다. 어른끼리라면 바깥줄의 죽은 돌 하나가 모서리 한 점을 내주는 것이고, 외워야 할 규칙은 늘지 않습니다.</p>
+
+<p>표에 없는 것. 덤, 패스 버튼, 접바둑 스위치. 여기에는 셋 다 없습니다. 더 양보하고 싶은 강한 쪽은 9줄로 옮기세요. 한 수의 무게가 커지고 초보자의 실수는 마흔 수가 아니라 스무 수쯤에 드러납니다. 열 살 이하라면 <a href="/ko-KR/blog/gomoku-rules-for-kids-explained">아이들을 위해 쓴 규칙</a>을 화면에서 그대로 읽는 편이 낫고, 시끄러운 방에서도 말을 바꿔 설명하는 것보다 잘 버팁니다.</p>
+
+<h2>판이 해 주는 일, 그리고 먼저 정할 두 버튼</h2>
+
+<p>가르치지 않아도 되는 일이 셋 있습니다. 판 위 상태 표시는 차례인 색을 이름으로 알려 주고 같은 색 점이 붙습니다. 마지막 돌에는 빨간 점이 남아서 방금 어디에 놨는지에 화면이 답을 줍니다. 전적판은 색별로 승리를 세고 판 사이에 지워지지 않으므로 4대 2는 색의 수이지 사람의 수가 아닙니다. 승부가 중요하면 종이에 이름을 적으세요.</p>
+
+<p>첫 돌 전에 한마디 붙일 가치가 있는 버튼은 힌트와 무르기입니다. 힌트는 차례인 쪽에게 가장 점수가 높은 빈 점에 표시를 3초 동안 깜박이며, 친구 대결에서도 눌립니다. 조언이 아니라 정답입니다. 아무도 누르지 않기로 하거나, 첫 활삼에서 한 번만 일부러 눌러 막는다는 것이 어디인지 보여 주고 나서 아무도 누르지 않기로 하세요.</p>
+
+<p>무르기는 모드에 따라 다릅니다. 컴퓨터 대전에서는 내 수와 상대의 응수, 두 개를 함께 되돌립니다. 친구 대결에서는 돌을 하나만 빼고 차례를 그 돌을 놓은 사람에게 돌려줍니다. 확인 창이 없으므로 태블릿을 쥔 사람이 상대의 직전 수를 지울 수 있습니다. 정할 것은 하나입니다. 내가 놓은 돌만 무르기, 아니면 오늘 밤은 무르지 않기.</p>
+
+<p>한 화면 앞에 세 명 이상이 기다린다면 건네는 일 자체에 다른 절차가 필요합니다. <a href="/ko-KR/blog/christmas-gomoku-day-rotation">크리스마스 식탁의 순번 돌리기</a>에 다음에 누가 앉는지, 연승한 사람이 무엇을 내놓는지 적어 두었습니다. 버튼 순서 자체, 모드 다음 판 다음 규칙은 <a href="/ko-KR/blog/thanksgiving-gomoku-three-minute-setup">다른 3분</a>의 이야기이고, 이 글은 판이 이미 맞는 상태에서 시작합니다.</p>
+
+<h2>이미 늦었을 때</h2>
+
+<p>네 가지 상황에 네 가지 답이 있습니다.</p>
+
+<ul>
+<li><strong>설명하는 사이에 판이 끝났다.</strong> 판이 멈춰 있습니다. 누르기와 무르기가 모두 듣지 않고 화면의 버튼은 하나뿐입니다. 그걸 누르세요. 9줄과 친구 대결은 그대로이고 돌만 지워지며, 이긴 판은 색별 전적에 남습니다.</li>
+<li><strong>힌트를 누르고 그 점에 놓았다.</strong> 그대로 인정하세요. 한 판에 정답 하나이고, 따지는 쪽이 그 수보다 비쌉니다. 다음 판 전에 힌트 규칙을 정하세요.</li>
+<li><strong>세 판을 뒀는데도 삼이 안 보인다.</strong> 설명을 멈추세요. 태블릿을 먼저 건네 흑으로 놓게 하고, 다음 판을 수업으로 삼으세요. 네 번째 설명은 9줄에서 한 판 더 두는 것보다 남는 게 없습니다.</li>
+<li><strong>밤 열한 시, 남은 사람 둘.</strong> 가르치지 마세요. 두 번 누르기, 친구 대결과 9&times;9, 한 판, 한 수 20초를 한 번 말하기. 저녁 내내 보기만 하고 한 판도 안 둔 사람에게 태블릿을 건네세요.</li>
+</ul>
+
+<p>새로 고침은 무르기가 아닙니다. 15줄, 자유형, 컴퓨터 대전 중간 난이도로 돌아가고 전적도 0이 됩니다. 이 페이지는 아무것도 저장하지 않기 때문입니다. 탭을 닫아도 국면은 사라집니다. 25일이 지났더라도 같은 3분은 26일에도, 판을 열 수 있는 어느 저녁에도 쓸 수 있습니다.</p>
+
+<h2>3분이 남기는 것</h2>
+
+<p><a href="/ko-KR/#game">판을 열고</a> 친구 대결, 9&times;9, 그리고 한 번도 둬 본 적 없는 사람에게 건네세요. 문장 하나만 말합니다. 다섯 개를 곧은 줄로 이으면 이기고, 방향은 어디든 되고, 흑부터. 나머지는 판이 합니다. 차례인 색을 알려 주고, 마지막 돌에 표시를 남기고, 다섯 돌에 선을 긋고, 누군가 버튼을 누를 때까지 멈춰 있습니다.</p>
+
+<p>당신이 가져가야 하는 것은 아무도 대신 눌러 줄 수 없는 그 한 문장입니다. 양쪽 끝이 빈 삼은 바로 막아야 합니다. 그것이 사실이 되는 순간에 한 번 말하면, 두 번째 판은 당신 없이 시작됩니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">판을 열어 건네기만 하면 됩니다</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">친구 대결, 9×9, 한 문장. 그다음 첫 돌을 놓게 하세요. 설치할 것은 없습니다.</p>
+            <a href="/ko-KR/#game" class="cta-btn">지금 오목 두기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "크리스마스 밤 3분: 오목 규칙을 어떻게 알려줄까?",
+    "description": "한 문장, 세 개의 선, 9줄 판. 3분 동안 무엇을 말할지, 왜 같은 색 돌 다섯 개를 늘어놓아 보여줄 수 없는지, 첫 판이 이미 어긋났을 때의 대처까지.",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/christmas-gomoku-three-minute-rules"}
+  }
+  </script>
+</body>
+</html>

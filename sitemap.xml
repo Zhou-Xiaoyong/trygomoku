@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -62,13 +62,19 @@
   </url>
   <url>
     <loc>https://trygomoku.com/blog/christmas-gomoku-day-rotation</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://trygomoku.com/blog/christmas-gomoku-handicap-and-clock</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trygomoku.com/blog/christmas-gomoku-three-minute-rules</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -188,7 +194,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/blog/gomoku-rules-for-kids-explained</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -428,7 +434,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/blog/thanksgiving-gomoku-three-minute-setup</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -482,7 +488,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ja-JP/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -518,13 +524,19 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ja-JP/blog/christmas-gomoku-day-rotation</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://trygomoku.com/ja-JP/blog/christmas-gomoku-handicap-and-clock</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trygomoku.com/ja-JP/blog/christmas-gomoku-three-minute-rules</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -638,7 +650,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ja-JP/blog/gomoku-rules-for-kids-explained</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -866,7 +878,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ja-JP/blog/thanksgiving-gomoku-three-minute-setup</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -932,7 +944,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ko-KR/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -968,13 +980,19 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ko-KR/blog/christmas-gomoku-day-rotation</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://trygomoku.com/ko-KR/blog/christmas-gomoku-handicap-and-clock</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trygomoku.com/ko-KR/blog/christmas-gomoku-three-minute-rules</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1088,7 +1106,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ko-KR/blog/gomoku-rules-for-kids-explained</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1316,7 +1334,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ko-KR/blog/thanksgiving-gomoku-three-minute-setup</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1382,7 +1400,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ru-RU/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1418,13 +1436,19 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ru-RU/blog/christmas-gomoku-day-rotation</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://trygomoku.com/ru-RU/blog/christmas-gomoku-handicap-and-clock</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trygomoku.com/ru-RU/blog/christmas-gomoku-three-minute-rules</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1538,7 +1562,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ru-RU/blog/gomoku-rules-for-kids-explained</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1766,7 +1790,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/ru-RU/blog/thanksgiving-gomoku-three-minute-setup</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1886,7 +1910,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/zh-CN/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1922,13 +1946,19 @@
   </url>
   <url>
     <loc>https://trygomoku.com/zh-CN/blog/christmas-gomoku-day-rotation</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://trygomoku.com/zh-CN/blog/christmas-gomoku-handicap-and-clock</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trygomoku.com/zh-CN/blog/christmas-gomoku-three-minute-rules</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2042,7 +2072,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/zh-CN/blog/gomoku-rules-for-kids-explained</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2270,7 +2300,7 @@
   </url>
   <url>
     <loc>https://trygomoku.com/zh-CN/blog/thanksgiving-gomoku-three-minute-setup</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
