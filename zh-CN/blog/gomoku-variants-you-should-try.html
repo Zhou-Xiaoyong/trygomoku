@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-variants-you-should-try">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-variants-you-should-try">
+  <link rel="prefetch" href="/ko-KR/blog/gomoku-variants-you-should-try">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-variants-you-should-try">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>值得一试的五子棋变体：每种只改一条规则 | 五子棋博客</title>
+  <meta name="description" content="自由式、连珠、交换规则、Pente、Connect6：五种值得拿出一个晚上的五子棋变体，各自改掉哪条规则，以及本站这块盘能直接跑哪几种。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/zh-CN/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-variants-you-should-try">
+  <meta property="og:title" content="值得一试的五子棋变体，以及每种改了哪条规则">
+  <meta property="og:description" content="自由式、连珠、交换、Pente、Connect6，每种只动一行规则；前三种在这块盘上就能试。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/zh-CN/blog/gomoku-variants-you-should-try">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五种值得拿出一个晚上的五子棋变体">
+  <meta name="twitter:description" content="先从 9×9 自由式开始，再切连珠、换座位玩交换，Pente 留到实体围棋盘上。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">跳到主要内容</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/zh-CN/" class="nav-logo" aria-label="五子棋在线首页">&#9678;&#9675; 五子棋在线</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换导航菜单" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/zh-CN/#game">玩棋</a></li>
+        <li><a href="/zh-CN/#rules">规则</a></li>
+        <li><a href="/zh-CN/#strategy">策略</a></li>
+        <li><a href="/zh-CN/#history">历史</a></li>
+        <li><a href="/zh-CN/blog/" class="active" aria-current="page">博客</a></li>
+        <li><a href="/zh-CN/#faq">问答</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN" selected>简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">规则与变体</span>
+          <h1 itemprop="headline">值得一试的五子棋变体，以及每一种到底改了什么</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-21">2026-12-21</time>
+            <span class="blog-read-time">8 分钟阅读</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>横竖斜连成五子，一手一颗。自由式五子棋的规则短到在饭桌上就能讲完，所以几乎所有值得一试的五子棋变体，都是在这条规则上拿掉一句、或者加上一句。盘还是那张盘，子还是那副子，改一处，整盘棋的走法就变了。</p>
+
+<p>下面五种值得单独拿出一个晚上来打，按上手门槛从低到高排。每种只讲它改掉的那一条，以及<a href="/zh-CN/#game">本站这块棋盘</a>能不能直接跑：自由式和连珠一个开关就能切，交换规则不用按任何按钮。</p>
+
+<h2>每种变体只动一条规则</h2>
+
+<ul>
+<li><strong>自由式</strong>：不改。三档棋盘里任意一档，五子及以上连成一线即胜，黑白不限。</li>
+<li><strong>连珠</strong>：从黑棋能做的形状里删掉三种：长连、四四、三三。</li>
+<li><strong>交换</strong>：删掉固定配色。白棋可以接手黑棋落下的那一子。</li>
+<li><strong>Pente</strong>：删掉「棋子落盘就不动」。夹住对方恰好两子即提走，提满五对也算赢。</li>
+<li><strong>Connect6</strong>：删掉「一手一子」。除黑棋第一手外，双方每回合各下两子。</li>
+</ul>
+
+<p>棋盘尺寸不算变体。九路、十五路、十九路改的是威胁成型的速度，以及劣势一方还剩多少翻盘空间，胜负条件一个字都没变。下面只谈规则。</p>
+
+<h2>先从 9×9 自由式开始</h2>
+
+<p>碰任何变体之前，先在 9×9 上打两盘自由式。它只有 81 个交叉点、140 条五格线（15×15 是 572 条），正中心是 E5，一局通常 20 到 24 手结束。每个点到最近的边最多隔 4 条线，漏挡一个活三，当场就要付代价。</p>
+
+<p>这么打买的是盘数。十盘 9 路教会的形状阶梯（二、活三、四），比三盘 15 路更快，因为每个错都在一分钟内被惩罚。代价是 9 路不适合拿来练连珠：接触来得太早，黑棋不想做三三也会撞上三三。</p>
+
+<p>这块盘的尺寸按钮有两个值得先知道的脾气：点另一个尺寸，立刻清盘开新局，没有确认框；点当前已经选中的尺寸则什么都不会发生，所以 9 路下到一半误碰 15×15，局面不会丢。刷新页面会丢，并且回到 15×15、自由式、人机、中等。</p>
+
+<h2>15×15 连珠：同一盘棋，黑棋被删掉三种形状</h2>
+
+<p>规则切到连珠，棋盘在按下的同一下清空。下到一半的自由式局没有「转会」的办法，第一颗子落下之前就要定。连珠里黑棋必须正好五子才算赢，白棋五子及以上都算赢；黑棋不能做长连（六子及以上）、四四、三三。</p>
+
+<p>大多数简介会讲错的一点，是黑棋硬下禁手会怎样。在这块盘上，禁手那一子会被原样退回，屏幕上出现一条约 2.5 秒的提示，手番仍归黑棋。损失的是一个想法，不是整盘棋。禁手检查还排在五连判定之前，所以一颗子一边成五、另一边成六，整手都会被拒。具体行为写在<a href="/zh-CN/blog/gomoku-freestyle-vs-standard-rules">自由式与标准规则的对比</a>里。</p>
+
+<p>电脑也照同一本规则书下。连珠模式下轮到电脑执黑，它会先把候选点按三种禁形筛一遍再落子，所以它的棋确实变窄了，不是对禁手睁一只眼闭一只眼。</p>
+
+<p>连珠是围着 15 条线设计的：26 种有名字的开局、三种禁形、比赛规则书，前提都是 15×15。要试就连珠配 15 路，9 路留给自由式。两个棋种的来历看<a href="/zh-CN/blog/gomoku-vs-renju">五子棋与连珠的区别</a>。</p>
+
+<h2>交换规则：不用按任何设置键就能玩的变体</h2>
+
+<p>交换（pie rule，分饼规则）不动自由式的任何规则，只改「谁拿什么颜色」。黑先落一子，通常是天元；白可以选择照常执白应一手，也可以直接接手黑棋这一子和这个局面。它回答的是这个游戏最老的抱怨：先手占便宜。Swap2 把谈判拉长一点：黑先摆三子（两黑一白），白可以交换、可以照常下，也可以再添两子，把选色权交回给黑。正式赛制流程在<a href="/zh-CN/blog/gomoku-swap-rule-balanced-opening">交换规则那篇</a>里。</p>
+
+<p>这块盘没有交换按钮，你也不需要。切到「双人对战」后，颜色一栏是灰的，而且每次重置都固定黑先，所以把黑棋交给对方，等于换座位。局面不动，子不拿起，整套协议零次点击。别把悔棋当交换：双人对战里悔棋只弹掉最后一颗子，并把手番还给这颗子的主人，它是撤销一手，不是换色。</p>
+
+<p>两个水平接近、又都嫌「黑棋开局太占便宜」的人，最适合用交换。想量一量先手优势在你们桌上到底有多大，也最省事：连打十盘，每盘换一次座位，比分按人记，别按颜色记。</p>
+
+<h2>Pente：能提子，还有第二条取胜路</h2>
+
+<p>Pente 由 Gary Gabrel 在 1977 年推出，规则改自日本的二拔连珠：棋盘换成 19×19，并加入提子。一步棋在一条线上用自己的两子夹住对方恰好两子，那一对就被提走。五连照旧赢，提满五对（十颗子）也赢。规则差异的完整拆解在<a href="/zh-CN/blog/gomoku-vs-pente-difference">五子棋与 Pente 的区别</a>。</p>
+
+<p>本站跑不了 Pente。19×19 的盘有，但没有提子逻辑：切连珠加的是禁手，不是提子，被夹住的子还会好好留在原地。想试就翻出实体围棋盘，配两罐黑白子：361 个点是对的，唯一要新练的是扫「对面两子」。</p>
+
+<p>值得花一个晚上的理由：五子棋里学的每个形状，前提都是棋子落在盘上不会动。到了 Pente，一个四能被拆掉，自己一对没人护着的子就是送到嘴边的肉。</p>
+
+<h2>Connect6：一手两颗</h2>
+
+<p>Connect6 由吴毅成在 2005 年提出。用 19×19 盘，黑第一手只下一颗，之后双方每回合各下两颗，连成六子及以上获胜。一手两颗把「威胁」改写了：一个活三被挡掉一颗，第二颗马上能接着做下一个活三。</p>
+
+<p>这块盘同样跑不了 Connect6：每次点击只落一颗子并交换手番，没有连下两颗的模式，也没有停一手键。想试就用实体 19×19 盘，每回合把两个坐标一起报出来，或者找专门的 Connect6 程序。</p>
+
+<h2>这块盘能跑哪些变体</h2>
+
+<ul>
+<li><strong>棋盘</strong>：9×9、15×15、19×19。换尺寸会清盘。</li>
+<li><strong>规则</strong>：自由式与连珠。换规则会清盘。</li>
+<li><strong>模式</strong>：人机四档难度，或双人同屏。双人对战里颜色一栏锁死，每局都是黑先。</li>
+<li><strong>交换</strong>：没有按钮，换座位即可。</li>
+<li><strong>没有的</strong>：提子、一手两子、停一手、让子设置、棋钟、存档。刷新回到 15×15、自由式、人机、中等。</li>
+</ul>
+
+<h2>三个看着像变体、其实不是的东西</h2>
+
+<p>棋盘尺寸是赛制而不是棋种：9、15、19 路，胜负条件一模一样。口头约定的每手十秒是桌规，因为这块盘不带棋钟，它改的是你的选择，不是规则。在边线上摆一颗废子当让子，是补偿手段：这里没有让子设置也没有停一手，它改的是起始局面，不是胜负条件。三样都有用，但都不是能当另一种棋推荐给朋友的「变体」。</p>
+
+<h2>一个晚上的尝试顺序</h2>
+
+<ol>
+<li>9×9 自由式两盘，十分钟。教新手的话，这一课就够。</li>
+<li>15×15 连珠执黑一盘，数一数有几个想下的点被退回。少于五个，换成连珠也不亏；十五个以上，说明你以前的赢法里有禁形。</li>
+<li>15×15 交换三盘，对手不变，每盘换座位，比分按人名记，别按颜色记。</li>
+<li>下个周末再上 Pente（实体 19 路盘）；想试试一手两颗，再打 Connect6。</li>
+</ol>
+
+<p>如果只留一种，留 15×15 连珠：俱乐部和世界锦标赛都用它，而那三种被删掉的形状，正是让黑棋的开局从「默认占便宜」变成一道必须回答的问题。要是牌桌上年龄和水平差得多，就留在自由式，改盘面大小：9 路给小孩把一局缩短，19 路给落下风的一方留出在角上另起一条线的空地。</p>
+
+<p>开一张 9 路，打两盘自由式，然后把规则切到连珠，第三盘执黑下。第一颗被退回的子，会告诉你最后想留下哪一种。</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">在同一块盘上试这几种变体</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">自由式和连珠在同一张 15×15 上就能切换，9×9 和 19×19 也只差一下点击。</p>
+            <a href="/zh-CN/#game" class="cta-btn">立即游玩五子棋</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 五子棋在线</p>
+          <p class="footer-tagline">经典「五子连珠」游戏，免费畅玩。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="/zh-CN/#game">玩棋</a></li>
+            <li><a href="/zh-CN/#rules">规则</a></li>
+            <li><a href="/zh-CN/#strategy">策略</a></li>
+            <li><a href="/zh-CN/#history">历史</a></li>
+            <li><a href="/zh-CN/blog/">博客</a></li>
+            <li><a href="/zh-CN/#faq">问答</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>网站信息</h4>
+          <ul>
+            <li><a href="/zh-CN/about">关于我们</a></li>
+            <li><a href="/privacy">隐私政策</a></li>
+            <li><a href="/zh-CN/#game">立即游玩</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 五子棋在线。免费游玩 — 无需注册。</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "值得一试的五子棋变体，以及每一种到底改了什么",
+    "description": "自由式、连珠、交换规则、Pente、Connect6：五种值得拿出一个晚上的五子棋变体，各自改掉哪条规则，以及本站这块盘能直接跑哪几种。",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "author": {"@type": "Organization", "name": "五子棋在线"},
+    "publisher": {"@type": "Organization", "name": "五子棋在线", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/zh-CN/blog/gomoku-variants-you-should-try"}
+  }
+  </script>
+</body>
+</html>

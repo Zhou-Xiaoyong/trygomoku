@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <link rel="prefetch" href="/blog/gomoku-variants-you-should-try">
+  <link rel="prefetch" href="/zh-CN/blog/gomoku-variants-you-should-try">
+  <link rel="prefetch" href="/ja-JP/blog/gomoku-variants-you-should-try">
+  <link rel="prefetch" href="/ru-RU/blog/gomoku-variants-you-should-try">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR0F6CCH8G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VR0F6CCH8G');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3625422078884598"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한번 해볼 만한 오목 변형 다섯 가지: 규칙 한 줄만 바꾸면 | 오목 블로그</title>
+  <meta name="description" content="자유형, 렌주, 스왑, Pente, Connect6. 저녁 하나를 투자할 만한 오목 변형이 각각 바꾸는 규칙 한 줄과, 이 판에서 무엇이 되는지 정리했습니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trygomoku.com/ko-KR/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="x-default" href="https://trygomoku.com/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="en" href="https://trygomoku.com/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="zh-CN" href="https://trygomoku.com/zh-CN/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="ja-JP" href="https://trygomoku.com/ja-JP/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="ru-RU" href="https://trygomoku.com/ru-RU/blog/gomoku-variants-you-should-try">
+  <link rel="alternate" hreflang="ko-KR" href="https://trygomoku.com/ko-KR/blog/gomoku-variants-you-should-try">
+  <meta property="og:title" content="한번 해볼 만한 오목 변형, 그리고 각각이 바꾸는 규칙 하나">
+  <meta property="og:description" content="자유형, 렌주, 스왑, Pente, Connect6. 규칙 한 줄씩만 바뀌고, 앞의 세 가지는 이 판에서 됩니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trygomoku.com/ko-KR/blog/gomoku-variants-you-should-try">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="저녁 하나를 쓸 만한 오목 변형 다섯 가지">
+  <meta name="twitter:description" content="9×9 자유형으로 시작해 렌주로 바꾸고, 자리를 바꿔 스왑을 하고, Pente는 진짜 바둑판에서.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:image" content="https://trygomoku.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://trygomoku.com/og-image.png">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a href="#article-content" class="skip-link">본문으로 건너뛰기</a>
+  <div class="page-body">
+  <header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/ko-KR/" class="nav-logo" aria-label="오목 온라인 홈">&#9678;&#9675; 오목 온라인</a>
+      <button class="nav-toggle" id="navToggle" aria-label="탐색 메뉴 전환" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko-KR/#game">플레이</a></li>
+        <li><a href="/ko-KR/#rules">규칙</a></li>
+        <li><a href="/ko-KR/#strategy">전략</a></li>
+        <li><a href="/ko-KR/#history">역사</a></li>
+        <li><a href="/ko-KR/blog/" class="active" aria-current="page">블로그</a></li>
+        <li><a href="/ko-KR/#faq">Q&A</a></li>
+      </ul>
+      <select id="langSwitcher" class="lang-switcher" aria-label="Select language" onchange="var l=this.value;var p=location.pathname.replace(/^\/[a-z]{2}(-[A-Z]{2})?/,'');if(p===''||p==='/')p='/';location.href=(l==='en'?'':('/'+l))+p">
+        <option value="en">English</option>
+        <option value="zh-CN">简体中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR" selected>한국어</option>
+        <option value="ru-RU">Русский</option>
+      </select>
+    </div>
+  </nav>
+  </header>
+  <main id="article-content">
+    <article class="article-full" itemscope itemtype="https://schema.org/BlogPosting">
+      <div class="container" style="max-width:740px;">
+        <header class="article-header">
+          <span class="blog-category">규칙 및 변형</span>
+          <h1 itemprop="headline">시도해 볼 만한 오목 변형, 그리고 각각이 바꾸는 규칙 하나</h1>
+          <div class="blog-card-meta" style="margin-top:12px;">
+            <time itemprop="datePublished" datetime="2026-12-21">2026-12-21</time>
+            <span class="blog-read-time">8 분 읽기</span>
+          </div>
+        </header>
+        <div class="article-body" itemprop="articleBody">
+<p>다섯 개를 이으면 승리, 한 수에 돌 하나. 자유형 오목은 식탁에서 설명이 끝나는 짧은 규칙입니다. 그래서 한번 해볼 만한 오목 변형은 대부분 자유형에서 한 줄을 빼거나 한 줄을 더한 형태입니다. 판과 돌은 그대로이고, 한 군데만 바뀌면 대국의 성격이 달라집니다.</p>
+
+<p>저녁 하나를 투자할 만한 다섯 가지를 익히기 쉬운 순서로 늘어놓았습니다. 각각이 바꾸는 규칙 한 줄과 <a href="/ko-KR/#game">이 사이트의 판</a>에서 그대로 둘 수 있는지부터 적어 둡니다.</p>
+
+<h2>변형마다 바꾸는 것은 딱 한 줄</h2>
+
+<ul>
+<li><strong>자유형</strong>: 바꾸는 것 없음. 세 가지 판 크기 어디서든 다섯 개 이상 이으면 승리, 색은 상관없습니다.</li>
+<li><strong>렌주</strong>: 흑이 만들 수 있는 모양에서 세 가지를 뺍니다. 장련, 사사, 삼삼입니다.</li>
+<li><strong>스왑</strong>: 색 고정을 뺍니다. 백은 흑이 둔 돌과 국면을 넘겨받을 수 있습니다.</li>
+<li><strong>Pente</strong>: 돌이 판에 남는다는 전제를 뺍니다. 상대 돌 두 개를 사이에 끼우면 따내고, 다섯 쌍을 따내도 승리입니다.</li>
+<li><strong>Connect6</strong>: 한 수에 돌 하나를 뺍니다. 첫 돌 이후에는 양쪽이 한 수에 두 개씩 둡니다.</li>
+</ul>
+
+<p>판 크기는 변형이 아닙니다. 9줄, 15줄, 19줄이 바꾸는 것은 위협이 자라는 속도와 밀리는 쪽에 남는 만회의 여지이고, 승리 조건은 그대로입니다. 여기서는 규칙만 다룹니다.</p>
+
+<h2>먼저 9×9 자유형부터</h2>
+
+<p>다른 변형을 건드리기 전에 9×9에서 자유형을 두 판 두세요. 교차점은 81개, 다섯 칸 직선은 140개(15×15는 572개), 중심은 E5이고 한 판은 20~24수에서 끝납니다. 모든 점이 가장 가까운 변에서 네 줄 안쪽이라 활삼을 놓치면 그 자리에서 값을 치릅니다.</p>
+
+<p>여기서 얻는 것은 판 수입니다. 9줄을 열 판 두는 편이 15줄 세 판보다 모양 사다리(이, 활삼, 사)를 빨리 익힙니다. 실수가 1분 안에 돌아오기 때문입니다. 대신 9줄은 렌주 연습판으로 맞지 않습니다. 접촉이 너무 빨라 노리지 않아도 흑이 삼삼을 만듭니다.</p>
+
+<p>이 판의 크기 버튼에는 미리 알아 둘 동작이 두 가지 있습니다. 다른 크기를 누르면 확인 없이 곧바로 새 대국이 시작됩니다. 이미 켜져 있는 크기를 누르면 아무 일도 일어나지 않으므로, 9줄 대국 중 15×15를 잘못 눌러도 국면은 사라지지 않습니다. 새로 고침하면 사라지고 15×15, 자유형, 컴퓨터 대전, 보통으로 돌아옵니다.</p>
+
+<h2>15×15 렌주: 흑에서 세 가지 모양을 뺀 같은 게임</h2>
+
+<p>규칙을 렌주로 바꾸면 누른 순간 판이 비워집니다. 진행 중인 자유형을 렌주로 바꾸는 방법은 없으니 첫 돌을 놓기 전에 정해야 합니다. 렌주에서 흑은 정확히 다섯 개로 이기고, 백은 다섯 개 이상이면 이깁니다. 흑은 장련(여섯 개 이상), 사사, 삼삼을 만들 수 없습니다.</p>
+
+<p>요약에서 가장 자주 틀리는 부분은 흑이 금수를 두려 할 때 벌어지는 일입니다. 이 판에서는 금수에 해당하는 돌이 그대로 되돌아오고, 약 2.5초짜리 짧은 안내가 뜨며, 차례는 흑 그대로입니다. 잃는 것은 발상이지 대국이 아닙니다. 금수 판정은 오목 판정보다 먼저 돌기 때문에, 한 줄에서는 다섯 개를 만들고 다른 줄에서는 여섯 개를 만드는 돌은 한 수 전체가 거절됩니다. 자세한 동작은 <a href="/ko-KR/blog/gomoku-freestyle-vs-standard-rules">자유형과 표준 규칙 비교</a> 글에 정리했습니다.</p>
+
+<p>컴퓨터도 같은 규칙서로 둡니다. 렌주에서 흑을 잡으면 후보 수를 세 가지 금수 모양으로 먼저 걸러 낸 뒤 착수하므로, 실제로 흑의 선택지가 좁아집니다. 금수를 눈감아 주는 것이 아닙니다.</p>
+
+<p>렌주는 15줄을 전제로 설계됐습니다. 이름 붙은 26가지 정석, 세 가지 금수, 대회 규칙서 모두 15×15가 전제입니다. 해볼 거라면 15×15에서, 9×9는 자유형에 남겨 두세요. 두 게임의 차이는 <a href="/ko-KR/blog/gomoku-vs-renju">오목과 렌주의 차이</a>에 정리해 두었습니다.</p>
+
+<h2>스왑: 설정 버튼 없이 해볼 수 있는 변형</h2>
+
+<p>스왑(파이 룰)은 자유형 규칙을 하나도 바꾸지 않고 누가 어느 색을 잡는지만 바꿉니다. 흑이 먼저 한 점, 보통 중심에 돌을 놓습니다. 백은 그대로 백으로 응수할지, 흑의 돌과 국면을 넘겨받을지 고릅니다. 선수가 유리하다는 이 게임의 가장 오래된 불평에 대한 답입니다. Swap2는 협상을 한 단계 늘립니다. 흑이 세 돌(흑 둘, 백 하나)을 놓고, 백은 스왑하거나 그대로 두거나, 돌 두 개를 더 놓고 색 선택권을 흑에게 넘길 수 있습니다. 대회식 절차는 <a href="/ko-KR/blog/gomoku-swap-rule-balanced-opening">스왑 규칙 글</a>에 따로 정리했습니다.</p>
+
+<p>이 판에는 스왑 버튼이 없습니다. 하지만 필요하지도 않습니다. 친구 대결로 바꾸면 색 줄이 회색이 되고 리셋할 때마다 흑이 먼저 두므로, 흑을 상대에게 넘기는 것은 자리를 바꾸는 것과 같습니다. 국면은 움직이지 않고 돌을 집어 올리지도 않으며, 절차 비용은 탭 0번입니다. 무르기를 스왑으로 착각하지 마세요. 친구 대결의 무르기는 마지막 돌 한 개를 되돌리고 그 돌 주인에게 차례를 돌려줄 뿐, 색을 바꾸는 기능이 아닙니다.</p>
+
+<p>실력이 비슷하고 흑 선공이 너무 유리하다고 느끼는 두 사람에게 맞습니다. 선공 이점이 자기 식탁에서 얼마나 큰지 확인하기에도 가장 간단합니다. 열 판을 두면서 한 판마다 자리를 바꾸고, 점수는 색이 아니라 사람 이름으로 적습니다.</p>
+
+<h2>Pente: 따내기와 두 번째 승리 조건</h2>
+
+<p>Pente는 1977년 Gary Gabrel이 내놓은 게임으로, 일본의 니누키렌주 규칙을 바탕으로 합니다. 판은 19×19이고 돌을 따내는 수가 더해집니다. 한 수로 상대 돌 정확히 두 개를 자기 돌 두 개 사이에 끼우면 그 두 개가 판에서 빠집니다. 다섯 개 연결은 그대로 승리이고, 다섯 쌍(열 개)을 따내도 승리입니다. 규칙 차이는 <a href="/ko-KR/blog/gomoku-vs-pente-difference">오목과 Pente의 차이</a>에서 전부 비교했습니다.</p>
+
+<p>이 사이트에서는 Pente를 둘 수 없습니다. 19×19 판은 있지만 따내기 처리가 없습니다. 렌주로 바꿔서 늘어나는 것은 금수 모양뿐이고, 끼인 돌은 그대로 판에 남습니다. 해보려면 집에 있는 바둑판과 흑백 돌을 쓰세요. 361개 교차점은 맞고, 새로 익힐 것은 마주 보는 두 돌을 찾는 눈뿐입니다.</p>
+
+<p>저녁 하나를 쓸 만한 이유는 오목에서 배운 모든 모양이 돌은 움직이지 않는다는 전제 위에 있다는 점입니다. Pente에서는 사도 무너뜨릴 수 있고, 지켜 주지 않는 내 돌 두 개는 상대의 점수가 됩니다.</p>
+
+<h2>Connect6: 한 수에 두 돌</h2>
+
+<p>Connect6은 2005년 I-Chen Wu가 제안했습니다. 19×19 판을 쓰고, 흑의 첫 수는 돌 하나만, 그 뒤로는 양쪽이 한 수에 두 개씩 둡니다. 여섯 개 이상을 이으면 승리입니다. 한 수 두 돌은 위협의 의미를 바꿉니다. 활삼 하나를 막아도 두 번째 돌로 다음 위협을 바로 만들 수 있습니다.</p>
+
+<p>이 판에서는 Connect6도 둘 수 없습니다. 탭 한 번에 돌 하나를 놓고 차례가 넘어갈 뿐, 두 돌 모드도 패스도 없습니다. 해보려면 19×19 바둑판에서 매 수마다 좌표 두 개를 부르거나 전용 앱을 쓰세요.</p>
+
+<h2>이 판에서 되는 변형</h2>
+
+<ul>
+<li><strong>판</strong>: 9×9, 15×15, 19×19. 크기를 바꾸면 판이 비워집니다.</li>
+<li><strong>규칙</strong>: 자유형과 렌주. 규칙을 바꾸면 판이 비워집니다.</li>
+<li><strong>모드</strong>: 컴퓨터 대전 네 단계, 또는 한 화면에서 둘. 친구 대결에서는 색 줄이 고정되고 매 판 흑이 먼저 둡니다.</li>
+<li><strong>스왑</strong>: 버튼은 없지만 자리를 바꾸면 됩니다.</li>
+<li><strong>여기 없는 것</strong>: 따내기, 한 수 두 돌, 패스, 접바둑 설정, 시계, 저장. 새로 고침하면 15×15, 자유형, 컴퓨터 대전, 보통으로 돌아옵니다.</li>
+</ul>
+
+<h2>변형처럼 보이지만 변형이 아닌 세 가지</h2>
+
+<p>판 크기는 형식이고 게임이 아닙니다. 9줄, 15줄, 19줄 모두 승리 조건은 같습니다. 한 수에 10초라는 말로 정하는 제한은 하우스 룰입니다. 이 판에는 시계가 없으므로 10초로 정하는 것은 선택을 바꿀 뿐 규칙을 바꾸지 않습니다. 변에 돌을 하나 놓아 차이를 메우는 것은 접바둑 대용입니다. 접바둑 설정도 패스도 없으니 시작 위치만 바꿀 뿐 승리 조건은 그대로입니다. 셋 다 쓸모가 있지만, 다른 게임이라고 친구에게 권할 만한 변형은 아닙니다.</p>
+
+<h2>저녁 하나로 해보는 순서</h2>
+
+<ol>
+<li>9×9 자유형 두 판. 10분입니다. 누군가를 가르친다면 이 10분이면 끝납니다.</li>
+<li>15×15 렌주를 흑으로 한 판. 두고 싶었는데 되돌아온 점을 세어 봅니다. 다섯 개 미만이면 렌주로 넘어가도 손해가 없고, 열다섯 개 이상이면 그동안의 이기는 모양에 금수가 섞여 있었다는 뜻입니다.</li>
+<li>15×15에서 스왑 세 판. 상대는 그대로 두고 한 판마다 자리를 바꾸며, 점수는 색이 아니라 사람으로 적습니다.</li>
+<li>다음 주말에 실제 19줄 판으로 Pente를, 두 돌이 재미있으면 Connect6까지.</li>
+</ol>
+
+<p>하나만 남긴다면 15×15 렌주를 남기세요. 클럽도 세계 선수권도 이것을 쓰고, 빠진 세 가지 모양이 흑의 첫 수를 당연한 이득에서 답해야 할 질문으로 바꿉니다. 나이와 실력이 섞인 식탁이라면 자유형에 남아 판 크기를 바꾸는 편이 낫습니다. 아이에게는 9줄로 짧게, 밀리는 쪽에는 19줄로 다시 세울 자리를 남겨 줍니다.</p>
+
+<p>9줄 판을 열어 자유형 두 판을 두고, 규칙을 렌주로 바꿔 세 번째 판을 흑으로 두세요. 처음으로 되돌아온 돌이 마지막에 남길 변형을 알려 줄 것입니다.</p>
+          <div class="article-cta" style="margin-top:40px;padding:24px;background:#16213e;border-radius:12px;text-align:center;">
+            <h3 style="margin-bottom:12px;font-size:1.1rem;color:#ffffff;">같은 판에서 규칙만 바꿔 시도해 보세요</h3>
+            <p style="margin-bottom:16px;color:#d0d0f0;">자유형과 렌주는 같은 15×15에서 전환되고 9×9, 19×19도 한 번에 고를 수 있습니다.</p>
+            <a href="/ko-KR/#game" class="cta-btn">지금 오목 두기</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  </div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">&#9678;&#9675; 오목 온라인</p>
+          <p class="footer-tagline">클래식 「오목」 게임, 무료로 즐기세요.</p>
+        </div>
+        <div class="footer-links">
+          <h4>빠른 링크</h4>
+          <ul>
+            <li><a href="/ko-KR/#game">플레이</a></li>
+            <li><a href="/ko-KR/#rules">규칙</a></li>
+            <li><a href="/ko-KR/#strategy">전략</a></li>
+            <li><a href="/ko-KR/#history">역사</a></li>
+            <li><a href="/ko-KR/blog/">블로그</a></li>
+            <li><a href="/ko-KR/#faq">Q&A</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>사이트 정보</h4>
+          <ul>
+            <li><a href="/ko-KR/about">소개</a></li>
+            <li><a href="/privacy">개인정보 처리방침</a></li>
+            <li><a href="/ko-KR/#game">지금 플레이</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 오목 온라인. 무료 플레이 — 가입 불필요.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "시도해 볼 만한 오목 변형, 그리고 각각이 바꾸는 규칙 하나",
+    "description": "자유형, 렌주, 스왑, Pente, Connect6. 저녁 하나를 투자할 만한 오목 변형이 각각 바꾸는 규칙 한 줄과, 이 판에서 무엇이 되는지 정리했습니다.",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "author": {"@type": "Organization", "name": "오목 온라인"},
+    "publisher": {"@type": "Organization", "name": "오목 온라인", "logo": {"@type": "ImageObject", "url": "https://trygomoku.com/favicon.svg"}},
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://trygomoku.com/ko-KR/blog/gomoku-variants-you-should-try"}
+  }
+  </script>
+</body>
+</html>
